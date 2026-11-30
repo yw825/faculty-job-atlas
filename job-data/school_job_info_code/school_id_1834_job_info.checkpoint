@@ -1134,6 +1134,21 @@
       "title": "Senior Officer/Officer (Research Postgraduate Administration), Graduate School",
       "description": "This position sits under the Graduate School at our Kowloon Tong campus. The core responsibilities include supporting the administration of the student lifecycle for research postgraduate programmes.",
       "department": null
+    },
+    "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270349": {
+      "title": "Executive Officer / Assistant Executive Officer, School of Business",
+      "description": "This position sits under the Entrepreneurship and Innovation Centre at our Kowloon Tong campus. The core responsibilities include identifying and developing new business opportunities for executive education, corporate training and professional development programmes.",
+      "department": null
+    },
+    "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270356": {
+      "title": "Assistant Manager, Office of the Dean of Business",
+      "description": "This position sits under the Office of the Dean of School of Business at our Kowloon Tong campus. The core responsibilities include proposing and executing social media campaigns across key platforms (including LinkedIn, Instagram, Facebook, WeChat, and Xiaohongshu), guiding digital projects from concept through to launch.",
+      "department": null
+    },
+    "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270363": {
+      "title": "Senior Student Development Officer, Office of Student Affairs",
+      "description": "This position sits under the Student Affairs at our Kowloon Tong campus. The core responsibilities include administrating the provision and evaluation of co-curricular learning programme.",
+      "department": null
     }
   },
   "rows": {
@@ -3852,11 +3867,47 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270349": {
+      "school_id": 1834,
+      "posting_url": "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270349",
+      "job_title_in_post": "Executive Officer / Assistant Executive Officer, School of Business",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "School of Business",
+      "area_key_words": "Business",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270356": {
+      "school_id": 1834,
+      "posting_url": "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270356",
+      "job_title_in_post": "Assistant Manager, Office of the Dean of Business",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "School of Business",
+      "area_key_words": "Business",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270363": {
+      "school_id": 1834,
+      "posting_url": "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270363",
+      "job_title_in_post": "Senior Student Development Officer, Office of Student Affairs",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Student Affairs",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1834,
   "status": "complete",
-  "updated_at": "2026-11-26T22:08:09+00:00",
-  "completed_at": "2026-11-26T22:08:09+00:00",
+  "updated_at": "2026-11-30T20:23:40+00:00",
+  "completed_at": "2026-11-30T20:23:40+00:00",
   "last_error": ""
 }

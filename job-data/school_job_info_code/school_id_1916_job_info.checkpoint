@@ -67,6 +67,30 @@
     "https://my.corehr.com/pls/iadtrecruit/erq_jobspec_version_4.jobspec?p_id=007522": {
       "title": "Academic Lead - Inclusive Education and Creative Pathways for All - Part-time (0.5 WTE) Fixed Term until the 31st July 2028 Ref: 77/26",
       "description": "Closing Date: 23/11/2026 Academic Lead - Inclusive Education and Creative Pathways for All - Part-time (0.5 WTE) Fixed Term until the 31st July 2028 Ref: 77/26 Please see attached Candidate Information Booklet for full details of the role. Contact Email : recruitment@iadt.ie Close Date : 23-Nov-2026 12:00 Contact Person : recruitment@iadt.ie"
+    },
+    "https://my.corehr.com/pls/iadtrecruit/erq_jobspec_version_4.jobspec?p_id=007643": {
+      "title": "Admissions and Registrations Officer (Grade VI) - 5 Year fixed term, Full-time - Ref: 91 26",
+      "description": "Closing Date: 14/12/2026 Admissions and Registrations Officer (Grade VI) - 5 Year fixed term, Full-time - Ref: 91 26 Please see attached Candidate Information Booklet for full details of the role. Contact Email : recruitment@iadt.ie Close Date : 14-Dec-2026 12:00 Contact Person : recruitment@iadt.ie"
+    },
+    "https://my.corehr.com/pls/iadtrecruit/erq_jobspec_version_4.jobspec?p_id=007642": {
+      "title": "Assistant Staff Officer Panel (Grade IV - Fixed Term) - Part-time and Full-time roles - Ref: 92 26",
+      "description": "Closing Date: 14/12/2026 Assistant Staff Officer Panel (Grade IV - Fixed Term) - Part-time and Full-time roles - Ref: 92 26 Please see attached Candidate Information Booklet for full details of the role. Contact Email : recruitment@iadt.ie Close Date : 14-Dec-2026 12:00 Contact Person : recruitment@iadt.ie"
+    },
+    "https://my.corehr.com/pls/iadtrecruit/erq_jobspec_version_4.jobspec?p_id=007644": {
+      "title": "Governance Administrator (Grade V - 2 Positions) Fixed Term, Full-time until 31st December 2028 - Ref: 90 26",
+      "description": "Closing Date: 14/12/2026 Governance Administrator (Grade V - 2 Positions) Fixed Term, Full-time until 31st December 2028 - Ref: 90 26 Please see attached Candidate Information booklet for full details of the role. Contact Email : recruitment@iadt.ie Close Date : 14-Dec-2026 12:00 Contact Person : recruitment@iadt.ie"
+    },
+    "https://my.corehr.com/pls/iadtrecruit/erq_jobspec_version_4.jobspec?p_id=007662": {
+      "title": "Head of Global Engagement and Partnerships (Aligned to either Senior Lecturer II or Central Services Manager Grade) - Fixed term, full-time until 31st December 2028 - Ref: 73 26",
+      "description": "Closing Date: 14/12/2026 Head of Global Engagement and Partnerships (Aligned to either Senior Lecturer II or Central Services Manager Grade) - Fixed term, full-time until 31st December 2028 - Ref: 73 26 Please see attached Candidate Information Booklet for full details of the role. Contact Email : recruitment@iadt.ie Close Date : 14-Dec-2026 12:00 Contact Person : recruitment@iadt.ie"
+    },
+    "https://my.corehr.com/pls/iadtrecruit/erq_jobspec_version_4.jobspec?p_id=007622": {
+      "title": "Recruitment Officer (Grade VI) - 5 Year Fixed Term Full-time - Ref: 86 26",
+      "description": "Closing Date: 14/12/2026 Recruitment Officer (Grade VI) - 5 Year Fixed Term Full-time - Ref: 86 26 Please see attached Candidate Information Booklet for full details of the role. Contact Email : recruitment@iadt.ie Close Date : 14-Dec-2026 12:00 Contact Person : recruitment@iadt.ie"
+    },
+    "https://my.corehr.com/pls/iadtrecruit/erq_jobspec_version_4.jobspec?p_id=007602": {
+      "title": "Staff Learning and Development Business Partner (Grade VII) - Permanent Whole-time - Ref: 75 26",
+      "description": "Closing Date: 14/12/2026 Staff Learning and Development Business Partner (Grade VII) - Permanent Whole-time - Ref: 75 26 Please see attached Candidate Information Booklet for full details of the role. Contact Email : recruitment@iadt.ie Close Date : 14-Dec-2026 12:00 Contact Person : recruitment@iadt.ie"
     }
   },
   "rows": {
@@ -273,11 +297,83 @@
       "deadline_of_application": "23/11/2026",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://my.corehr.com/pls/iadtrecruit/erq_jobspec_version_4.jobspec?p_id=007643": {
+      "school_id": 1916,
+      "posting_url": "https://my.corehr.com/pls/iadtrecruit/erq_jobspec_version_4.jobspec?p_id=007643",
+      "job_title_in_post": "Admissions and Registrations Officer (Grade VI) - 5 Year fixed term, Full-time - Ref: 91 26",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "14/12/2026",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://my.corehr.com/pls/iadtrecruit/erq_jobspec_version_4.jobspec?p_id=007642": {
+      "school_id": 1916,
+      "posting_url": "https://my.corehr.com/pls/iadtrecruit/erq_jobspec_version_4.jobspec?p_id=007642",
+      "job_title_in_post": "Assistant Staff Officer Panel (Grade IV - Fixed Term) - Part-time and Full-time roles - Ref: 92 26",
+      "position_type": "Lecturer",
+      "job_term": "Part-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "14/12/2026",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://my.corehr.com/pls/iadtrecruit/erq_jobspec_version_4.jobspec?p_id=007644": {
+      "school_id": 1916,
+      "posting_url": "https://my.corehr.com/pls/iadtrecruit/erq_jobspec_version_4.jobspec?p_id=007644",
+      "job_title_in_post": "Governance Administrator (Grade V - 2 Positions) Fixed Term, Full-time until 31st December 2028 - Ref: 90 26",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "14/12/2026",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://my.corehr.com/pls/iadtrecruit/erq_jobspec_version_4.jobspec?p_id=007662": {
+      "school_id": 1916,
+      "posting_url": "https://my.corehr.com/pls/iadtrecruit/erq_jobspec_version_4.jobspec?p_id=007662",
+      "job_title_in_post": "Head of Global Engagement and Partnerships (Aligned to either Senior Lecturer II or Central Services Manager Grade) - Fixed term, full-time until 31st December 2028 - Ref: 73 26",
+      "position_type": "Associate_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Global Engagement and Partnerships",
+      "deadline_of_application": "14/12/2026",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://my.corehr.com/pls/iadtrecruit/erq_jobspec_version_4.jobspec?p_id=007622": {
+      "school_id": 1916,
+      "posting_url": "https://my.corehr.com/pls/iadtrecruit/erq_jobspec_version_4.jobspec?p_id=007622",
+      "job_title_in_post": "Recruitment Officer (Grade VI) - 5 Year Fixed Term Full-time - Ref: 86 26",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "14/12/2026",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://my.corehr.com/pls/iadtrecruit/erq_jobspec_version_4.jobspec?p_id=007602": {
+      "school_id": 1916,
+      "posting_url": "https://my.corehr.com/pls/iadtrecruit/erq_jobspec_version_4.jobspec?p_id=007602",
+      "job_title_in_post": "Staff Learning and Development Business Partner (Grade VII) - Permanent Whole-time - Ref: 75 26",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "14/12/2026",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1916,
   "status": "complete",
-  "updated_at": "2026-11-26T22:09:36+00:00",
-  "completed_at": "2026-11-26T22:09:36+00:00",
+  "updated_at": "2026-11-30T20:26:20+00:00",
+  "completed_at": "2026-11-30T20:26:20+00:00",
   "last_error": ""
 }

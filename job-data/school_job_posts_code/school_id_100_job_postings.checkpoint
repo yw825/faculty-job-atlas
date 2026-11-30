@@ -59,9 +59,9 @@
     "https://csucareers.calstate.edu/en-us/job/555670/202627-ay-lecturer-pool-communication-disorders"
   ],
   "school_id": 100,
-  "status": "complete",
-  "updated_at": "2026-11-26T18:03:38+00:00",
+  "status": "error",
+  "updated_at": "2026-11-30T03:52:14+00:00",
   "started_at": "2026-11-02T18:18:28+00:00",
   "completed_at": "2026-11-26T18:03:38+00:00",
-  "last_error": ""
+  "last_error": "RuntimeError: FETCH_FAILURE: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://csucareers.calstate.edu/en-us/filter/?=&leftNavSearchFormQuery=&=&search=&search-keyword=&job-mail-subscribe-privacy=agree&work-type=instructional%20faculty%20-%20temporary%2flecturer&work-type=instructional%20faculty%20%e2%80%93%20tenured%2ftenure-track&location=los%20angeles&job-mail-subscribe-privacy=agree\", waiting until \"domcontentloaded\"\n"
 }

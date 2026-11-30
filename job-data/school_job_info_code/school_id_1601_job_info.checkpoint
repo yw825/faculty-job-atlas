@@ -135,6 +135,18 @@
     "https://viprecprod.ad.umanitoba.ca/A#req-51947": {
       "title": "Assistant or Associate Professor - CRC Tier 2",
       "description": "Assistant or Associate Professor - CRC Tier 2 | Requisition No: 51947 - Category:  FULL TIME ACADEMICS | Full time -  Permanent | Manitoba | Bannatyne Campus [021] | Nov/25/2026 | Assistant Professor in Metabolic Nutrition"
+    },
+    "https://viprecprod.ad.umanitoba.ca/A#req-52041": {
+      "title": "RT Instructor/Lecturer",
+      "description": "RT Instructor/Lecturer | Requisition No: 52041 - Category:  SESSIONAL / PART TIME TEACHING | Part Time - Temporary | Manitoba | Bannatyne Campus [021] | Nov/30/2026 | Assistant or Associate Professor"
+    },
+    "https://viprecprod.ad.umanitoba.ca/A#req-52026": {
+      "title": "Assistant or Associate Professor",
+      "description": "Assistant or Associate Professor | Requisition No: 52026 - Category:  FULL TIME ACADEMICS | Full time -  Permanent | Manitoba | Bannatyne Campus [021] | Nov/27/2026 | Assistant, Associate or Full Professor"
+    },
+    "https://viprecprod.ad.umanitoba.ca/A#req-52020": {
+      "title": "Assistant, Associate or Full Professor",
+      "description": "Assistant, Associate or Full Professor | Requisition No: 52020 - Category:  FULL TIME ACADEMICS | Full time -  Permanent | Manitoba | Fort Garry Campus [011] | Nov/27/2026 | Assistant or Associate Professor - CRC Tier 2"
     }
   },
   "rows": {
@@ -537,11 +549,47 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://viprecprod.ad.umanitoba.ca/A#req-52041": {
+      "school_id": 1601,
+      "posting_url": "https://viprecprod.ad.umanitoba.ca/A#req-52041",
+      "job_title_in_post": "RT Instructor/Lecturer",
+      "position_type": "Lecturer",
+      "job_term": "Part-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://viprecprod.ad.umanitoba.ca/A#req-52026": {
+      "school_id": 1601,
+      "posting_url": "https://viprecprod.ad.umanitoba.ca/A#req-52026",
+      "job_title_in_post": "Assistant or Associate Professor",
+      "position_type": "Associate_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://viprecprod.ad.umanitoba.ca/A#req-52020": {
+      "school_id": 1601,
+      "posting_url": "https://viprecprod.ad.umanitoba.ca/A#req-52020",
+      "job_title_in_post": "Assistant, Associate or Full Professor",
+      "position_type": "Full_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1601,
   "status": "complete",
-  "updated_at": "2026-11-26T22:03:14+00:00",
-  "completed_at": "2026-11-26T22:03:14+00:00",
+  "updated_at": "2026-11-30T20:17:08+00:00",
+  "completed_at": "2026-11-30T20:17:08+00:00",
   "last_error": ""
 }

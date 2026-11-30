@@ -1079,6 +1079,36 @@
       "title": "Student Teacher for the Master of Science in Public Health at Campus Esbjerg",
       "description": "",
       "department": null
+    },
+    "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4496": {
+      "title": "Projektøkonom med central rolle i økonomisk pre-award support på Statens Institut for Folkesundhed, Det Sundhedsvidenskabelige Fakultet, SDU",
+      "description": "SUND Økonomi søger en projektøkonom på Statens Institut for Folkesundhed (SIF) til koordinering af den økonomiske support til instituttets projektansøgninger og varetagelse af økonomistyringen i bevilgede projekter. Tiltrædelse pr. 1. april 2027.",
+      "department": null
+    },
+    "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4522": {
+      "title": "SDU søger omkring 250 studentermedhjælpere til kvote 2-adgangsprøverne i 2027",
+      "description": "",
+      "department": null
+    },
+    "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4506": {
+      "title": "Staff scientist position at the Department of Biochemistry and Molecular Biology at SDU",
+      "description": "",
+      "department": null
+    },
+    "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4520": {
+      "title": "PhD Positions in Dexterous Manipulation for Laboratory Automation at SDU Robotics",
+      "description": "SDU Robotics, part of the Maersk Mc-Kinney Moller Institute, University of Southern Denmark (SDU), invites applications for one or more 3-year PhD positions, where the candidates will work on enabling robots to use human tools and perform dexterous manipulation in laboratories designed for humans. The starting date is expected to be in the beginning of 2027 and will be agreed with the successful candidates. The workplace is at SDU's main campus in Odense, Denmark, and the work is expected to be primarily onsite.\n\nThe application deadline is January 28, 2027, at 11:59 PM/23:59 (CET/CEST) ",
+      "department": null
+    },
+    "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4524": {
+      "title": "Instruktorer til Juridisk Institut i Odense – ansøgningsfrist 18. december 2026",
+      "description": "",
+      "department": null
+    },
+    "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4525": {
+      "title": "Instruktorer til Juridisk Institut i Esbjerg – ansøgningsfrist 18. december 2026",
+      "description": "",
+      "department": null
     }
   },
   "rows": {
@@ -3650,11 +3680,83 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4496": {
+      "school_id": 1892,
+      "posting_url": "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4496",
+      "job_title_in_post": "Projektøkonom med central rolle i økonomisk pre-award support på Statens Institut for Folkesundhed, Det Sundhedsvidenskabelige Fakultet, SDU",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4522": {
+      "school_id": 1892,
+      "posting_url": "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4522",
+      "job_title_in_post": "SDU søger omkring 250 studentermedhjælpere til kvote 2-adgangsprøverne i 2027",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4506": {
+      "school_id": 1892,
+      "posting_url": "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4506",
+      "job_title_in_post": "Staff scientist position at the Department of Biochemistry and Molecular Biology at SDU",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "Department of Biochemistry and Molecular Biology",
+      "area_key_words": "Biochemistry and Molecular Biology at SDU",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4520": {
+      "school_id": 1892,
+      "posting_url": "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4520",
+      "job_title_in_post": "PhD Positions in Dexterous Manipulation for Laboratory Automation at SDU Robotics",
+      "position_type": "Assistant_Professor; Associate_Professor; Full_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Dexterous Manipulation for Laboratory Automation at SDU Robotics",
+      "deadline_of_application": "January 28, 2027",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4524": {
+      "school_id": 1892,
+      "posting_url": "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4524",
+      "job_title_in_post": "Instruktorer til Juridisk Institut i Odense – ansøgningsfrist 18. december 2026",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4525": {
+      "school_id": 1892,
+      "posting_url": "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4525",
+      "job_title_in_post": "Instruktorer til Juridisk Institut i Esbjerg – ansøgningsfrist 18. december 2026",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1892,
   "status": "complete",
-  "updated_at": "2026-11-26T22:05:54+00:00",
-  "completed_at": "2026-11-26T22:05:54+00:00",
+  "updated_at": "2026-11-30T20:20:26+00:00",
+  "completed_at": "2026-11-30T20:20:26+00:00",
   "last_error": ""
 }

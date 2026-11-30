@@ -135,6 +135,10 @@
     "https://hr.une.edu.au/ords/concept_ords/WK8127$APP.draw_attachments?P_VACANCY_REF_NO=225345": {
       "title": "Associate Professor of Pharmacy",
       "description": "Associate Professor of Pharmacy. University of New England. Reference 225345. 225345 Associate Professor of Pharmacy Academic - Continuing, Full-time - Level D School of Health - Pharmacy 10-DEC-2026 11:59:59 pm"
+    },
+    "https://hr.une.edu.au/ords/concept_ords/WK8127$APP.draw_attachments?P_VACANCY_REF_NO=225347": {
+      "title": "Counsellor",
+      "description": "Counsellor. University of New England. Reference 225347. 225347 Counsellor Professional - Fixed term from 4 January 2027 to 4 January 2028 - HEO8 - 0.6 FTE 08-DEC-2026 11:59:59 pm"
     }
   },
   "rows": {
@@ -539,11 +543,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://hr.une.edu.au/ords/concept_ords/WK8127$APP.draw_attachments?P_VACANCY_REF_NO=225347": {
+      "school_id": 1780,
+      "posting_url": "https://hr.une.edu.au/ords/concept_ords/WK8127$APP.draw_attachments?P_VACANCY_REF_NO=225347",
+      "job_title_in_post": "Counsellor",
+      "position_type": "Unclassified",
+      "job_term": "Part-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1780,
   "status": "complete",
-  "updated_at": "2026-11-26T21:58:58+00:00",
-  "completed_at": "2026-11-26T21:58:58+00:00",
+  "updated_at": "2026-11-30T20:11:55+00:00",
+  "completed_at": "2026-11-30T20:11:55+00:00",
   "last_error": ""
 }

@@ -75,6 +75,14 @@
     "https://my.corehr.com/pls/tudrecruit/erq_jobspec_version_4.jobspec?p_id=046163": {
       "title": "Senior Research Assistant - Access & Outreach (Fixed Term Wholetime for up to 1 Year) (Reference: 527/2026)",
       "description": "Closing Date: 01/12/2026 Close Date : 01-Dec-2026 Job Title : Research Assistant Contact Person : Riona Fitzgerald Job ID : 046163 Senior Research Assistant - Access & Outreach (Fixed Term Wholetime for up to 1 Year) (Reference: 527/2026) 01-Dec-2026"
+    },
+    "https://my.corehr.com/pls/tudrecruit/erq_jobspec_version_4.jobspec?p_id=046423": {
+      "title": "Technician - Mechanical Engineering (Permanent Wholetime) (Reference: 170a/2026)",
+      "description": "Closing Date: 11/12/2026 Close Date : 11-Dec-2026 Job Title : Technician Contact Person : Geraldine Egan Job ID : 046423 Technician - Mechanical Engineering (Permanent Wholetime) (Reference: 170a/2026) 11-Dec-2026"
+    },
+    "https://my.corehr.com/pls/tudrecruit/erq_jobspec_version_4.jobspec?p_id=046403": {
+      "title": "Versatile Senior 2.5D Game Artist (aligned to Grade V for pay purposes only) (Fixed Term Wholetime for 18 weeks) (Reference: 558a/2026)",
+      "description": "Closing Date: 21/12/2026 Close Date : 21-Dec-2026 Job Title : Game Designer Contact Person : Job ID : 046403 Versatile Senior 2.5D Game Artist (aligned to Grade V for pay purposes only) (Fixed Term Wholetime for 18 weeks) (Reference: 558a/2026) 21-Dec-2026"
     }
   },
   "rows": {
@@ -303,11 +311,35 @@
       "deadline_of_application": "01/12/2026",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://my.corehr.com/pls/tudrecruit/erq_jobspec_version_4.jobspec?p_id=046423": {
+      "school_id": 1884,
+      "posting_url": "https://my.corehr.com/pls/tudrecruit/erq_jobspec_version_4.jobspec?p_id=046423",
+      "job_title_in_post": "Technician - Mechanical Engineering (Permanent Wholetime) (Reference: 170a/2026)",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "11/12/2026",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://my.corehr.com/pls/tudrecruit/erq_jobspec_version_4.jobspec?p_id=046403": {
+      "school_id": 1884,
+      "posting_url": "https://my.corehr.com/pls/tudrecruit/erq_jobspec_version_4.jobspec?p_id=046403",
+      "job_title_in_post": "Versatile Senior 2.5D Game Artist (aligned to Grade V for pay purposes only) (Fixed Term Wholetime for 18 weeks) (Reference: 558a/2026)",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "21/12/2026",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1884,
   "status": "complete",
-  "updated_at": "2026-11-26T22:09:28+00:00",
-  "completed_at": "2026-11-26T22:09:28+00:00",
+  "updated_at": "2026-11-30T20:26:16+00:00",
+  "completed_at": "2026-11-30T20:26:16+00:00",
   "last_error": ""
 }

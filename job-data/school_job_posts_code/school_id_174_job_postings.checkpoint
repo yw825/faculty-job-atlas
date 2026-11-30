@@ -84,9 +84,9 @@
     "https://unco.csod.com/ux/ats/careersite/1/home/requisition/655?c=unco"
   ],
   "school_id": 174,
-  "status": "complete",
-  "updated_at": "2026-11-26T19:29:36+00:00",
+  "status": "error",
+  "updated_at": "2026-11-30T05:13:24+00:00",
   "started_at": "2026-09-08T01:21:55+00:00",
   "completed_at": "2026-11-26T19:29:36+00:00",
-  "last_error": ""
+  "last_error": "TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://unco.csod.com/ux/ats/careersite/1/home?c=unco\", waiting until \"domcontentloaded\"\n"
 }

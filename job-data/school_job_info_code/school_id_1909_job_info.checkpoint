@@ -223,6 +223,14 @@
     "https://my.corehr.com/pls/nuimrecruit/erq_jobspec_version_4.jobspec?p_id=045263": {
       "title": "Professor of Observational Astrophysics or Cosmology (Permanent), Department of Physics",
       "description": "Closing Date: 07/02/2027 Job Title : Professor A - Astrophysics or Cosmology Department : Physics Vacancy ID : 045263 Closing Date : 07-Feb-2027 The Senior Academic Leadership Initiative Ireland recognises that for Higher Education Institutions (HEIs) to perform to their full potential, they need to address the persistent under-representation of women at senior academic levels and increase the numbers of female senior academics in decision-making processes in HEIs. Ireland aims to be a ‘world-leading country for gender equality in higher education by 2026’ as stated in the government’s Gender Equality Taskforce Action Plan 2018-2020. Maynooth University seeks an outstanding academic to join our staff as Professor in Observational Astrophysics or Cosmology. The person appointed will have an excellent record in research, scholarship and publication, in teaching and educational innovation, and in academic leadership. They will be expected to make a strong contribution to the teaching, research and profile of the university, and to provide ongoing leadership for the discipline. The recruitment of a high-profile academic to this strategic area of Observational Astrophysics and Cosmology will augment our international reputation in research and teaching by drawing together, consolidating, and building upon existing Maynooth University strengths in areas of Astrophysics and Cosmology. Current astrophysics research expertise in Maynooth University includes instrument design, observations of star forming regions, theoretical modelling of black hole formation and the large-scale structure of the Universe. Candidates working in any of these, or related areas, are encouraged to apply. Professor (A) 2026 Salary Scale: €147,197 – €186,094 p.a. (6 points) Appointments will be made in accordance with public sector pay provisions. Closing Date: 23:30hrs (local Irish time) on Sunday, 7th February 2027. Applications must be submitted by the closing date and time specified above. Any applications which are still in progress at the closing time on the specified closing date will be cancelled automatically by the system. Late applications will not be accepted. Maynooth University is an equal opportunities employer The position is subject to the Statutes of the University"
+    },
+    "https://my.corehr.com/pls/nuimrecruit/erq_jobspec_version_4.jobspec?p_id=045283": {
+      "title": "Outgoing Mobility Assistant, Temporary, International Office",
+      "description": "Closing Date: 13/12/2026 Job Title : Outgoing Mobility Assistant Department : International Office Vacancy ID : 045283 Closing Date : 13-Dec-2026 The International Office is seeking to appoint a highly motivated and detail-oriented individual on a 12-month fixed-term contract. The successful candidate will provide comprehensive administrative and operational support for the University's outgoing mobility activities, ensuring the effective delivery, coordination, and compliance of mobility programmes. The role contributes to a high-quality participant experience through the provision of accurate information, effective stakeholder engagement, and efficient administrative support across the mobility lifecycle. Salary: Executive Assistant (2026): €32,855 – €49,419 p.a. (13 points) Appointments will be made in accordance with public sector pay provisions. Closing Date: 23:30hrs (local Irish time) on Sunday, 13th December 2026. Applications must be submitted by the closing date and time specified above. Any applications which are still in progress at the closing time on the specified closing date will be cancelled automatically by the system. Late applications will not be accepted. Maynooth University is an equal opportunities employer The position is subject to the Statutes of the University"
+    },
+    "https://my.corehr.com/pls/nuimrecruit/erq_jobspec_version_4.jobspec?p_id=045303": {
+      "title": "Post Doctoral Researcher, Specified Purpose Contract, Department of Computer Science",
+      "description": "Closing Date: 10/12/2026 Job Title : Post Doctoral Researcher Department : Computer Science Vacancy ID : 045303 Closing Date : 10-Dec-2026 The PACT team at Maynooth University Department of Computer Science develops resources and supports to allow teachers to teach topics in computer science at both primary and secondary school. We are seeking a Post Doctoral Research / Experience CS Expert (experience-cs.org) to support the work of the PACT team working with The Raspberry Pi Foundation. The appointee will play a key role in supporting the successful rollout of Experience CS across Ireland. The postholder will work with schools, teachers, education partners, and programme staff to promote high-quality computing and STEM education through professional learning, resource development, and programme delivery. The successful candidate will be required to travel so a full driving licence would be beneficial. The successful candidate will be a passionate educator with a strong interest in computing, STEM education, and supporting teachers to develop confidence in teaching technology-related concepts. They will be comfortable working with a broad range of stakeholders and contributing to a growing national education initiative aligned with the goals of the project. Post Doctoral Researcher (2026) Salary Scale: €47,273 - €53,925 p.a. (6 points) Appointments will be made in accordance with public sector pay provisions. Closing Date: 23:30hrs (local Irish time) on 10th December 2026. Applications must be submitted by the closing date and time specified above. Any applications which are still in progress at the closing time on the specified closing date will be cancelled automatically by the system. Late applications will not be accepted. Maynooth University is an equal opportunities employer The position is subject to the Statutes of the University"
     }
   },
   "rows": {
@@ -883,11 +891,35 @@
       "deadline_of_application": "07/02/2027",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://my.corehr.com/pls/nuimrecruit/erq_jobspec_version_4.jobspec?p_id=045283": {
+      "school_id": 1909,
+      "posting_url": "https://my.corehr.com/pls/nuimrecruit/erq_jobspec_version_4.jobspec?p_id=045283",
+      "job_title_in_post": "Outgoing Mobility Assistant, Temporary, International Office",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "13/12/2026",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://my.corehr.com/pls/nuimrecruit/erq_jobspec_version_4.jobspec?p_id=045303": {
+      "school_id": 1909,
+      "posting_url": "https://my.corehr.com/pls/nuimrecruit/erq_jobspec_version_4.jobspec?p_id=045303",
+      "job_title_in_post": "Post Doctoral Researcher, Specified Purpose Contract, Department of Computer Science",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "Department of Computer Science",
+      "area_key_words": "Computer Science",
+      "deadline_of_application": "10/12/2026",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1909,
   "status": "complete",
-  "updated_at": "2026-11-26T22:09:37+00:00",
-  "completed_at": "2026-11-26T22:09:37+00:00",
+  "updated_at": "2026-11-30T20:26:27+00:00",
+  "completed_at": "2026-11-30T20:26:27+00:00",
   "last_error": ""
 }

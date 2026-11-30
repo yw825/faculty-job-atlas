@@ -409,6 +409,16 @@
       "title": "Teaching Fellow - School of Psychology - 108235 - Grade 7",
       "description": "To teach and advise undergraduate, postgraduate or CPD students within the School of Psychology and within an established teaching programme, managed supervised by member of staff with ultimate responsibility for the design, delivery and assessment of the teaching programme.\n\nPosting closes: 2026-12-03",
       "department": null
+    },
+    "https://edzz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/10410": {
+      "title": "Research Fellow (KTP Associate in Automative Repair Sustainability) - College of Engineering and Physical Sciences - 108374 - Grade 7",
+      "description": "This role will lead a KTP project, applying advanced research, analytics and machine learning to increase adoption of recycled vehicle parts, informing standards, procurement and processes that support decarbonisation, waste reduction, repairability and a circular economy model.\n\nPosting closes: 2026-12-20",
+      "department": null
+    },
+    "https://edzz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/10459": {
+      "title": "Research Fellow - School of Chemistry, Engineering and Physical Sciences - 58242 - Grade 7",
+      "description": "This EPSRC-funded post will develop low-cost, low-energy, low-waste methods to recycle critical materials from Li-/Na-ion batteries and other key materials supporting the net zero transition. Working with Professors Anderson and Slater, and across engineering and materials disciplines.\n\nPosting closes: 2026-12-13",
+      "department": null
     }
   },
   "rows": {
@@ -1382,11 +1392,35 @@
       "deadline_of_application": "2026-12-03",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://edzz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/10410": {
+      "school_id": 1763,
+      "posting_url": "https://edzz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/10410",
+      "job_title_in_post": "Research Fellow (KTP Associate in Automative Repair Sustainability) - College of Engineering and Physical Sciences - 108374 - Grade 7",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "College of Engineering and Physical Sciences",
+      "area_key_words": "College of Engineering and Physical Sciences",
+      "deadline_of_application": "2026-12-20",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://edzz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/10459": {
+      "school_id": 1763,
+      "posting_url": "https://edzz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/10459",
+      "job_title_in_post": "Research Fellow - School of Chemistry, Engineering and Physical Sciences - 58242 - Grade 7",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "School of Chemistry, Engineering and Physical Sciences",
+      "area_key_words": "Grade 7",
+      "deadline_of_application": "2026-12-13",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1763,
   "status": "complete",
-  "updated_at": "2026-11-26T22:17:00+00:00",
-  "completed_at": "2026-11-26T22:17:00+00:00",
+  "updated_at": "2026-11-30T20:37:04+00:00",
+  "completed_at": "2026-11-30T20:37:04+00:00",
   "last_error": ""
 }
