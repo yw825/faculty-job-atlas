@@ -1619,6 +1619,36 @@
       "title": "Two PhD scholarships in Universal Design for Continuity of Care between Care Facilities and Emergency Departments - DTU Construct",
       "description": "Help redesign acute care for frail older people and people with dementia, from care facility to emergency department and back. Two PhD positions joining engineering design and emergency medicine, with Nordsjællands Hospital.",
       "department": null
+    },
+    "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8726": {
+      "title": "Senior Technical Business Developer - DTU Space",
+      "description": "Help Danish companies turn ideas into ESA-supported innovation projects. As Senior Technical Business Developer at ESA Technology Broker Denmark you work hands-on with companies from first idea to funded project.",
+      "department": null
+    },
+    "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8727": {
+      "title": "Entrepreneur in Residence (Part-Time) at the European Space Agency’s Technology Broker Denmark - DTU Space",
+      "description": "Help Danish companies turn ideas into ESA-supported innovation projects. As Entrepreneur in Residence (15 hours/week) at ESA Technology Broker Denmark you work hands-on with companies from first idea to funded project.",
+      "department": null
+    },
+    "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8728": {
+      "title": "Postdoc in AI Driven Protein Design for Cardioimmunology - DTU Bioengineering",
+      "description": "DTU Bioengineering seeks a postdoc to design and validate precision minibinders that block pathogenic peptide-MHC-T cell receptor interactions in myocardial inflammatory disease, as part of the international CoeurTCR Leducq network.",
+      "department": null
+    },
+    "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8729": {
+      "title": "Postdoc in Integrated Health Impact Modelling of Sustainable Diets - DTU Food",
+      "description": "We are looking for a postdoctoral researcher to develop quantitative methods and evaluate how key dietary changes at the population level can impact health, emissions, and other outcomes.",
+      "department": null
+    },
+    "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8731": {
+      "title": "2 salgsassistenter - DTU Wind",
+      "description": "Vi søger to erfarne administrative medarbejder til ordrebehandling og softwaresalg, der ønsker en alsidig hverdag med administrative opgaver og kundekontakt i et internationalt miljø.",
+      "department": null
+    },
+    "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8732": {
+      "title": "PhD scholarship in Field Investigation and Remediation of PFAS-Contaminated Sites - DTU Sustain",
+      "description": "Join DTU Sustain as a PhD student and help develop solutions for PFAS-contaminated sites that pose a risk to groundwater resources. Build expertise in field investigations, laboratory experiments, and remediation technologies while tackling a key environmental challenge.",
+      "department": null
     }
   },
   "rows": {
@@ -5474,11 +5504,83 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8726": {
+      "school_id": 1669,
+      "posting_url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8726",
+      "job_title_in_post": "Senior Technical Business Developer - DTU Space",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8727": {
+      "school_id": 1669,
+      "posting_url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8727",
+      "job_title_in_post": "Entrepreneur in Residence (Part-Time) at the European Space Agency’s Technology Broker Denmark - DTU Space",
+      "position_type": "Lecturer",
+      "job_term": "Part-time",
+      "department_or_school": "",
+      "area_key_words": "Residence",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8728": {
+      "school_id": 1669,
+      "posting_url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8728",
+      "job_title_in_post": "Postdoc in AI Driven Protein Design for Cardioimmunology - DTU Bioengineering",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "AI Driven Protein Design for Cardioimmunology",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8729": {
+      "school_id": 1669,
+      "posting_url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8729",
+      "job_title_in_post": "Postdoc in Integrated Health Impact Modelling of Sustainable Diets - DTU Food",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Integrated Health Impact Modelling of Sustainable Diets",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8731": {
+      "school_id": 1669,
+      "posting_url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8731",
+      "job_title_in_post": "2 salgsassistenter - DTU Wind",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8732": {
+      "school_id": 1669,
+      "posting_url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8732",
+      "job_title_in_post": "PhD scholarship in Field Investigation and Remediation of PFAS-Contaminated Sites - DTU Sustain",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Field Investigation and Remediation of PFAS-Contaminated Sites",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1669,
   "status": "complete",
-  "updated_at": "2026-11-30T20:20:29+00:00",
-  "completed_at": "2026-11-30T20:20:29+00:00",
+  "updated_at": "2026-12-01T20:59:11+00:00",
+  "completed_at": "2026-12-01T20:59:11+00:00",
   "last_error": ""
 }

@@ -13,17 +13,19 @@
     "https://www.schooljobs.com/careers/piedmontu/jobs/4864915/maintenance-technician",
     "https://www.schooljobs.com/careers/piedmontu/jobs/5301113/assistant-professor-of-nursing",
     "https://www.schooljobs.com/careers/piedmontu/jobs/5394878/director-of-career-services",
-    "https://www.schooljobs.com/careers/piedmontu/jobs/5459634/operations-specialist",
     "https://www.schooljobs.com/careers/piedmontu/jobs/5528592/coordinator-campus-operations-and-student-services-athens",
     "https://www.schooljobs.com/careers/piedmontu/jobs/5547449/counselor-behavioral-health-athens-and-online-students",
     "https://www.schooljobs.com/careers/piedmontu/jobs/5547452/coordinator-behavioral-health-services",
     "https://www.schooljobs.com/careers/piedmontu/jobs/5552695/admissions-advisor",
-    "https://www.schooljobs.com/careers/piedmontu/jobs/5556823/head-coach-mens-soccer"
+    "https://www.schooljobs.com/careers/piedmontu/jobs/5556823/head-coach-mens-soccer",
+    "https://www.schooljobs.com/careers/piedmontu/jobs/5563072/advisor-transfer-admissions",
+    "https://www.schooljobs.com/careers/piedmontu/jobs/5564447/driver-mens-and-womens-cycling",
+    "https://www.schooljobs.com/careers/piedmontu/jobs/5459634/operations-specialist"
   ],
   "school_id": 293,
-  "status": "error",
-  "updated_at": "2026-11-30T10:46:08+00:00",
+  "status": "complete",
+  "updated_at": "2026-12-01T18:11:32+00:00",
   "started_at": "2026-09-08T01:31:31+00:00",
-  "completed_at": "2026-11-26T19:34:01+00:00",
-  "last_error": "RuntimeError: schooljobs board returned no postings"
+  "completed_at": "2026-12-01T18:11:32+00:00",
+  "last_error": ""
 }

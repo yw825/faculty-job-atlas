@@ -419,6 +419,11 @@
       "title": "Research Fellow - School of Chemistry, Engineering and Physical Sciences - 58242 - Grade 7",
       "description": "This EPSRC-funded post will develop low-cost, low-energy, low-waste methods to recycle critical materials from Li-/Na-ion batteries and other key materials supporting the net zero transition. Working with Professors Anderson and Slater, and across engineering and materials disciplines.\n\nPosting closes: 2026-12-13",
       "department": null
+    },
+    "https://edzz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/10418": {
+      "title": "Research Fellow 1 – CSN0W2 - Civil Engineering - 108362 - Grade 7",
+      "description": "We are seeking a postdoctoral researcher to support the CS‑N0W2 project, developing climate resilience metrics and stress-testing policies for net zero energy systems. The role applies data analysis and PyPSA modelling to assess climate and weather resilience.\n\nPosting closes: 2026-12-08",
+      "department": null
     }
   },
   "rows": {
@@ -1416,11 +1421,23 @@
       "deadline_of_application": "2026-12-13",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://edzz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/10418": {
+      "school_id": 1763,
+      "posting_url": "https://edzz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/10418",
+      "job_title_in_post": "Research Fellow 1 – CSN0W2 - Civil Engineering - 108362 - Grade 7",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "CSN0W2",
+      "deadline_of_application": "2026-12-08",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1763,
   "status": "complete",
-  "updated_at": "2026-11-30T20:37:04+00:00",
-  "completed_at": "2026-11-30T20:37:04+00:00",
+  "updated_at": "2026-12-01T21:12:00+00:00",
+  "completed_at": "2026-12-01T21:12:00+00:00",
   "last_error": ""
 }

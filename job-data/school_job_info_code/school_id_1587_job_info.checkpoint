@@ -329,6 +329,11 @@
       "title": "Assistant Professor in Neurotechnology",
       "description": "",
       "department": null
+    },
+    "https://iaejup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UOA-Careers/job/4686": {
+      "title": "Assistant/Associate Professor in Indigenous Studies",
+      "description": "",
+      "department": null
     }
   },
   "rows": {
@@ -1113,11 +1118,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://iaejup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UOA-Careers/job/4686": {
+      "school_id": 1587,
+      "posting_url": "https://iaejup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UOA-Careers/job/4686",
+      "job_title_in_post": "Assistant/Associate Professor in Indigenous Studies",
+      "position_type": "Assistant_Professor; Associate_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Indigenous Studies",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1587,
   "status": "complete",
-  "updated_at": "2026-11-30T20:16:44+00:00",
-  "completed_at": "2026-11-30T20:16:44+00:00",
+  "updated_at": "2026-12-01T20:55:05+00:00",
+  "completed_at": "2026-12-01T20:55:05+00:00",
   "last_error": ""
 }

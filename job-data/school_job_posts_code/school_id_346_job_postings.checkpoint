@@ -16,9 +16,9 @@
     "https://ibqcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6"
   ],
   "school_id": 346,
-  "status": "error",
-  "updated_at": "2026-11-30T13:15:12+00:00",
+  "status": "complete",
+  "updated_at": "2026-12-01T18:12:57+00:00",
   "started_at": "2026-09-25T07:01:22+00:00",
-  "completed_at": "2026-11-26T19:36:04+00:00",
-  "last_error": "RuntimeError: oracle session capture failed: Timeout 15000ms exceeded while waiting for event \"request\"\n=========================== logs ===========================\nwaiting for request **/recruitingCEJobRequisitions**\n============================================================"
+  "completed_at": "2026-12-01T18:12:57+00:00",
+  "last_error": ""
 }

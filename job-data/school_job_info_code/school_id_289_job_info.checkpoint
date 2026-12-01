@@ -1546,6 +1546,16 @@
       "title": "Temporary Steps to College Teacher Assistant",
       "description": "Posted: 11/24/2026 Location: UNG - Gainesville Department: Steps to College Temporary Steps to College Teacher Assistant",
       "department": "Steps to College"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306442&PostingSeq=1&SiteId=53000": {
+      "title": "Custodian",
+      "description": "Posted: 11/30/2026 Location: UNG-Dahlonega, GA Department: Facilities North - Custodial Custodian",
+      "department": "Facilities North - Custodial"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=298777&PostingSeq=1&SiteId=53000": {
+      "title": "Academic Advising Student Assistant - Federal Work Study",
+      "description": "Posted: 06/01/2026 Location: UNG - Gainesville Department: College Work Study-Grant Academic Advising Student Assistant - Federal Work Study",
+      "department": "College Work Study-Grant"
     }
   },
   "rows": {
@@ -5112,11 +5122,35 @@
       "deadline_of_application": "",
       "posted_date": "11/24/2026",
       "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306442&PostingSeq=1&SiteId=53000": {
+      "school_id": 289,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306442&PostingSeq=1&SiteId=53000",
+      "job_title_in_post": "Custodian",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Facilities North - Custodial",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "11/30/2026",
+      "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=298777&PostingSeq=1&SiteId=53000": {
+      "school_id": 289,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=298777&PostingSeq=1&SiteId=53000",
+      "job_title_in_post": "Academic Advising Student Assistant - Federal Work Study",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "College Work Study-Grant",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "06/01/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 289,
   "status": "complete",
-  "updated_at": "2026-11-30T19:42:50+00:00",
+  "updated_at": "2026-12-01T20:19:01+00:00",
   "last_error": "",
-  "completed_at": "2026-11-30T19:42:50+00:00"
+  "completed_at": "2026-12-01T20:19:01+00:00"
 }

@@ -574,6 +574,26 @@
       "title": "COMPASS Support Systems Coordinator",
       "description": "Posted: 11/25/2026 Location: Middle GA State University Department: Federal COMPASS Support Systems Coordinator",
       "department": "Federal"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306505&PostingSeq=1&SiteId=83000": {
+      "title": "Student Assistant - Community Service",
+      "description": "Posted: 12/01/2026 Location: MGA - Macon Department: Programming / Entertainment Student Assistant - Community Service",
+      "department": "Programming / Entertainment"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306345&PostingSeq=1&SiteId=83000": {
+      "title": "Federal Work Study - Library",
+      "description": "Posted: 11/30/2026 Location: MGA - Macon Department: Federal Work Study Federal Work Study - Library",
+      "department": "Federal Work Study"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=304659&PostingSeq=1&SiteId=83000": {
+      "title": "Student Assistant - Knight Patrol",
+      "description": "Posted: 10/08/2026 Location: MGA - Macon Department: Police Student Assistant - Knight Patrol",
+      "department": "Police"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=304160&PostingSeq=1&SiteId=83000": {
+      "title": "Coordinator of Student Initiatives",
+      "description": "Posted: 09/23/2026 Location: MGA - Macon Department: Student Life & Engagement Coordinator of Student Initiatives",
+      "department": "Student Life & Engagement"
     }
   },
   "rows": {
@@ -1951,11 +1971,59 @@
       "deadline_of_application": "",
       "posted_date": "11/25/2026",
       "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306505&PostingSeq=1&SiteId=83000": {
+      "school_id": 302,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306505&PostingSeq=1&SiteId=83000",
+      "job_title_in_post": "Student Assistant - Community Service",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Programming / Entertainment",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/01/2026",
+      "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306345&PostingSeq=1&SiteId=83000": {
+      "school_id": 302,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306345&PostingSeq=1&SiteId=83000",
+      "job_title_in_post": "Federal Work Study - Library",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Federal Work Study",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "11/30/2026",
+      "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=304659&PostingSeq=1&SiteId=83000": {
+      "school_id": 302,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=304659&PostingSeq=1&SiteId=83000",
+      "job_title_in_post": "Student Assistant - Knight Patrol",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Police",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "10/08/2026",
+      "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=304160&PostingSeq=1&SiteId=83000": {
+      "school_id": 302,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=304160&PostingSeq=1&SiteId=83000",
+      "job_title_in_post": "Coordinator of Student Initiatives",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Student Life & Engagement",
+      "area_key_words": "Student Initiatives",
+      "deadline_of_application": "",
+      "posted_date": "09/23/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 302,
   "status": "complete",
-  "updated_at": "2026-11-30T19:44:10+00:00",
-  "completed_at": "2026-11-30T19:44:10+00:00",
+  "updated_at": "2026-12-01T20:24:27+00:00",
+  "completed_at": "2026-12-01T20:24:27+00:00",
   "last_error": ""
 }

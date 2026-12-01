@@ -12,9 +12,9 @@
     "https://recruiting.paylocity.com/recruiting/jobs/Details/4217906/Central-College/Student-Big-Red-Student-Life"
   ],
   "school_id": 351,
-  "status": "error",
-  "updated_at": "2026-11-30T13:32:10+00:00",
+  "status": "complete",
+  "updated_at": "2026-12-01T18:17:04+00:00",
   "started_at": "2026-11-03T20:53:41+00:00",
-  "last_error": "RuntimeError: FETCH_FAILURE: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://central.edu/job-seekers/\", waiting until \"domcontentloaded\"\n",
-  "completed_at": "2026-11-26T19:40:16+00:00"
+  "last_error": "",
+  "completed_at": "2026-12-01T18:17:04+00:00"
 }

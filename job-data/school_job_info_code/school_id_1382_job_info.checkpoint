@@ -807,6 +807,16 @@
       "title": "Associate Professor/ Professor/ Associate Dean - Nursing Denton",
       "description": "The position of associate dean carries the primary responsibility of administration for one campus overseeing faculty and staff. The associate dean serves on a CON leadership team with AD peers from the other campuses. Service and scholarship are required. The associate dean serves as a role model for students, faculty and staff in leadership, interprofessional collaboration, shared governance, and ongoing scholarship.",
       "department": null
+    },
+    "https://ewal.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13124": {
+      "title": "Unified Communications Engineer - IT Solutions",
+      "description": "Provides high-level of technical support to the entire University for telecommunications systems and subsystems, via phone, computer access, and in person. The Unified Communications Engineer studies, designs, engineers, constructs, installs, and coordinates changes and upgrades of telecommunications equipment, cabling infrastructure and facilities. The Unified Communications Engineer will configure, administrate, design, install, and update UC, VoIP, Audiocodes Analog Gateways, Voicemail, network and telecommunications cabling, and Call Accounting voice telephony systems. The Unified Communications Engineer actively works to analyze voice telephony, networking equipment, and WIFI/WAN network to determine the most appropriate means of reducing, eliminating, and/or avoiding current and future problems and improving communications.",
+      "department": null
+    },
+    "https://ewal.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13125": {
+      "title": "Director of Real Estate, Space, and Asset Management - Facilities Management",
+      "description": "Performs responsibilities relating to the overall management of space functions within university buildings, real estate functions, and asset management. Performs strategic analysis of space usage and makes recommendations for space efficiency and effectiveness. Manages the space request process for the university and performs due diligence researching space solutions. Oversight over university property, including all land acquisitions, leases, usage, and reporting. Management and oversight over all campus assets, including capitalized and controlled items. Responsible for the preparation, submittal and update of THECB campus master plan data, space planning, and all associated state and/or university reporting requirements. ",
+      "department": null
     }
   },
   "rows": {
@@ -1082,6 +1092,7 @@
       "department_or_school": "",
       "area_key_words": "",
       "deadline_of_application": "",
+      "posted_date": "",
       "position_start_date": ""
     },
     "https://ewal.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13007": {
@@ -2729,11 +2740,35 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://ewal.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13124": {
+      "school_id": 1382,
+      "posting_url": "https://ewal.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13124",
+      "job_title_in_post": "Unified Communications Engineer - IT Solutions",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://ewal.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13125": {
+      "school_id": 1382,
+      "posting_url": "https://ewal.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13125",
+      "job_title_in_post": "Director of Real Estate, Space, and Asset Management - Facilities Management",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Real Estate, Space, and Asset Management",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1382,
   "status": "complete",
-  "updated_at": "2026-11-30T20:01:34+00:00",
-  "completed_at": "2026-11-30T20:01:34+00:00",
+  "updated_at": "2026-12-01T20:42:49+00:00",
+  "completed_at": "2026-12-01T20:42:49+00:00",
   "last_error": ""
 }

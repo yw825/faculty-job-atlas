@@ -103,6 +103,14 @@
     "https://mcmurry.bamboohr.com/careers/119": {
       "title": "Security - Nights & Weekends",
       "description": "Security - Nights & Weekends. Department: Security. Part-Time. The Security Officer provides for the safety and security of McMurry University students, faculty, staff, visitors, and property. This role ensures a safe campus environment by conducting patrols, responding to emergencies, enforcing campus regulations, and supporting the university community with professionalism and integrity. Job Duties • Patrol University premises to prevent and detect signs of intrusion and ensure security of doors, windows, and gates. • Answer alarms and investigate disturbances. • Write reports of daily activities and irregularities such as equipment or property damage, theft, presence of unauthorized persons, or unusual occurrences. • Call police or fire departments in cases of emergency, such as fire or actions needing police • Circulate among visitors, students, or employees to preserve order and protect property. • Answer telephone calls to take messages, answer questions, and provide information during non-business hours. • Warn persons of rule infractions or violations, and apprehend or evict violators from premises, using force when necessary. • Escort individuals to specified locations or to provide personal protection. Requirements: High School diploma. Some previous experience and knowledge of Public Safety and Security, Customer and Personal Service, and Federal, State, & Local laws. Must be familiar with computers and able use two way radios for communication across campus. Schedule: Shift work- nights and weekends. Physical Expectations: Walking Sitting Standing Climbing EEO Statement McMurry University is committed to an educational and working environment that provides equal opportunity to all members of the university community and prohibits unlawful discrimination on the basis of race, color, gender, national origin, age, genetic information, disability or veteran status, in employment or the provision of services, in accordance with applicable federal, state and local laws. Discrimination on the basis of sexual orientation is also prohibited pursuant to University policy."
+    },
+    "https://mcmurry.bamboohr.com/careers/123": {
+      "title": "Library Specialist",
+      "description": "Library Specialist. Department: Library. Full-Time. The schedule for this position is Sunday-Thursday 1pm-10pm when class is in session; otherwise, Monday-Friday 8am-5pm. Major/Essential Duties of the Job: • Supervising 12 student workers. o Hire and train student assistants. o Assign work schedules and daily duties for student assistants. o Maintain student time sheets. •Work with the Library’s ILS system, WorkFlows. o Oversee the circulation of Library materials. o Maintain circulation records, reports, and statistics. o Monitor late notices and bills in WorkFlows. • Manage Interlibrary Loan, document delivery service, and consortia borrowing/lending. • Serve as an informational and directional starting point for patrons entering the Library and Learning Commons. • Prepare and manage current newspapers, periodicals, and back files. • Coordinate ongoing shelf-reading and inventory of Library collections. • Design library displays and open/closed signage. Occasional Duties: •Assist with special library projects and other duties as needed/requested. Commitment to Excellence Contributes to the success of the university by consistently providing quality results in the performance of his/her job duties and responsibilities. Proven ability to work under pressure and meet deadlines, while maintaining a positive attitude and providing exemplary student service Integrity and Respect Demonstrates high ethical standards of conduct in the performance of his/her job duties and responsibilities. Treats others with courtesy, respect, and dignity in the workplace. Dependability and flexibility Arrives to work on time prepared and ready to contribute Required Education/Experience: High School Graduate. One-year experience supervising staff. Good customer service skills. Skilled in the use of Microsoft Applications (Office, Word, Excel, PowerPoint, Outlook, etc.) Preferred Education/Experience: College hours and one year experience working in a university/public library setting with knowledge of library operations. EEO Statement McMurry University is committed to an educational and working environment that provides equal opportunity to all members of the university community and prohibits unlawful discrimination on the basis of race, color, gender, national origin, age, genetic information, disability or veteran status, in employment or the provision of services, in accordance with applicable federal, state and local laws. Discrimination on the basis of sexual orientation is also prohibited pursuant to University policy."
+    },
+    "https://mcmurry.bamboohr.com/careers/127": {
+      "title": "Work Study - Spring '27 - Band Student Worker",
+      "description": "Work Study - Spring '27 - Band Student Worker. Department: Music. Part-Time. Assist the Director of Band with a wide array of tasks necessary for the instrumental side of the Department of Music to function successfully. Duties will be wide ranging with examples of duties as follows: Clerical work (post office pickup, program creation/printing/folding, concert/recital streaming, library cataloging, music copying and preparation, maintaining the instrument library and rentals, etc.) Setup for rehearsals (concert bands and marching band, including field lining, water stations, etc.) and concerts Equipment transport to campus and/or off campus venues Other duties as needed assisting the Chair of the Department of Music as needed EEO Statement McMurry University is committed to an educational and working environment that provides equal opportunity to all members of the university community and prohibits unlawful discrimination on the basis of race, color, gender, national origin, age, genetic information, disability or veteran status, in employment or the provision of services, in accordance with applicable federal, state and local laws. Discrimination on the basis of sexual orientation is also prohibited pursuant to University policy."
     }
   },
   "rows": {
@@ -414,11 +422,35 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://mcmurry.bamboohr.com/careers/123": {
+      "school_id": 1361,
+      "posting_url": "https://mcmurry.bamboohr.com/careers/123",
+      "job_title_in_post": "Library Specialist",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://mcmurry.bamboohr.com/careers/127": {
+      "school_id": 1361,
+      "posting_url": "https://mcmurry.bamboohr.com/careers/127",
+      "job_title_in_post": "Work Study - Spring '27 - Band Student Worker",
+      "position_type": "Unclassified",
+      "job_term": "Part-time",
+      "department_or_school": "Department of Music to function successfully",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1361,
   "status": "complete",
-  "updated_at": "2026-11-30T20:03:54+00:00",
-  "completed_at": "2026-11-30T20:03:54+00:00",
+  "updated_at": "2026-12-01T20:42:30+00:00",
+  "completed_at": "2026-12-01T20:42:30+00:00",
   "last_error": ""
 }

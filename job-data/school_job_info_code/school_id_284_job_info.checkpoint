@@ -369,6 +369,11 @@
       "title": "Student Assistant",
       "description": "Posted: 11/13/2026 Location: CCGA- Main Campus (Brunswick) Department: Testing Center Student Assistant",
       "department": "Testing Center"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306350&PostingSeq=1&SiteId=63000": {
+      "title": "Student Assistant Desk Assistant",
+      "description": "Posted: 12/01/2026 Location: CCGA- Main Campus (Brunswick) Department: Residential Life & Housing Student Assistant Desk Assistant",
+      "department": "Residential Life & Housing"
     }
   },
   "rows": {
@@ -1255,11 +1260,23 @@
       "deadline_of_application": "",
       "posted_date": "11/13/2026",
       "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306350&PostingSeq=1&SiteId=63000": {
+      "school_id": 284,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306350&PostingSeq=1&SiteId=63000",
+      "job_title_in_post": "Student Assistant Desk Assistant",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Residential Life & Housing",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/01/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 284,
   "status": "complete",
-  "updated_at": "2026-11-30T19:42:04+00:00",
-  "completed_at": "2026-11-30T19:42:04+00:00",
+  "updated_at": "2026-12-01T20:22:58+00:00",
+  "completed_at": "2026-12-01T20:22:58+00:00",
   "last_error": ""
 }

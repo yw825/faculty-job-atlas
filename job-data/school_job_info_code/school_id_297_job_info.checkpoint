@@ -1489,6 +1489,21 @@
       "title": "Lecturer of Health Science",
       "description": "Posted: 11/25/2026 Location: Kennesaw, Georgia Department: HHS-Health Promotion & Phy Ed. Lecturer of Health Science",
       "department": "HHS-Health Promotion & Phy Ed."
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306332&PostingSeq=1&SiteId=43000": {
+      "title": "Assistant Director, Athletics Academics, Football",
+      "description": "Posted: 11/30/2026 Location: Kennesaw, Georgia Department: RPG-Student Athlete Success Assistant Director, Athletics Academics, Football",
+      "department": "RPG-Student Athlete Success"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306407&PostingSeq=1&SiteId=43000": {
+      "title": "Business Operations Specialist - Student Affairs, Marietta",
+      "description": "Posted: 11/30/2026 Location: Marietta, Georgia Department: STA-Marietta StudentAffairsOps Business Operations Specialist - Student Affairs, Marietta",
+      "department": "STA-Marietta StudentAffairsOps"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=305904&PostingSeq=1&SiteId=43000": {
+      "title": "Postdoctoral Researcher in Energy Storage Systems",
+      "description": "Posted: 11/30/2026 Location: Kennesaw, Georgia Department: EET-Mechanical Engineering Postdoctoral Researcher in Energy Storage Systems",
+      "department": "EET-Mechanical Engineering"
     }
   },
   "rows": {
@@ -5067,11 +5082,47 @@
       "deadline_of_application": "",
       "posted_date": "11/25/2026",
       "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306332&PostingSeq=1&SiteId=43000": {
+      "school_id": 297,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306332&PostingSeq=1&SiteId=43000",
+      "job_title_in_post": "Assistant Director, Athletics Academics, Football",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "RPG-Student Athlete Success",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "11/30/2026",
+      "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306407&PostingSeq=1&SiteId=43000": {
+      "school_id": 297,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306407&PostingSeq=1&SiteId=43000",
+      "job_title_in_post": "Business Operations Specialist - Student Affairs, Marietta",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "STA-Marietta StudentAffairsOps",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "11/30/2026",
+      "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=305904&PostingSeq=1&SiteId=43000": {
+      "school_id": 297,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=305904&PostingSeq=1&SiteId=43000",
+      "job_title_in_post": "Postdoctoral Researcher in Energy Storage Systems",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "EET-Mechanical Engineering",
+      "area_key_words": "Energy Storage Systems",
+      "deadline_of_application": "",
+      "posted_date": "11/30/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 297,
   "status": "complete",
-  "updated_at": "2026-11-30T19:43:28+00:00",
+  "updated_at": "2026-12-01T20:24:00+00:00",
   "last_error": "",
-  "completed_at": "2026-11-30T19:43:28+00:00"
+  "completed_at": "2026-12-01T20:24:00+00:00"
 }

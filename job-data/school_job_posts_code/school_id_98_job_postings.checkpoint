@@ -33,9 +33,9 @@
     "https://csucareers.calstate.edu/en-us/job/559681/assistant-professor-of-information-systems-2-open-positions"
   ],
   "school_id": 98,
-  "status": "error",
-  "updated_at": "2026-11-30T03:23:39+00:00",
+  "status": "complete",
+  "updated_at": "2026-12-01T18:03:12+00:00",
   "started_at": "2026-11-02T18:16:49+00:00",
-  "completed_at": "2026-11-26T18:03:17+00:00",
-  "last_error": "RuntimeError: FETCH_FAILURE: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://csucareers.calstate.edu/en-us/search/?%2c%2c&leftNavSearchFormQuery=&search=&search-keyword=&job-mail-subscribe-privacy=agree%2cagree&work-type=instructional+faculty+-+temporary%2flecturer%2cinstructional+faculty+%e2%80%93+tenured%2ftenure-track&location=long+beach&page=2&page-items=100\", waiting until \"domcontentloaded\"\n"
+  "completed_at": "2026-12-01T18:03:12+00:00",
+  "last_error": ""
 }

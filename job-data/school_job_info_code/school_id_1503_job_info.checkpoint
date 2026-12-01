@@ -71,6 +71,9 @@
     "https://vsc.wd108.myworkdayjobs.com/VTSU/job/Castleton-VT/Part-time-Faculty-for-Resort-Human-Resources_R-2026680": {
       "title": "Part time Faculty for Resort Human Resources",
       "description": "Posted: 2026-11-25\nPart time\n\nPart time faculty to teach RHM 1320 Human Resources Issues in the Resort & Hospitality Industry, 3 credit course. An introduction to human resource management in the hospitality and resort industry. In addition to addressing the traditional human resource functions of sourcing, selection, development and evaluation, the course allows the student to view the resort in a competitive service industry with a seasonal (short term) employee base. This course also covers the regulatory environment and the special considerations of sourcing an international seasonal work force each year. Guest and employee injuries, bomb threats, natural disasters, and other unforeseen emergency management strategies are discussed. Legal and ethical concerns are addressed. Scheduled Hours Weekly: 12 Budgeted Wage for this Position: Need new PT faculty with expertise in Resort & Hospitality Human Resources field to teach this required course. Exempt Status: Exempt Grade: P01 Job Posting Responsibilities:"
+    },
+    "https://vsc.wd108.myworkdayjobs.com/VTSU/": {
+      "error": "RuntimeError: no /job/ segment in workday url"
     }
   },
   "rows": {
@@ -285,11 +288,14 @@
       "deadline_of_application": "",
       "posted_date": "2026-11-25",
       "position_start_date": ""
+    },
+    "https://vsc.wd108.myworkdayjobs.com/VTSU/": {
+      "error": "RuntimeError: no /job/ segment in workday url"
     }
   },
   "school_id": 1503,
   "status": "complete",
-  "updated_at": "2026-11-30T20:03:31+00:00",
-  "completed_at": "2026-11-30T20:03:31+00:00",
+  "updated_at": "2026-12-01T20:38:55+00:00",
+  "completed_at": "2026-12-01T20:38:55+00:00",
   "last_error": ""
 }

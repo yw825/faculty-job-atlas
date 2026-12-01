@@ -322,12 +322,13 @@
       "school_id": 990,
       "posting_url": "https://vassar.wd1.myworkdayjobs.com/Vassar-External/job/Poughkeepsie-NY/Security-Officer-Part-Time_R00035708",
       "job_title_in_post": "Security Officer Part-Time",
-      "position_type": "Unclassified",
+      "position_type": "Lecturer",
       "job_term": "Part-time",
       "department_or_school": "",
       "area_key_words": "",
       "deadline_of_application": "",
-      "position_start_date": "2026-09-02"
+      "posted_date": "2026-09-02",
+      "position_start_date": ""
     },
     "https://vassar.wd1.myworkdayjobs.com/Vassar-External/job/Poughkeepsie-NY/Kitchen-Worker--Part-Time_R00035669": {
       "school_id": 990,
@@ -535,7 +536,7 @@
   },
   "school_id": 990,
   "status": "complete",
-  "updated_at": "2026-11-30T19:57:21+00:00",
-  "completed_at": "2026-11-30T19:57:21+00:00",
+  "updated_at": "2026-12-01T20:36:01+00:00",
+  "completed_at": "2026-12-01T20:36:01+00:00",
   "last_error": ""
 }

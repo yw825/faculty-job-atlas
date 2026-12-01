@@ -474,6 +474,11 @@
       "title": "Student Athletic Team Assistant (Work-Study)",
       "description": "Posted: 11/24/2026 Location: Minot Department: Athletics Student Athletic Team Assistant (Work-Study)",
       "department": "Athletics"
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960227&PostingSeq=1&SiteId=1": {
+      "title": "Student Athletic Video Services & Broadcasting",
+      "description": "Posted: 11/30/2026 Location: Minot Department: Athletics Student Athletic Video Services & Broadcasting",
+      "department": "Athletics"
     }
   },
   "rows": {
@@ -1615,11 +1620,23 @@
       "deadline_of_application": "",
       "posted_date": "11/24/2026",
       "position_start_date": ""
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960227&PostingSeq=1&SiteId=1": {
+      "school_id": 827,
+      "posting_url": "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960227&PostingSeq=1&SiteId=1",
+      "job_title_in_post": "Student Athletic Video Services & Broadcasting",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Athletics",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "11/30/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 827,
   "status": "complete",
-  "updated_at": "2026-11-30T19:55:39+00:00",
-  "completed_at": "2026-11-30T19:55:39+00:00",
+  "updated_at": "2026-12-01T20:33:21+00:00",
+  "completed_at": "2026-12-01T20:33:21+00:00",
   "last_error": ""
 }

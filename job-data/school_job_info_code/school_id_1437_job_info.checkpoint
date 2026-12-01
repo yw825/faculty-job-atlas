@@ -829,6 +829,46 @@
       "title": "Simulated Patient",
       "description": "Posted: 11/23/2026 Location: Tyler, TX Department: SOM TOPS Simulated Patient",
       "department": "SOM TOPS"
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16935&PostingSeq=1&SiteId=12": {
+      "title": "Laboratory Assistant",
+      "description": "Posted: 12/01/2026 Location: Tyler, TX Department: Laboratory Laboratory Assistant",
+      "department": "Laboratory"
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16919&PostingSeq=1&SiteId=12": {
+      "title": "Admissions Data Specialist I",
+      "description": "Posted: 11/30/2026 Location: Tyler, TX Department: Enrollment Management Admissions Data Specialist I",
+      "department": "Enrollment Management"
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16927&PostingSeq=1&SiteId=12": {
+      "title": "Clinical Instructor- School of Nursing",
+      "description": "Posted: 11/30/2026 Location: Longview, TX Department: Nursing - School of Nursing Clinical Instructor- School of Nursing",
+      "department": "Nursing - School of Nursing"
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16924&PostingSeq=1&SiteId=12": {
+      "title": "Director of Special Education",
+      "description": "Posted: 11/30/2026 Location: Tyler, TX Department: University Academy Director of Special Education",
+      "department": "University Academy"
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16925&PostingSeq=1&SiteId=12": {
+      "title": "FNP-Clinical Assistant Professor",
+      "description": "Posted: 11/30/2026 Location: Tyler, TX Department: Nursing - Grad Program FNP-Clinical Assistant Professor",
+      "department": "Nursing - Grad Program"
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16930&PostingSeq=1&SiteId=12": {
+      "title": "Post Doctoral Fellow - Electrical Engineering",
+      "description": "Posted: 11/30/2026 Location: Tyler, TX Department: S Tabassum - Electrical Eng Post Doctoral Fellow - Electrical Engineering",
+      "department": "S Tabassum - Electrical Eng"
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16917&PostingSeq=1&SiteId=12": {
+      "title": "Program Coordinator",
+      "description": "Posted: 11/30/2026 Location: Tyler, TX Department: School of Health Professions Program Coordinator",
+      "department": "School of Health Professions"
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16918&PostingSeq=1&SiteId=12": {
+      "title": "Project Manager",
+      "description": "Posted: 11/30/2026 Location: Tyler, TX Department: SOM Dept of Gen Int Medicine Project Manager",
+      "department": "SOM Dept of Gen Int Medicine"
     }
   },
   "rows": {
@@ -2812,11 +2852,107 @@
       "deadline_of_application": "",
       "posted_date": "11/23/2026",
       "position_start_date": ""
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16935&PostingSeq=1&SiteId=12": {
+      "school_id": 1437,
+      "posting_url": "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16935&PostingSeq=1&SiteId=12",
+      "job_title_in_post": "Laboratory Assistant",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Laboratory",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/01/2026",
+      "position_start_date": ""
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16919&PostingSeq=1&SiteId=12": {
+      "school_id": 1437,
+      "posting_url": "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16919&PostingSeq=1&SiteId=12",
+      "job_title_in_post": "Admissions Data Specialist I",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Enrollment Management",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "11/30/2026",
+      "position_start_date": ""
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16927&PostingSeq=1&SiteId=12": {
+      "school_id": 1437,
+      "posting_url": "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16927&PostingSeq=1&SiteId=12",
+      "job_title_in_post": "Clinical Instructor- School of Nursing",
+      "position_type": "Lecturer",
+      "job_term": "Full-time",
+      "department_or_school": "Nursing - School of Nursing",
+      "area_key_words": "Nursing",
+      "deadline_of_application": "",
+      "posted_date": "11/30/2026",
+      "position_start_date": ""
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16924&PostingSeq=1&SiteId=12": {
+      "school_id": 1437,
+      "posting_url": "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16924&PostingSeq=1&SiteId=12",
+      "job_title_in_post": "Director of Special Education",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "University Academy",
+      "area_key_words": "Special Education",
+      "deadline_of_application": "",
+      "posted_date": "11/30/2026",
+      "position_start_date": ""
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16925&PostingSeq=1&SiteId=12": {
+      "school_id": 1437,
+      "posting_url": "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16925&PostingSeq=1&SiteId=12",
+      "job_title_in_post": "FNP-Clinical Assistant Professor",
+      "position_type": "Lecturer",
+      "job_term": "Full-time",
+      "department_or_school": "Nursing - Grad Program",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "11/30/2026",
+      "position_start_date": ""
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16930&PostingSeq=1&SiteId=12": {
+      "school_id": 1437,
+      "posting_url": "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16930&PostingSeq=1&SiteId=12",
+      "job_title_in_post": "Post Doctoral Fellow - Electrical Engineering",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "S Tabassum - Electrical Eng",
+      "area_key_words": "Electrical Engineering",
+      "deadline_of_application": "",
+      "posted_date": "11/30/2026",
+      "position_start_date": ""
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16917&PostingSeq=1&SiteId=12": {
+      "school_id": 1437,
+      "posting_url": "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16917&PostingSeq=1&SiteId=12",
+      "job_title_in_post": "Program Coordinator",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "School of Health Professions",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "11/30/2026",
+      "position_start_date": ""
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16918&PostingSeq=1&SiteId=12": {
+      "school_id": 1437,
+      "posting_url": "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16918&PostingSeq=1&SiteId=12",
+      "job_title_in_post": "Project Manager",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "SOM Dept of Gen Int Medicine",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "11/30/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 1437,
   "status": "complete",
-  "updated_at": "2026-11-30T20:03:16+00:00",
-  "completed_at": "2026-11-30T20:03:16+00:00",
+  "updated_at": "2026-12-01T20:44:12+00:00",
+  "completed_at": "2026-12-01T20:44:12+00:00",
   "last_error": ""
 }

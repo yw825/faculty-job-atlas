@@ -1579,6 +1579,26 @@
       "title": "Hourly Pooled - Chick-fil-A Front of House Team Member",
       "description": "This position is responsible for food service and preparation at our Chick-fil-A location. This job offers flexible hours, class schedule accommodations, and some shifts may include (1) free meal. Weekday and Saturday availability between the times of 6:30 am – 9:00 pm. It will be required to be available to work some Saturday’s but not all in a months’ time.",
       "department": null
+    },
+    "https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/262526": {
+      "title": "Grant Writer - Educational Health Center of Wyoming",
+      "description": "Support the development and submission of grants related to patient care, health programs and other health-related opportunities for the Educational Health Center of Wyoming (EHCW) and University of Wyoming Graduate Medical Education.",
+      "department": null
+    },
+    "https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/263095": {
+      "title": "Engineer - Physics & Astronomy",
+      "description": "We are seeking a WIRO engineer to join our collaborative staff. The position is ideal for a flexible jack-of-all-trades, who can help maintain and enhance WIRO operations. The position supports servicing and maintenance of the WIRO telescope and dome, its control systems, and the mechanical infrastructure. Troubleshooting and repair of failures, as well as observatory upgrades, are a primary role. The job requires time in the office, lab, and observatory, both indoors and outdoors, with both mechanical and electrical systems, software and hardware. The position requires frequent trips to Jelm Mountain and is on-call for observatory support nights and weekends as needed. Winter access employs a Snocat. There is the opportunity to build new systems and to work on new instruments in addition to maintaining existing equipment.",
+      "department": null
+    },
+    "https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/263182": {
+      "title": "Director, Early Care & Education Center",
+      "description": "Director, Early Care & Education Center",
+      "department": null
+    },
+    "https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/263188": {
+      "title": "Extension Educator, Assistant - 4-H Youth Development, Teton County",
+      "description": "Extension Educators are part of the University’s educational outreach system. In keeping with the University’s status as a landgrant institution, Extension Educators form an essential link between the people of Wyoming and the teaching, research, and service missions of the University. The primary function of these employees is to provide non-credit education to an off-campus clientele. Extension Educators provide Wyoming youth, adults, and communities with life-long learning opportunities, especially through the application of research-supported information and leadership skills.",
+      "department": null
     }
   },
   "rows": {
@@ -5354,11 +5374,59 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/262526": {
+      "school_id": 1583,
+      "posting_url": "https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/262526",
+      "job_title_in_post": "Grant Writer - Educational Health Center of Wyoming",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Center of Wyoming",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/263095": {
+      "school_id": 1583,
+      "posting_url": "https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/263095",
+      "job_title_in_post": "Engineer - Physics & Astronomy",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/263182": {
+      "school_id": 1583,
+      "posting_url": "https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/263182",
+      "job_title_in_post": "Director, Early Care & Education Center",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/263188": {
+      "school_id": 1583,
+      "posting_url": "https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/263188",
+      "job_title_in_post": "Extension Educator, Assistant - 4-H Youth Development, Teton County",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1583,
   "status": "complete",
-  "updated_at": "2026-11-30T20:06:20+00:00",
-  "completed_at": "2026-11-30T20:06:20+00:00",
+  "updated_at": "2026-12-01T20:44:59+00:00",
+  "completed_at": "2026-12-01T20:44:59+00:00",
   "last_error": ""
 }

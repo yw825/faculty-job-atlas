@@ -139,6 +139,14 @@
     "https://www.paycomonline.net/v4/ats/web.php/portal/F9BC0E3EF21EBFD06396ABA365BF2DCF/jobs/176633": {
       "title": "Biology Adjunct Instructor (BIOL 101 Biodiversity Lecture and Lab)",
       "description": "Biology Adjunct Instructor (BIOL 101 Biodiversity Lecture and Lab) You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/F9BC0E3EF21EBFD06396ABA365BF2DCF/jobs/176942": {
+      "title": "Director of Special Events and Community Engagement",
+      "description": "Director of Special Events and Community Engagement You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/F9BC0E3EF21EBFD06396ABA365BF2DCF/jobs/177007": {
+      "title": "Adjunct- Spanish",
+      "description": "Adjunct- Spanish You need to enable JavaScript to run this app."
     }
   },
   "rows": {
@@ -558,11 +566,35 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/F9BC0E3EF21EBFD06396ABA365BF2DCF/jobs/176942": {
+      "school_id": 817,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/F9BC0E3EF21EBFD06396ABA365BF2DCF/jobs/176942",
+      "job_title_in_post": "Director of Special Events and Community Engagement",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Special Events and Community Engagement",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/F9BC0E3EF21EBFD06396ABA365BF2DCF/jobs/177007": {
+      "school_id": 817,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/F9BC0E3EF21EBFD06396ABA365BF2DCF/jobs/177007",
+      "job_title_in_post": "Adjunct- Spanish",
+      "position_type": "Lecturer",
+      "job_term": "Part-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 817,
   "status": "complete",
-  "updated_at": "2026-11-30T19:54:28+00:00",
-  "completed_at": "2026-11-30T19:54:28+00:00",
+  "updated_at": "2026-12-01T20:32:18+00:00",
+  "completed_at": "2026-12-01T20:32:18+00:00",
   "last_error": ""
 }

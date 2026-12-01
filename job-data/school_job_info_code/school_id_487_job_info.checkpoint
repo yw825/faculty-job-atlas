@@ -79,6 +79,10 @@
     "https://www.lindsey.edu/about-lwc/Offices-and-Services/Human-Resources/job-opportunities.cfm#custodian": {
       "title": "CUSTODIAN",
       "description": "CUSTODIAN. Posted: 11/16/2026 Lindsey Wilson University is seeking an energetic individual to assume landscaping/general grounds duties. Selected applicant must enjoy working with young adults, faculty and staff in a living/learning environment. Duties and Responsibilities Include: Uses tractor or various lawn mowers to cut grass areas Trims trees, hedges, and shrubs Operates small and medium size trucks and various lawn maintenance equipment Performs general grounds cleaning Administers chemicals for weed control and grass growth Sweeps walks and parking areas Maintains hoses, supplies, tools, and equipment in proper condition and repair Assists with snow and ice removal from sidewalks Assists in moving furniture and equipment Event Set-up To apply, please submit a letter of interest and resume through the Lindsey Wilson University online employment application . The selection process will begin immediately and continue until the position is filled. Lindsey Wilson University is an EOE."
+    },
+    "https://www.lindsey.edu/about-lwc/Offices-and-Services/Human-Resources/job-opportunities.cfm#nursing-faculty": {
+      "title": "NURSING FACULTY",
+      "description": "NURSING FACULTY. Posted: 12/01/2026 Lindsey Wilson University, a United Methodist affiliated liberal arts university located in south central Kentucky, is seeking candidates for the position of Instructor or Assistant Professor of Nursing beginning in January 2027. The candidate will have a minimum of two years clinical practice with the adult/geriatric and acute care population and an unencumbered KY RN license or APRN Licensure. Preferred candidates will hold a doctorate degree in nursing; however, a MSN degree also will be considered. Preference will be given to applicants with teaching experience . The successful candidate will teach didactic, lab, clinical experiences, and provide clinical coordination oversight beginning in January 2027 on the main campus in Columbia, Kentucky. The selected faculty member will be responsible for instructing courses and clinicals in several areas including Pathophysiology, Pharmacology, Foundations, Adult Health (Medical-Surgical), and Leadership courses. T he successful candidate will demonstrate a commitment to teaching, academic advising, ongoing professional development, and collaboration with other faculty. Applications received by Friday, December 4, 2026 will receive priority, though the position remains open until filled. To apply, please submit a letter of interest, curriculum vitae including names and contact information for three professional references, unofficial copies of all graduate transcripts (official copies must be submitted prior to hiring), and the online employment application through the Lindsey Wilson University online employment application or by email to hr@lindsey.edu . Electronic submission is preferred. All offers of employment are contingent upon the university’s verification of credentials and completing a criminal history check. LWU is an equal opportunity employer committed to assembling a caring, equity-focused faculty committed to supporting “every student, every day.” LWU strives to hire qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity, gender expression, national origin, age, disability, genetic information, or status as a protected veteran."
     }
   },
   "rows": {
@@ -321,11 +325,23 @@
       "deadline_of_application": "",
       "posted_date": "11/16/2026",
       "position_start_date": ""
+    },
+    "https://www.lindsey.edu/about-lwc/Offices-and-Services/Human-Resources/job-opportunities.cfm#nursing-faculty": {
+      "school_id": 487,
+      "posting_url": "https://www.lindsey.edu/about-lwc/Offices-and-Services/Human-Resources/job-opportunities.cfm#nursing-faculty",
+      "job_title_in_post": "NURSING FACULTY",
+      "position_type": "Assistant_Professor; Associate_Professor; Full_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "December 4, 2026",
+      "posted_date": "12/01/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 487,
   "status": "complete",
-  "updated_at": "2026-11-30T19:48:05+00:00",
-  "completed_at": "2026-11-30T19:48:05+00:00",
+  "updated_at": "2026-12-01T20:27:33+00:00",
+  "completed_at": "2026-12-01T20:27:33+00:00",
   "last_error": ""
 }

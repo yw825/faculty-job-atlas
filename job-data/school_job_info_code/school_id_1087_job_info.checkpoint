@@ -409,10 +409,12 @@
       "description": "Reboot Student Worker. Department: Department of Technology & Justice Studies. Classification: Student Worker. Part Time. Posted: 11/02/2026."
     },
     "https://my.rsu.edu/ICS/RSU_Jobs/RSU_Employment_Opportunities.jnz#student-worker-66": {
-      "error": "RuntimeError: position no longer listed"
+      "title": "Student Worker",
+      "description": "Student Worker. Department: Athletics. Classification: Student Worker. Part Time. Posted: 08/02/2022."
     },
     "https://my.rsu.edu/ICS/RSU_Jobs/RSU_Employment_Opportunities.jnz#student-worker-fws-83": {
-      "error": "RuntimeError: position no longer listed"
+      "title": "Student Worker - FWS",
+      "description": "Student Worker - FWS. Department: . Classification: Student Worker. Part Time. Posted: 02/14/2023."
     },
     "https://my.rsu.edu/ICS/RSU_Jobs/RSU_Employment_Opportunities.jnz#instructor-34": {
       "title": "Instructor",
@@ -433,6 +435,10 @@
     "https://my.rsu.edu/ICS/RSU_Jobs/RSU_Employment_Opportunities.jnz#lead-nutrition-instructor": {
       "title": "Lead Nutrition Instructor",
       "description": "Lead Nutrition Instructor. Department: School of Nursing and Health Professions. Classification: Faculty. Full Time. Posted: 11/19/2026."
+    },
+    "https://my.rsu.edu/ICS/RSU_Jobs/RSU_Employment_Opportunities.jnz#administrative-assistant": {
+      "title": "Administrative Assistant",
+      "description": "Administrative Assistant. Department: School of Nursing and Health Professions. Classification: Staff. Full Time. Posted: 12/01/2026."
     }
   },
   "rows": {
@@ -1654,10 +1660,28 @@
       "position_start_date": ""
     },
     "https://my.rsu.edu/ICS/RSU_Jobs/RSU_Employment_Opportunities.jnz#student-worker-66": {
-      "error": "RuntimeError: position no longer listed"
+      "school_id": 1087,
+      "posting_url": "https://my.rsu.edu/ICS/RSU_Jobs/RSU_Employment_Opportunities.jnz#student-worker-66",
+      "job_title_in_post": "Student Worker",
+      "position_type": "Unclassified",
+      "job_term": "Part-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "08/02/2022",
+      "position_start_date": ""
     },
     "https://my.rsu.edu/ICS/RSU_Jobs/RSU_Employment_Opportunities.jnz#student-worker-fws-83": {
-      "error": "RuntimeError: position no longer listed"
+      "school_id": 1087,
+      "posting_url": "https://my.rsu.edu/ICS/RSU_Jobs/RSU_Employment_Opportunities.jnz#student-worker-fws-83",
+      "job_title_in_post": "Student Worker - FWS",
+      "position_type": "Unclassified",
+      "job_term": "Part-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "02/14/2023",
+      "position_start_date": ""
     },
     "https://my.rsu.edu/ICS/RSU_Jobs/RSU_Employment_Opportunities.jnz#instructor-34": {
       "school_id": 1087,
@@ -1718,11 +1742,23 @@
       "deadline_of_application": "",
       "posted_date": "11/19/2026",
       "position_start_date": ""
+    },
+    "https://my.rsu.edu/ICS/RSU_Jobs/RSU_Employment_Opportunities.jnz#administrative-assistant": {
+      "school_id": 1087,
+      "posting_url": "https://my.rsu.edu/ICS/RSU_Jobs/RSU_Employment_Opportunities.jnz#administrative-assistant",
+      "job_title_in_post": "Administrative Assistant",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "School of Nursing and Health Professions",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/01/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 1087,
   "status": "complete",
-  "updated_at": "2026-11-30T19:59:22+00:00",
-  "completed_at": "2026-11-30T19:59:22+00:00",
+  "updated_at": "2026-12-01T20:41:48+00:00",
+  "completed_at": "2026-12-01T20:41:48+00:00",
   "last_error": ""
 }

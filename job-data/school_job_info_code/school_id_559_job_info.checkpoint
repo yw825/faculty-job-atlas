@@ -339,6 +339,26 @@
     "https://jobs.tufts.edu/jobs/26633?lang=en-us": {
       "title": "Research Technician",
       "description": "Research Technician in Boston, Massachusetts | Tufts University Skip to Main Content toggle menu CLOSE About Benefits Opportunities DEI Community Open Positions An employee in this position must complete all appropriate background checks at the time of hire, promotion, or transfer. Tufts University is an equal opportunity employer. Tufts Non-Discrimination Statement Tufts Annual Security Report On Campus Safety Human Resources Office of Equal Opportunity Accessibility Privacy © Tufts University 2026 Cookies are used on this site to assist in continually improving the candidate experience and all the interaction data we store of our visitors is anonymous. Learn more about your rights on our Privacy Policy page. Okay x"
+    },
+    "https://jobs.tufts.edu/jobs/26833?lang=en-us": {
+      "title": "Research Technician – Polymer Materials and Device Fabrication",
+      "description": "Research Technician – Polymer Materials and Device Fabrication in Medford, Massachusetts | Tufts University Skip to Main Content toggle menu CLOSE About Benefits Opportunities DEI Community Open Positions An employee in this position must complete all appropriate background checks at the time of hire, promotion, or transfer. Tufts University is an equal opportunity employer. Tufts Non-Discrimination Statement Tufts Annual Security Report On Campus Safety Human Resources Office of Equal Opportunity Accessibility Privacy © Tufts University 2026 Cookies are used on this site to assist in continually improving the candidate experience and all the interaction data we store of our visitors is anonymous. Learn more about your rights on our Privacy Policy page. Okay x"
+    },
+    "https://jobs.tufts.edu/jobs/26831?lang=en-us": {
+      "title": "Research Technician -PCB Design and Embedded Systems",
+      "description": "Research Technician -PCB Design and Embedded Systems in Medford, Massachusetts | Tufts University Skip to Main Content toggle menu CLOSE About Benefits Opportunities DEI Community Open Positions An employee in this position must complete all appropriate background checks at the time of hire, promotion, or transfer. Tufts University is an equal opportunity employer. Tufts Non-Discrimination Statement Tufts Annual Security Report On Campus Safety Human Resources Office of Equal Opportunity Accessibility Privacy © Tufts University 2026 Cookies are used on this site to assist in continually improving the candidate experience and all the interaction data we store of our visitors is anonymous. Learn more about your rights on our Privacy Policy page. Okay x"
+    },
+    "https://jobs.tufts.edu/jobs/26832?lang=en-us": {
+      "title": "Research Technician - Chemical and Electrochemical Sensing",
+      "description": "Research Technician - Chemical and Electrochemical Sensing in Medford, Massachusetts | Tufts University Skip to Main Content toggle menu CLOSE About Benefits Opportunities DEI Community Open Positions An employee in this position must complete all appropriate background checks at the time of hire, promotion, or transfer. Tufts University is an equal opportunity employer. Tufts Non-Discrimination Statement Tufts Annual Security Report On Campus Safety Human Resources Office of Equal Opportunity Accessibility Privacy © Tufts University 2026 Cookies are used on this site to assist in continually improving the candidate experience and all the interaction data we store of our visitors is anonymous. Learn more about your rights on our Privacy Policy page. Okay x"
+    },
+    "https://jobs.tufts.edu/jobs/23258?lang=en-us": {
+      "title": "Student Records Coordinator - School of Arts and Sciences",
+      "description": "Student Records Coordinator - School of Arts and Sciences in Medford, Massachusetts | Tufts University Skip to Main Content toggle menu CLOSE About Benefits Opportunities DEI Community Open Positions An employee in this position must complete all appropriate background checks at the time of hire, promotion, or transfer. Tufts University is an equal opportunity employer. Tufts Non-Discrimination Statement Tufts Annual Security Report On Campus Safety Human Resources Office of Equal Opportunity Accessibility Privacy © Tufts University 2026 Cookies are used on this site to assist in continually improving the candidate experience and all the interaction data we store of our visitors is anonymous. Learn more about your rights on our Privacy Policy page. Okay x"
+    },
+    "https://jobs.tufts.edu/jobs/23763?lang=en-us": {
+      "title": "Research Technician - Department of Small Animal Clinical Sciences",
+      "description": "Research Technician - Department of Small Animal Clinical Sciences in N. Grafton, Massachusetts | Tufts University Skip to Main Content toggle menu CLOSE About Benefits Opportunities DEI Community Open Positions An employee in this position must complete all appropriate background checks at the time of hire, promotion, or transfer. Tufts University is an equal opportunity employer. Tufts Non-Discrimination Statement Tufts Annual Security Report On Campus Safety Human Resources Office of Equal Opportunity Accessibility Privacy © Tufts University 2026 Cookies are used on this site to assist in continually improving the candidate experience and all the interaction data we store of our visitors is anonymous. Learn more about your rights on our Privacy Policy page. Okay x"
     }
   },
   "rows": {
@@ -1353,11 +1373,71 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://jobs.tufts.edu/jobs/26833?lang=en-us": {
+      "school_id": 559,
+      "posting_url": "https://jobs.tufts.edu/jobs/26833?lang=en-us",
+      "job_title_in_post": "Research Technician – Polymer Materials and Device Fabrication",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://jobs.tufts.edu/jobs/26831?lang=en-us": {
+      "school_id": 559,
+      "posting_url": "https://jobs.tufts.edu/jobs/26831?lang=en-us",
+      "job_title_in_post": "Research Technician -PCB Design and Embedded Systems",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://jobs.tufts.edu/jobs/26832?lang=en-us": {
+      "school_id": 559,
+      "posting_url": "https://jobs.tufts.edu/jobs/26832?lang=en-us",
+      "job_title_in_post": "Research Technician - Chemical and Electrochemical Sensing",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://jobs.tufts.edu/jobs/23258?lang=en-us": {
+      "school_id": 559,
+      "posting_url": "https://jobs.tufts.edu/jobs/23258?lang=en-us",
+      "job_title_in_post": "Student Records Coordinator - School of Arts and Sciences",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "School of Arts and Sciences",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://jobs.tufts.edu/jobs/23763?lang=en-us": {
+      "school_id": 559,
+      "posting_url": "https://jobs.tufts.edu/jobs/23763?lang=en-us",
+      "job_title_in_post": "Research Technician - Department of Small Animal Clinical Sciences",
+      "position_type": "Lecturer",
+      "job_term": "Full-time",
+      "department_or_school": "Department of Small Animal Clinical Sciences",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 559,
   "status": "complete",
-  "updated_at": "2026-11-30T19:48:51+00:00",
-  "completed_at": "2026-11-30T19:48:51+00:00",
+  "updated_at": "2026-12-01T20:25:47+00:00",
+  "completed_at": "2026-12-01T20:25:47+00:00",
   "last_error": ""
 }

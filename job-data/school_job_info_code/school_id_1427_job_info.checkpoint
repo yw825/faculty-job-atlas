@@ -622,6 +622,21 @@
       "title": "ETS Program Coordinator",
       "description": "Posted: 11/25/2026 Location: San Antonio, TX Department: ETS BUS MGMT&COMMUNITY ENGAGEE ETS Program Coordinator",
       "department": "ETS BUS MGMT&COMMUNITY ENGAGEE"
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16889&PostingSeq=1&SiteId=21": {
+      "title": "Administrative Assistant - Laboratory Animal Resource Center (LARC)",
+      "description": "Posted: 11/30/2026 Location: San Antonio, TX Department: LABORATORY ANIMAL RESOURCE CTR Administrative Assistant - Laboratory Animal Resource Center (LARC)",
+      "department": "LABORATORY ANIMAL RESOURCE CTR"
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16885&PostingSeq=1&SiteId=21": {
+      "title": "Senior Registrar Officer",
+      "description": "Posted: 11/30/2026 Location: San Antonio, TX Department: REGISTRAR Senior Registrar Officer",
+      "department": "REGISTRAR"
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16906&PostingSeq=1&SiteId=21": {
+      "title": "Technical Staff Associate III, School of Civil & Environmental Engineering, and Construction Management",
+      "description": "Posted: 11/30/2026 Location: San Antonio, TX Department: KCEID CVL ENV ENGR & CONST MGT Technical Staff Associate III, School of Civil & Environmental Engineering, and Construction Management",
+      "department": "KCEID CVL ENV ENGR & CONST MGT"
     }
   },
   "rows": {
@@ -2120,11 +2135,47 @@
       "deadline_of_application": "",
       "posted_date": "11/25/2026",
       "position_start_date": ""
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16889&PostingSeq=1&SiteId=21": {
+      "school_id": 1427,
+      "posting_url": "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16889&PostingSeq=1&SiteId=21",
+      "job_title_in_post": "Administrative Assistant - Laboratory Animal Resource Center (LARC)",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "LABORATORY ANIMAL RESOURCE CTR",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "11/30/2026",
+      "position_start_date": ""
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16885&PostingSeq=1&SiteId=21": {
+      "school_id": 1427,
+      "posting_url": "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16885&PostingSeq=1&SiteId=21",
+      "job_title_in_post": "Senior Registrar Officer",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "REGISTRAR",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "11/30/2026",
+      "position_start_date": ""
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16906&PostingSeq=1&SiteId=21": {
+      "school_id": 1427,
+      "posting_url": "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16906&PostingSeq=1&SiteId=21",
+      "job_title_in_post": "Technical Staff Associate III, School of Civil & Environmental Engineering, and Construction Management",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "KCEID CVL ENV ENGR & CONST MGT",
+      "area_key_words": "Civil & Environmental Engineering, and Construction Management",
+      "deadline_of_application": "",
+      "posted_date": "11/30/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 1427,
   "status": "complete",
-  "updated_at": "2026-11-30T20:01:25+00:00",
-  "completed_at": "2026-11-30T20:01:25+00:00",
+  "updated_at": "2026-12-01T20:44:13+00:00",
+  "completed_at": "2026-12-01T20:44:13+00:00",
   "last_error": ""
 }

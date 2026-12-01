@@ -71,6 +71,14 @@
     "https://www.paycomonline.net/v4/ats/web.php/portal/E89EC0BE36E642B4CF9B1208D8AFD807/jobs/355985": {
       "title": "PT Admissions Coordinator",
       "description": "PT Admissions Coordinator You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/E89EC0BE36E642B4CF9B1208D8AFD807/jobs/357419": {
+      "title": "Adjunct Instructor Biology (Biological Inquiry)",
+      "description": "Adjunct Instructor Biology (Biological Inquiry) You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/E89EC0BE36E642B4CF9B1208D8AFD807/jobs/357414": {
+      "title": "Adjunct Instructor Biology (Nutrition)",
+      "description": "Adjunct Instructor Biology (Nutrition) You need to enable JavaScript to run this app."
     }
   },
   "rows": {
@@ -289,11 +297,35 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/E89EC0BE36E642B4CF9B1208D8AFD807/jobs/357419": {
+      "school_id": 279,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/E89EC0BE36E642B4CF9B1208D8AFD807/jobs/357419",
+      "job_title_in_post": "Adjunct Instructor Biology (Biological Inquiry)",
+      "position_type": "Lecturer",
+      "job_term": "Part-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/E89EC0BE36E642B4CF9B1208D8AFD807/jobs/357414": {
+      "school_id": 279,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/E89EC0BE36E642B4CF9B1208D8AFD807/jobs/357414",
+      "job_title_in_post": "Adjunct Instructor Biology (Nutrition)",
+      "position_type": "Lecturer",
+      "job_term": "Part-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 279,
   "status": "complete",
-  "updated_at": "2026-11-30T19:39:27+00:00",
-  "completed_at": "2026-11-30T19:39:27+00:00",
+  "updated_at": "2026-12-01T20:20:26+00:00",
+  "completed_at": "2026-12-01T20:20:26+00:00",
   "last_error": ""
 }

@@ -175,6 +175,14 @@
     "https://cdu.t1cloud.com/T1Default/CiAnywhere/Web/CDU/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#vet-technical-officer": {
       "title": "VET Technical Officer",
       "description": "VET Technical Officer. Charles Darwin University. Employment type: Fixed Term."
+    },
+    "https://cdu.t1cloud.com/T1Default/CiAnywhere/Web/CDU/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#professor-associate-professor-exercise-and-sport-science": {
+      "title": "Professor/ Associate Professor - Exercise and Sport Science",
+      "description": "Professor/ Associate Professor - Exercise and Sport Science. Charles Darwin University. Employment type: Continuing."
+    },
+    "https://cdu.t1cloud.com/T1Default/CiAnywhere/Web/CDU/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#student-finance-officer": {
+      "title": "Student Finance Officer",
+      "description": "Student Finance Officer. Charles Darwin University. Employment type: Continuing."
     }
   },
   "rows": {
@@ -700,11 +708,35 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://cdu.t1cloud.com/T1Default/CiAnywhere/Web/CDU/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#professor-associate-professor-exercise-and-sport-science": {
+      "school_id": 1794,
+      "posting_url": "https://cdu.t1cloud.com/T1Default/CiAnywhere/Web/CDU/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#professor-associate-professor-exercise-and-sport-science",
+      "job_title_in_post": "Professor/ Associate Professor - Exercise and Sport Science",
+      "position_type": "Associate_Professor; Full_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Exercise and Sport Science",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://cdu.t1cloud.com/T1Default/CiAnywhere/Web/CDU/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#student-finance-officer": {
+      "school_id": 1794,
+      "posting_url": "https://cdu.t1cloud.com/T1Default/CiAnywhere/Web/CDU/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#student-finance-officer",
+      "job_title_in_post": "Student Finance Officer",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1794,
   "status": "complete",
-  "updated_at": "2026-11-30T20:12:57+00:00",
-  "completed_at": "2026-11-30T20:12:57+00:00",
+  "updated_at": "2026-12-01T20:51:05+00:00",
+  "completed_at": "2026-12-01T20:51:05+00:00",
   "last_error": ""
 }

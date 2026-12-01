@@ -350,12 +350,14 @@
     "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2949527&PostingSeq=1&SiteId=1",
     "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2949157&PostingSeq=1&SiteId=1",
     "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2943071&PostingSeq=1&SiteId=1",
-    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2930991&PostingSeq=1&SiteId=1"
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2930991&PostingSeq=1&SiteId=1",
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960283&PostingSeq=1&SiteId=1"
   ],
   "school_id": 821,
   "status": "complete",
-  "updated_at": "2026-11-29T14:55:30+00:00",
+  "updated_at": "2026-12-01T19:35:14+00:00",
   "started_at": "2026-09-08T02:18:28+00:00",
-  "completed_at": "2026-11-29T14:55:30+00:00",
-  "last_error": ""
+  "completed_at": "2026-12-01T19:35:14+00:00",
+  "last_error": "",
+  "last_warning": "2026-12-01T19:35:14+00:00: board returned 45 links vs 352 before; old set kept"
 }

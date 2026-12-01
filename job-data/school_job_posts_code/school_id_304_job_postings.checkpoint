@@ -28,9 +28,9 @@
     "https://www.paycomonline.net/v4/ats/web.php/portal/39C3B08FA765F09BC547D09C6AC939C8/jobs/4273"
   ],
   "school_id": 304,
-  "status": "error",
-  "updated_at": "2026-11-30T12:08:37+00:00",
+  "status": "complete",
+  "updated_at": "2026-12-01T18:15:11+00:00",
   "started_at": "2026-09-09T05:15:13+00:00",
-  "completed_at": "2026-11-26T19:38:22+00:00",
-  "last_error": "RuntimeError: paycom portal made no job search request"
+  "completed_at": "2026-12-01T18:15:11+00:00",
+  "last_error": ""
 }

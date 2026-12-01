@@ -109,6 +109,11 @@
       "title": "Kairuruku | Postdoctoral Research Fellow",
       "description": "Explore marine microbial genomics in this fixed-term, full-time role.",
       "department": null
+    },
+    "https://ejye.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1010405": {
+      "title": "Kairuruku | Postdoctoral Research Fellow",
+      "description": "Fixed-term, full-time role conducting research in the field of synthetic biology.",
+      "department": null
     }
   },
   "rows": {
@@ -369,11 +374,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://ejye.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1010405": {
+      "school_id": 1830,
+      "posting_url": "https://ejye.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1010405",
+      "job_title_in_post": "Kairuruku | Postdoctoral Research Fellow",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "synthetic biology",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1830,
   "status": "complete",
-  "updated_at": "2026-11-30T20:29:18+00:00",
-  "completed_at": "2026-11-30T20:29:18+00:00",
+  "updated_at": "2026-12-01T21:06:53+00:00",
+  "completed_at": "2026-12-01T21:06:53+00:00",
   "last_error": ""
 }

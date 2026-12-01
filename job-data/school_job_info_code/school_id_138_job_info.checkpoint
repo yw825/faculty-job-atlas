@@ -111,6 +111,10 @@
     "https://www.paycomonline.net/v4/ats/web.php/portal/1A449B35167BB40706C055A54E4FB0DA/jobs/482753": {
       "title": "School Certifying Official",
       "description": "School Certifying Official You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/1A449B35167BB40706C055A54E4FB0DA/jobs/485112": {
+      "title": "Student Assistant, Office of International Student Services",
+      "description": "Student Assistant, Office of International Student Services You need to enable JavaScript to run this app."
     }
   },
   "rows": {
@@ -458,11 +462,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/1A449B35167BB40706C055A54E4FB0DA/jobs/485112": {
+      "school_id": 138,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/1A449B35167BB40706C055A54E4FB0DA/jobs/485112",
+      "job_title_in_post": "Student Assistant, Office of International Student Services",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "International Student Services",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 138,
   "status": "complete",
-  "updated_at": "2026-11-30T19:37:29+00:00",
-  "completed_at": "2026-11-30T19:37:29+00:00",
+  "updated_at": "2026-12-01T20:15:20+00:00",
+  "completed_at": "2026-12-01T20:15:20+00:00",
   "last_error": ""
 }

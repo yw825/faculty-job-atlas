@@ -2197,6 +2197,21 @@
       "title": "Director - Development I",
       "description": "Posted: 09/16/2026 Location: Atlanta, Georgia Department: Office of Development Director - Development I",
       "department": "Office of Development"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306480&PostingSeq=1&SiteId=03000": {
+      "title": "TEMP-Dive Master",
+      "description": "Posted: 12/01/2026 Location: Atlanta, Georgia Department: CRC-Aquatic Center TEMP-Dive Master",
+      "department": "CRC-Aquatic Center"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306431&PostingSeq=1&SiteId=03000": {
+      "title": "Talent Acquisition Consultant",
+      "description": "Posted: 11/29/2026 Location: Atlanta, Georgia Department: Administrative Service Center Talent Acquisition Consultant",
+      "department": "Administrative Service Center"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=303383&PostingSeq=1&SiteId=03000": {
+      "title": "Communications Officer",
+      "description": "Posted: 09/03/2026 Location: Atlanta, Georgia Department: Institute Communications Communications Officer",
+      "department": "Institute Communications"
     }
   },
   "rows": {
@@ -7041,11 +7056,47 @@
       "deadline_of_application": "",
       "posted_date": "09/16/2026",
       "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306480&PostingSeq=1&SiteId=03000": {
+      "school_id": 276,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306480&PostingSeq=1&SiteId=03000",
+      "job_title_in_post": "TEMP-Dive Master",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "CRC-Aquatic Center",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/01/2026",
+      "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306431&PostingSeq=1&SiteId=03000": {
+      "school_id": 276,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306431&PostingSeq=1&SiteId=03000",
+      "job_title_in_post": "Talent Acquisition Consultant",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Administrative Service Center",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "11/29/2026",
+      "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=303383&PostingSeq=1&SiteId=03000": {
+      "school_id": 276,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=303383&PostingSeq=1&SiteId=03000",
+      "job_title_in_post": "Communications Officer",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Institute Communications",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "09/03/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 276,
   "status": "complete",
-  "updated_at": "2026-11-30T19:41:14+00:00",
+  "updated_at": "2026-12-01T20:22:29+00:00",
   "last_error": "",
-  "completed_at": "2026-11-30T19:41:14+00:00"
+  "completed_at": "2026-12-01T20:22:29+00:00"
 }

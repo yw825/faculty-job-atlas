@@ -124,6 +124,11 @@
       "title": "Library Systems and Technology Librarian",
       "description": "",
       "department": null
+    },
+    "https://fa-ewur-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/3153": {
+      "title": "Custodial Team Lead",
+      "description": "",
+      "department": null
     }
   },
   "rows": {
@@ -423,11 +428,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://fa-ewur-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/3153": {
+      "school_id": 686,
+      "posting_url": "https://fa-ewur-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/3153",
+      "job_title_in_post": "Custodial Team Lead",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 686,
   "status": "complete",
-  "updated_at": "2026-11-30T19:52:27+00:00",
-  "completed_at": "2026-11-30T19:52:27+00:00",
+  "updated_at": "2026-12-01T20:29:47+00:00",
+  "completed_at": "2026-12-01T20:29:47+00:00",
   "last_error": ""
 }

@@ -804,6 +804,51 @@
       "title": "Postdoctoral Fellow",
       "description": "A Postdoctoral Fellow position available in the Department of Pathology and Laboratory Medicine at Tulane University School of Medicine. ",
       "department": null
+    },
+    "https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2211": {
+      "title": "Assistant Professor",
+      "description": "This specialty is mission critical to our residency program per ACGME rules. The Cornea Specialist will  provide treatment of Complex Corneal Diseases, specialized management of conditions like keratoconus, corneal dystrophies, and severe ocular surface disorders. Performing sight-saving procedures that include full-thickness or partial-thickness corneal transplants (such as DSEK, DMEK, and penetrating keratoplasty). Also treats conditions such as fungal or bacterial keratitis, deep corneal ulcers, or chemical/physical trauma can cause permanent scarring or vision loss.",
+      "department": null
+    },
+    "https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2294": {
+      "title": "Department Chair and Martinez Endowed Chair of Biomedical Engineering",
+      "description": "Tulane University, one of the nation's premier research institutions, seeks a collaborative and interdisciplinary scholar to serve within the School of Science and Engineering as the Department Chair and John and Elsie Martinez Endowed Chair of Biomedical Engineering. The successful candidate will be an accomplished scholar who can provide visionary and strategic leadership to elevate the Department's research, education, and service missions. There is a strong preference for candidates whose research aligns with one or more of the following priority areas: artificial intelligence and biomedical computing, data science, and digital health; neural engineering, neuroscience, and brain-computer interfaces; precision and clinical health technology development and testing; women's health and healthy aging technologies; and translational innovation and entrepreneurship.",
+      "department": null
+    },
+    "https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2333": {
+      "title": "Open Rank Search: Instructor/Assistant/Associate Professor of Medicine - Hospital Medicine",
+      "description": "The Division of General Internal Medicine & Hospital Medicine at Tulane University School of Medicine is seeking board certified/board eligible Internal Medicine physicians to join our Academic Hospitalist team. This opportunity is designed for physicians who want to build a strong foundation in academic medicine while developing their skills as clinicians, educators, and future leaders. New faculty will join a collaborative hospital medicine team with opportunities for mentorship, teaching, quality improvement, scholarship, and professional development.",
+      "department": null
+    },
+    "https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2359": {
+      "title": "Assistant Professor of Anesthesiology",
+      "description": "The Department of Anesthesiology at Tulane University School of Medicine is seeking qualified anesthesiologists who are committed to providing high-quality patient care and contributing to the education and training of future physicians.",
+      "department": null
+    },
+    "https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2361": {
+      "title": "Assistant Professor of Anesthesiology-Cardiac 1",
+      "description": "The Department of Anesthesiology at Tulane University School of Medicine is seeking qualified anesthesiologists who are committed to providing high-quality patient care and contributing to the education and training of future physicians. ",
+      "department": null
+    },
+    "https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2377": {
+      "title": "Assistant Professor-Neurointerventionalist",
+      "description": "The Department of Neurosurgery at Tulane University School of Medicine in New Orleans, Louisiana, is seeking a board-certified or board-eligible Neurointerventionalist to join its growing academic faculty.",
+      "department": null
+    },
+    "https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2375": {
+      "title": "Postdoctoral Fellow",
+      "description": "",
+      "department": null
+    },
+    "https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2376": {
+      "title": "Postdoctoral Fellow",
+      "description": "",
+      "department": null
+    },
+    "https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2378": {
+      "title": "Assistant Professor-Endovascular",
+      "description": "The Department of Neurosurgery at Tulane University School of Medicine in New Orleans, Louisiana, is seeking a board-certified or board-eligible Vascular Neurosurgeon to join its growing academic faculty. ",
+      "department": null
     }
   },
   "rows": {
@@ -2734,11 +2779,119 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2211": {
+      "school_id": 521,
+      "posting_url": "https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2211",
+      "job_title_in_post": "Assistant Professor",
+      "position_type": "Assistant_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2294": {
+      "school_id": 521,
+      "posting_url": "https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2294",
+      "job_title_in_post": "Department Chair and Martinez Endowed Chair of Biomedical Engineering",
+      "position_type": "Full_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Biomedical Engineering",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2333": {
+      "school_id": 521,
+      "posting_url": "https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2333",
+      "job_title_in_post": "Open Rank Search: Instructor/Assistant/Associate Professor of Medicine - Hospital Medicine",
+      "position_type": "Assistant_Professor; Associate_Professor; Full_Professor; Lecturer",
+      "job_term": "Full-time",
+      "department_or_school": "Division of General Internal Medicine & Hospital Medicine",
+      "area_key_words": "Medicine",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2359": {
+      "school_id": 521,
+      "posting_url": "https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2359",
+      "job_title_in_post": "Assistant Professor of Anesthesiology",
+      "position_type": "Assistant_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "Department of Anesthesiology",
+      "area_key_words": "Anesthesiology",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2361": {
+      "school_id": 521,
+      "posting_url": "https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2361",
+      "job_title_in_post": "Assistant Professor of Anesthesiology-Cardiac 1",
+      "position_type": "Assistant_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "Department of Anesthesiology",
+      "area_key_words": "Anesthesiology-Cardiac 1",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2377": {
+      "school_id": 521,
+      "posting_url": "https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2377",
+      "job_title_in_post": "Assistant Professor-Neurointerventionalist",
+      "position_type": "Assistant_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "Department of Neurosurgery",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2375": {
+      "school_id": 521,
+      "posting_url": "https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2375",
+      "job_title_in_post": "Postdoctoral Fellow",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2376": {
+      "school_id": 521,
+      "posting_url": "https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2376",
+      "job_title_in_post": "Postdoctoral Fellow",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2378": {
+      "school_id": 521,
+      "posting_url": "https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2378",
+      "job_title_in_post": "Assistant Professor-Endovascular",
+      "position_type": "Assistant_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "Department of Neurosurgery",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 521,
   "status": "complete",
-  "updated_at": "2026-11-30T19:48:55+00:00",
-  "completed_at": "2026-11-30T19:48:55+00:00",
+  "updated_at": "2026-12-01T20:23:33+00:00",
+  "completed_at": "2026-12-01T20:23:33+00:00",
   "last_error": ""
 }

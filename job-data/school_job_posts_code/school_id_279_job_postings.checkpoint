@@ -1,5 +1,7 @@
 {
   "links": [
+    "https://www.paycomonline.net/v4/ats/web.php/portal/E89EC0BE36E642B4CF9B1208D8AFD807/jobs/357419",
+    "https://www.paycomonline.net/v4/ats/web.php/portal/E89EC0BE36E642B4CF9B1208D8AFD807/jobs/357414",
     "https://www.paycomonline.net/v4/ats/web.php/portal/E89EC0BE36E642B4CF9B1208D8AFD807/jobs/355985",
     "https://www.paycomonline.net/v4/ats/web.php/portal/E89EC0BE36E642B4CF9B1208D8AFD807/jobs/355389",
     "https://www.paycomonline.net/v4/ats/web.php/portal/E89EC0BE36E642B4CF9B1208D8AFD807/jobs/355274",
@@ -8,7 +10,6 @@
     "https://www.paycomonline.net/v4/ats/web.php/portal/E89EC0BE36E642B4CF9B1208D8AFD807/jobs/354219",
     "https://www.paycomonline.net/v4/ats/web.php/portal/E89EC0BE36E642B4CF9B1208D8AFD807/jobs/351165",
     "https://www.paycomonline.net/v4/ats/web.php/portal/E89EC0BE36E642B4CF9B1208D8AFD807/jobs/351119",
-    "https://www.paycomonline.net/v4/ats/web.php/portal/E89EC0BE36E642B4CF9B1208D8AFD807/jobs/348479",
     "https://www.paycomonline.net/v4/ats/web.php/portal/E89EC0BE36E642B4CF9B1208D8AFD807/jobs/334429",
     "https://www.paycomonline.net/v4/ats/web.php/portal/E89EC0BE36E642B4CF9B1208D8AFD807/jobs/333566",
     "https://www.paycomonline.net/v4/ats/web.php/portal/E89EC0BE36E642B4CF9B1208D8AFD807/jobs/286802",
@@ -16,9 +17,9 @@
     "https://www.paycomonline.net/v4/ats/web.php/portal/E89EC0BE36E642B4CF9B1208D8AFD807/jobs/145366"
   ],
   "school_id": 279,
-  "status": "error",
-  "updated_at": "2026-11-30T08:33:59+00:00",
+  "status": "complete",
+  "updated_at": "2026-12-01T18:10:24+00:00",
   "started_at": "2026-09-08T01:29:06+00:00",
-  "completed_at": "2026-11-11T18:10:05+00:00",
-  "last_error": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.paycomonline.net/v4/ats/web.php/jobs?clientkey=E89EC0BE36E642B4CF9B1208D8AFD807\", waiting until \"domcontentloaded\"\n"
+  "completed_at": "2026-12-01T18:10:24+00:00",
+  "last_error": ""
 }
