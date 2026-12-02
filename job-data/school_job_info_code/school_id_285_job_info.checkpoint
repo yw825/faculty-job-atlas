@@ -924,6 +924,16 @@
       "title": "Student Assistant - Theatre Program Costume Scene Shop",
       "description": "Posted: 03/13/2026 Location: UWG Recruiting Location Department: Visual & Performing Arts Student Assistant - Theatre Program Costume Scene Shop",
       "department": "Visual & Performing Arts"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306415&PostingSeq=1&SiteId=54000": {
+      "title": "Assistant Professor Hydrogeology",
+      "description": "Posted: 12/02/2026 Location: UWG Recruiting Location Department: College of MCS Dean's Office Assistant Professor Hydrogeology",
+      "department": "College of MCS Dean's Office"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306492&PostingSeq=1&SiteId=54000": {
+      "title": "Graduate Assistant for ORSP- Grants Accounting and Financial Compliance (Beg Spring 2027)",
+      "description": "Posted: 12/01/2026 Location: UWG Recruiting Location Department: Research & Sponsored Projects Graduate Assistant for ORSP- Grants Accounting and Financial Compliance (Beg Spring 2027)",
+      "department": "Research & Sponsored Projects"
     }
   },
   "rows": {
@@ -3146,11 +3156,35 @@
       "deadline_of_application": "",
       "posted_date": "03/13/2026",
       "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306415&PostingSeq=1&SiteId=54000": {
+      "school_id": 285,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306415&PostingSeq=1&SiteId=54000",
+      "job_title_in_post": "Assistant Professor Hydrogeology",
+      "position_type": "Assistant_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "College of MCS Dean's Office",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/02/2026",
+      "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306492&PostingSeq=1&SiteId=54000": {
+      "school_id": 285,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306492&PostingSeq=1&SiteId=54000",
+      "job_title_in_post": "Graduate Assistant for ORSP- Grants Accounting and Financial Compliance (Beg Spring 2027)",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Research & Sponsored Projects",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/01/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 285,
   "status": "complete",
-  "updated_at": "2026-12-01T20:19:55+00:00",
+  "updated_at": "2026-12-02T21:28:03+00:00",
   "last_error": "",
-  "completed_at": "2026-12-01T20:19:55+00:00"
+  "completed_at": "2026-12-02T21:28:03+00:00"
 }

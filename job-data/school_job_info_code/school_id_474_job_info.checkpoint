@@ -35,6 +35,10 @@
     "https://www.paycomonline.net/v4/ats/web.php/portal/AB201C499D53A5D603D5BE296513B383/jobs/424189": {
       "title": "User Support Specialist",
       "description": "User Support Specialist You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/AB201C499D53A5D603D5BE296513B383/jobs/448549": {
+      "title": "Assistant Dean for Nursing",
+      "description": "Assistant Dean for Nursing You need to enable JavaScript to run this app."
     }
   },
   "rows": {
@@ -145,11 +149,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/AB201C499D53A5D603D5BE296513B383/jobs/448549": {
+      "school_id": 474,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/AB201C499D53A5D603D5BE296513B383/jobs/448549",
+      "job_title_in_post": "Assistant Dean for Nursing",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 474,
   "status": "complete",
-  "updated_at": "2026-12-01T20:24:11+00:00",
-  "completed_at": "2026-12-01T20:24:11+00:00",
+  "updated_at": "2026-12-02T21:32:54+00:00",
+  "completed_at": "2026-12-02T21:32:54+00:00",
   "last_error": ""
 }

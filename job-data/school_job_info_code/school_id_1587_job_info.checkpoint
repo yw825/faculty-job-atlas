@@ -334,6 +334,11 @@
       "title": "Assistant/Associate Professor in Indigenous Studies",
       "description": "",
       "department": null
+    },
+    "https://iaejup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UOA-Careers/job/4702": {
+      "title": "Endowed Chair (Assistant/Associate Professor) in Indigenous Forestry",
+      "description": "",
+      "department": null
     }
   },
   "rows": {
@@ -1130,11 +1135,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://iaejup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UOA-Careers/job/4702": {
+      "school_id": 1587,
+      "posting_url": "https://iaejup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UOA-Careers/job/4702",
+      "job_title_in_post": "Endowed Chair (Assistant/Associate Professor) in Indigenous Forestry",
+      "position_type": "Assistant_Professor; Associate_Professor; Full_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Indigenous Forestry",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1587,
   "status": "complete",
-  "updated_at": "2026-12-01T20:55:05+00:00",
-  "completed_at": "2026-12-01T20:55:05+00:00",
+  "updated_at": "2026-12-02T21:57:19+00:00",
+  "completed_at": "2026-12-02T21:57:19+00:00",
   "last_error": ""
 }

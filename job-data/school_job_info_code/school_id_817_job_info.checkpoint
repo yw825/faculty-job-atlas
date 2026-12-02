@@ -147,6 +147,18 @@
     "https://www.paycomonline.net/v4/ats/web.php/portal/F9BC0E3EF21EBFD06396ABA365BF2DCF/jobs/177007": {
       "title": "Adjunct- Spanish",
       "description": "Adjunct- Spanish You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/F9BC0E3EF21EBFD06396ABA365BF2DCF/jobs/177085": {
+      "title": "Adjunct-BAUD",
+      "description": "Adjunct-BAUD You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/F9BC0E3EF21EBFD06396ABA365BF2DCF/jobs/177065": {
+      "title": "Adjunct-Administration of Public Health",
+      "description": "Adjunct-Administration of Public Health You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/F9BC0E3EF21EBFD06396ABA365BF2DCF/jobs/177057": {
+      "title": "Adjunct-BAUD",
+      "description": "Adjunct-BAUD You need to enable JavaScript to run this app."
     }
   },
   "rows": {
@@ -590,11 +602,47 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/F9BC0E3EF21EBFD06396ABA365BF2DCF/jobs/177085": {
+      "school_id": 817,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/F9BC0E3EF21EBFD06396ABA365BF2DCF/jobs/177085",
+      "job_title_in_post": "Adjunct-BAUD",
+      "position_type": "Lecturer",
+      "job_term": "Part-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/F9BC0E3EF21EBFD06396ABA365BF2DCF/jobs/177065": {
+      "school_id": 817,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/F9BC0E3EF21EBFD06396ABA365BF2DCF/jobs/177065",
+      "job_title_in_post": "Adjunct-Administration of Public Health",
+      "position_type": "Lecturer",
+      "job_term": "Part-time",
+      "department_or_school": "",
+      "area_key_words": "Public Health",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/F9BC0E3EF21EBFD06396ABA365BF2DCF/jobs/177057": {
+      "school_id": 817,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/F9BC0E3EF21EBFD06396ABA365BF2DCF/jobs/177057",
+      "job_title_in_post": "Adjunct-BAUD",
+      "position_type": "Lecturer",
+      "job_term": "Part-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 817,
   "status": "complete",
-  "updated_at": "2026-12-01T20:32:18+00:00",
-  "completed_at": "2026-12-01T20:32:18+00:00",
+  "updated_at": "2026-12-02T21:40:34+00:00",
+  "completed_at": "2026-12-02T21:40:34+00:00",
   "last_error": ""
 }

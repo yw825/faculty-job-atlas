@@ -1649,6 +1649,26 @@
       "title": "PhD scholarship in Field Investigation and Remediation of PFAS-Contaminated Sites - DTU Sustain",
       "description": "Join DTU Sustain as a PhD student and help develop solutions for PFAS-contaminated sites that pose a risk to groundwater resources. Build expertise in field investigations, laboratory experiments, and remediation technologies while tackling a key environmental challenge.",
       "department": null
+    },
+    "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8717": {
+      "title": "Laboratory Assistant - DTU Bioengineering",
+      "description": "Join DTU Bioengineering and IBIS as a laboratory assistant.",
+      "department": null
+    },
+    "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8737": {
+      "title": "Academic Employee – Research Support and Data Coordination at DAWN - DTU Space",
+      "description": "Support DAWN at DTU Space by coordinating scientific survey data, maintaining archives and backups, testing data reduction pipelines, organising project meetings and providing technical and administrative support.",
+      "department": null
+    },
+    "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8740": {
+      "title": "PhD scholarship in Strength, Microstructure, Heat Transfer and Corrosion in a 2-Metal AM Component (MultiMAM DC-3) - DTU Construct",
+      "description": "Join DTU and the European MultiMAM Doctoral Network to develop next-generation large-scale multi-material 3D printing (MMAM). You will. quantify the potential in MMAM for development of advanced cooling components by addressing the underexplored area of heat transfer and corrosion in multilayered MMAM parts.",
+      "department": null
+    },
+    "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8742": {
+      "title": "Postdoc in Spatiotemporal Modelling of Extreme Rainfall - DTU Compute",
+      "description": "Would you like to utilize your skills in data science for the benefit of society in preparing for future climate changes? At DTU Compute, we are looking for a  talented and motivated postdoc to contribute to the STEM-NEXT project, where we aim to establish a new interdisciplinary research direction that positions Denmark at the forefront of next‑generation climate services, by merging advanced statistical modelling with hydrology and atmospheric science. ",
+      "department": null
     }
   },
   "rows": {
@@ -5576,11 +5596,59 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8717": {
+      "school_id": 1669,
+      "posting_url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8717",
+      "job_title_in_post": "Laboratory Assistant - DTU Bioengineering",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8737": {
+      "school_id": 1669,
+      "posting_url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8737",
+      "job_title_in_post": "Academic Employee – Research Support and Data Coordination at DAWN - DTU Space",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8740": {
+      "school_id": 1669,
+      "posting_url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8740",
+      "job_title_in_post": "PhD scholarship in Strength, Microstructure, Heat Transfer and Corrosion in a 2-Metal AM Component (MultiMAM DC-3) - DTU Construct",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Strength, Microstructure, Heat Transfer and Corrosion in a 2-Metal AM Component",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8742": {
+      "school_id": 1669,
+      "posting_url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8742",
+      "job_title_in_post": "Postdoc in Spatiotemporal Modelling of Extreme Rainfall - DTU Compute",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Spatiotemporal Modelling of Extreme Rainfall",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1669,
   "status": "complete",
-  "updated_at": "2026-12-01T20:59:11+00:00",
-  "completed_at": "2026-12-01T20:59:11+00:00",
+  "updated_at": "2026-12-02T22:00:09+00:00",
+  "completed_at": "2026-12-02T22:00:09+00:00",
   "last_error": ""
 }

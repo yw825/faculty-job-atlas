@@ -22,10 +22,10 @@
     "https://my.corehr.com/pls/esbsheseturecruit/erq_jobspec_version_4.jobspec?p_id=043024",
     "https://my.corehr.com/pls/esbsheseturecruit/erq_jobspec_version_4.jobspec?p_id=042944"
   ],
-  "status": "complete",
+  "status": "error",
   "school_id": 1915,
-  "updated_at": "2026-12-01T19:56:09+00:00",
+  "updated_at": "2026-12-02T21:02:52+00:00",
   "started_at": "2026-10-09T17:49:38+00:00",
   "completed_at": "2026-12-01T19:56:09+00:00",
-  "last_error": ""
+  "last_error": "RuntimeError: corehr: no callErecruitDoSearch form on https://my.corehr.com/pls/esbsheseturecruit/erq_search_package.search_form?p_company=1&p_internal_external=E"
 }

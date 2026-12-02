@@ -2523,6 +2523,14 @@
     "https://apply.interfolio.com/198250": {
       "title": "Postdoctoral Associate | Quantum Institute",
       "description": "Department: New York University: NYU - NY: Office of the President: Office of Global Science and Technology: Quantum Institute Location: New York, NY Posted: Nov 30, 2026 Seeking \"Expression of Interest\" from postdoctoral researchers interested in Quantum Physics at the Quantum Institute at NYU. The Quantum Institute seeks to create a highly stimulating environment that engages the best and brightest faculty and students to conduct deep and impactful research. This position is part of a collaborative research project between NVIDIA researchers and NYU faculty in the Quantum Institute. It involves expertise in quantum algorithms at the intersection of analytical methods and computational sciences. Areas of interest include: algorithms for fault-tolerant quantum computers, research at the intersection of quantum and artificial intelligence, computational benchmarks with state-of-the-art quantum and classical results. Completion of PhD in Physics, Computer Science, Engineering, Mathematics, or other discipline aligned with Quantum Institute faculty research by the start date. Please follow instructions in the Interfolio application and upload the following documents: A brief cover letter (no more than one (1) page) Your curriculum vitae Your research statement (1-2 pages) One (1) sample publication Two (2) contact references"
+    },
+    "https://apply.interfolio.com/198258": {
+      "title": "Postdoctoral Associate (Huang Lab)",
+      "description": "Department: New York University: NYU - NY: Arts and Science (A&S): Biology and Genomics Location: New York, NY Posted: Dec 01, 2026 Deadline: Dec 07, 2026 The Huang lab at NYU Biology is looking for a highly motivated and independent individual to work as a Postdoctoral Associate. This position is based in New York and the selected candidate will be expected to work onsite as of their effective start date. This position is for a post-PhD trainee preparing for a research scientist career path. The planned position will provide a transition to career independence through the development of professional skills; supervision by senior scientist incorporating individual development plan in support of training goals and those of faculty mentor; and publication of research findings/scholarship during postdoc appointment period. Research in the Huang lab combines experimental and computational approaches to study transcriptional regulation in plant systems. Our work primarily uses DAP-seq (DNA affinity purification sequencing) and related methods, together with single-cell genomics approaches. Planned projects will focus on mechanisms of transcriptional regulation by combinations of transcription factors in growth and defense response, as well as applying AI/ML models to predict cis-regulatory elements in plant genomes and experimentally validating the predictions. Our research primarily uses the model plant Arabidopsis thaliana. Funded projects are supported by NIH grants focused on mechanisms of transcription, as well as collaborative NSF and DOE grants that extend this work to agricultural and bioenergy crops. In compliance with NYC’s Pay Transparency Act, the annual base salary range for this position is $66,000-68,000. New York University considers factors such as (but not limited to) the specific grant funding and the terms of the research grant when extending an offer. We welcome applications from international candidates; however, please note that NYU is not an E-Verify employer and therefore unable to support STEM OPT extensions. This position is based in New York and the selected candidate will be expected to work onsite as of their effective start date. The ideal candidate will hold a PhD in plant biology, genetics/genomics, molecular biology, or a related field; demonstrate research productivity, including first- or co-first-author peer-reviewed publication(s); and have prior research experience in one or more of the following areas: molecular cloning, confocal microscopy, protein expression and purification, biochemical or molecular interaction assays, sequencing-based genomic assays, analysis of high-throughput sequencing data, basic statistics, computer programming/computational analysis, and machine learning. Experience working with Arabidopsis, plant genomic data, and/or single-cell genomics is a strong plus. Candidates with predominantly experimental or computational backgrounds are encouraged to apply. The position is expected to continue for multiple years, contingent upon satisfactory performance and continued funding. Please upload your application materials via Interfolio. Include the following items: 1) CV including a list of publications; 2) a short summary of your present and future research interests; 3) a list of three references and their contact information."
+    },
+    "https://apply.interfolio.com/198273": {
+      "title": "Assistant Research Scientist/Scholar Part Time Non-exempt (Abreu Lab)",
+      "description": "Department: New York University: NYU - NY: Arts and Science (A&S): Biology and Genomics Location: New York, NY Posted: Dec 01, 2026 Deadline: Dec 07, 2026 The Abreu lab is seeking to fill a part-time Assistant Research Scientist position for a project on microbial ecology. The candidate is expected to have experience with Python to run computer simulations. This position is based in New York and the selected candidate will be expected to work onsite as of their effective start date. Responsibilities may include running simulations in Python, producing plots, and meeting with the Abreu lab and Dr. Abreu regularly. The candidate should have an undergraduate degree in some field of biology. A master’s degree is preferred. In compliance with NYC’s Pay Transparency Act the annual base salary range for this position is $18-22 for 20 hours per week. New York University considers factors such as (but not limited to) the specific grant funding and the terms of the research grant when extending an offer. We welcome applications from international candidates; however, please note that NYU is not an E-Verify employer and therefore unable to support STEM OPT extensions. This position is based in New York and the selected candidate will be expected to work onsite as of their effective start date. Qualifications being sought are proficiency in Python, past classes in calculus and other math classes, and exposure to biology research. The researcher hired for the position will help Dr. Abreu with a modeling project to understand microbial cross-feeding. Those interested in the position should submit a CV, cover letter, and contact information for three references."
     }
   },
   "rows": {
@@ -10078,11 +10086,35 @@
       "deadline_of_application": "",
       "posted_date": "Nov 30, 2026",
       "position_start_date": ""
+    },
+    "https://apply.interfolio.com/198258": {
+      "school_id": 970,
+      "posting_url": "https://apply.interfolio.com/198258",
+      "job_title_in_post": "Postdoctoral Associate (Huang Lab)",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Huang lab combines experimental; molecular interaction assays",
+      "deadline_of_application": "Dec 07, 2026",
+      "posted_date": "Dec 01, 2026",
+      "position_start_date": ""
+    },
+    "https://apply.interfolio.com/198273": {
+      "school_id": 970,
+      "posting_url": "https://apply.interfolio.com/198273",
+      "job_title_in_post": "Assistant Research Scientist/Scholar Part Time Non-exempt (Abreu Lab)",
+      "position_type": "Lecturer",
+      "job_term": "Part-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "Dec 07, 2026",
+      "posted_date": "Dec 01, 2026",
+      "position_start_date": ""
     }
   },
   "school_id": 970,
   "status": "complete",
-  "updated_at": "2026-12-01T20:35:40+00:00",
-  "completed_at": "2026-12-01T20:35:40+00:00",
+  "updated_at": "2026-12-02T21:42:55+00:00",
+  "completed_at": "2026-12-02T21:42:55+00:00",
   "last_error": ""
 }

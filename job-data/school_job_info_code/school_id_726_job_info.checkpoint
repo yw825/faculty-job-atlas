@@ -129,6 +129,11 @@
       "title": "POST DOCTORAL FELLOW - Computer Science #00098785",
       "description": "Posted: 11/20/2026 Location: Rolla Department: Computer Science POST DOCTORAL FELLOW - Computer Science #00098785",
       "department": "Computer Science"
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/ROLLA/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61864&PostingSeq=1&SiteId=10": {
+      "title": "LECTURER - Mining and Explosives Engineering #00098798",
+      "description": "Posted: 12/01/2026 Location: Rolla Department: Mining & Explosives Engr LECTURER - Mining and Explosives Engineering #00098798",
+      "department": "Mining & Explosives Engr"
     }
   },
   "rows": {
@@ -442,11 +447,23 @@
       "deadline_of_application": "",
       "posted_date": "11/20/2026",
       "position_start_date": ""
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/ROLLA/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61864&PostingSeq=1&SiteId=10": {
+      "school_id": 726,
+      "posting_url": "https://erecruit.umsystem.edu/psc/tamext/ROLLA/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61864&PostingSeq=1&SiteId=10",
+      "job_title_in_post": "LECTURER - Mining and Explosives Engineering #00098798",
+      "position_type": "Lecturer",
+      "job_term": "Full-time",
+      "department_or_school": "Mining & Explosives Engr",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/01/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 726,
   "status": "complete",
-  "updated_at": "2026-12-01T20:33:38+00:00",
-  "completed_at": "2026-12-01T20:33:38+00:00",
+  "updated_at": "2026-12-02T21:39:48+00:00",
+  "completed_at": "2026-12-02T21:39:48+00:00",
   "last_error": ""
 }

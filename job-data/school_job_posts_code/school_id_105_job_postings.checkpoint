@@ -36,7 +36,6 @@
     "https://recruit.apo.ucla.edu/JPF11021",
     "https://recruit.apo.ucla.edu/JPF11029",
     "https://recruit.apo.ucla.edu/JPF11030",
-    "https://recruit.apo.ucla.edu/JPF11038",
     "https://recruit.apo.ucla.edu/JPF11057",
     "https://recruit.apo.ucla.edu/JPF11058",
     "https://recruit.apo.ucla.edu/JPF11060",
@@ -64,7 +63,6 @@
     "https://recruit.apo.ucla.edu/JPF11116",
     "https://recruit.apo.ucla.edu/JPF11118",
     "https://recruit.apo.ucla.edu/JPF11120",
-    "https://recruit.apo.ucla.edu/JPF11124",
     "https://recruit.apo.ucla.edu/JPF11125",
     "https://recruit.apo.ucla.edu/JPF11127",
     "https://recruit.apo.ucla.edu/JPF11129",
@@ -163,7 +161,6 @@
     "https://recruit.apo.ucla.edu/JPF11370",
     "https://recruit.apo.ucla.edu/JPF11371",
     "https://recruit.apo.ucla.edu/JPF11372",
-    "https://recruit.apo.ucla.edu/JPF11373",
     "https://recruit.apo.ucla.edu/JPF11374",
     "https://recruit.apo.ucla.edu/JPF11376",
     "https://recruit.apo.ucla.edu/JPF11377",
@@ -241,12 +238,14 @@
     "https://recruit.apo.ucla.edu/JPF11484",
     "https://recruit.apo.ucla.edu/JPF11485",
     "https://recruit.apo.ucla.edu/JPF11489",
-    "https://recruit.apo.ucla.edu/JPF11491"
+    "https://recruit.apo.ucla.edu/JPF11491",
+    "https://recruit.apo.ucla.edu/JPF11495",
+    "https://recruit.apo.ucla.edu/JPF11497"
   ],
   "school_id": 105,
   "status": "complete",
-  "updated_at": "2026-12-01T18:03:38+00:00",
+  "updated_at": "2026-12-02T18:41:29+00:00",
   "started_at": "2026-09-08T17:41:05+00:00",
-  "completed_at": "2026-12-01T18:03:38+00:00",
+  "completed_at": "2026-12-02T18:41:29+00:00",
   "last_error": ""
 }

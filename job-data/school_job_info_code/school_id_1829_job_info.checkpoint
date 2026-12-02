@@ -307,6 +307,18 @@
     "https://massey.t1cloud.com/T1Default/CiAnywhere/Web/MASSEY/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#JR-2622": {
       "title": "Technician – Digital Creative Technologies",
       "description": "Closing Date: 06/12/2026 Department: CoCA - Technical Services Technician – Digital Creative Technologies. Massey University. 06-Dec-2026 12:29 PM | JR-2622 | Technician – Digital Creative Technologies | Massey University | CoCA - Technical Services | Fixed-Term"
+    },
+    "https://massey.t1cloud.com/T1Default/CiAnywhere/Web/MASSEY/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#JR-2503": {
+      "title": "IP Development Manager",
+      "description": "Closing Date: 17/12/2026 Department: DVCRE - Enterprise IP Development Manager. Massey University. 17-Dec-2026 11:00 PM | JR-2503 | IP Development Manager | Massey University | DVCRE - Enterprise | Fixed-Term"
+    },
+    "https://massey.t1cloud.com/T1Default/CiAnywhere/Web/MASSEY/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#JR-2554": {
+      "title": "Senior Lecturer/Associate Professor Agribusiness – Horticultural Production & Science– NWAFU",
+      "description": "Closing Date: 18/01/2027 Department: SAE - Farm and Agribusiness - Team 2 Senior Lecturer/Associate Professor Agribusiness – Horticultural Production & Science– NWAFU. Massey University. 18-Jan-2027 11:00 PM | JR-2554 | Senior Lecturer/Associate Professor Agribusiness – Horticultural Production & Science– NWAFU | Massey University | SAE - Farm and Agribusiness - Team 2 | Ongoing"
+    },
+    "https://massey.t1cloud.com/T1Default/CiAnywhere/Web/MASSEY/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#JR-2553": {
+      "title": "Senior Lecturer/Associate Professor in Plant & Horticultural Science – NWAFU",
+      "description": "Closing Date: 18/01/2027 Department: SAE - Farm and Agribusiness - Team 2 Senior Lecturer/Associate Professor in Plant & Horticultural Science – NWAFU. Massey University. 18-Jan-2027 11:00 PM | JR-2553 | Senior Lecturer/Associate Professor in Plant & Horticultural Science – NWAFU | Massey University | SAE - Farm and Agribusiness - Team 2 | Ongoing"
     }
   },
   "rows": {
@@ -1219,11 +1231,47 @@
       "deadline_of_application": "06/12/2026",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://massey.t1cloud.com/T1Default/CiAnywhere/Web/MASSEY/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#JR-2503": {
+      "school_id": 1829,
+      "posting_url": "https://massey.t1cloud.com/T1Default/CiAnywhere/Web/MASSEY/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#JR-2503",
+      "job_title_in_post": "IP Development Manager",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "17/12/2026",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://massey.t1cloud.com/T1Default/CiAnywhere/Web/MASSEY/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#JR-2554": {
+      "school_id": 1829,
+      "posting_url": "https://massey.t1cloud.com/T1Default/CiAnywhere/Web/MASSEY/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#JR-2554",
+      "job_title_in_post": "Senior Lecturer/Associate Professor Agribusiness – Horticultural Production & Science– NWAFU",
+      "position_type": "Associate_Professor; Lecturer",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "18/01/2027",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://massey.t1cloud.com/T1Default/CiAnywhere/Web/MASSEY/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#JR-2553": {
+      "school_id": 1829,
+      "posting_url": "https://massey.t1cloud.com/T1Default/CiAnywhere/Web/MASSEY/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#JR-2553",
+      "job_title_in_post": "Senior Lecturer/Associate Professor in Plant & Horticultural Science – NWAFU",
+      "position_type": "Associate_Professor; Lecturer",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Plant & Horticultural Science",
+      "deadline_of_application": "18/01/2027",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1829,
   "status": "complete",
-  "updated_at": "2026-12-01T21:06:38+00:00",
-  "completed_at": "2026-12-01T21:06:38+00:00",
+  "updated_at": "2026-12-02T22:06:34+00:00",
+  "completed_at": "2026-12-02T22:06:34+00:00",
   "last_error": ""
 }

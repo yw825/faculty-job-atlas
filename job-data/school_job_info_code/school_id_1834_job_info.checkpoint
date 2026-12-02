@@ -1149,6 +1149,36 @@
       "title": "Senior Student Development Officer, Office of Student Affairs",
       "description": "This position sits under the Student Affairs at our Kowloon Tong campus. The core responsibilities include administrating the provision and evaluation of co-curricular learning programme.",
       "department": null
+    },
+    "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270352": {
+      "title": "Manager, Knowledge Transfer Office",
+      "description": "This position sits under the Knowledge Transfer Office at our Kowloon Tong campus. The core responsibilities include working closely with the HKBU academic staff and researchers, evaluate their technologies, assess industry and market demands, develop, support and realise the commercialisation roadmaps.",
+      "department": null
+    },
+    "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270359": {
+      "title": "Post-doctoral Research Fellow (Traditional Chinese Medicine), Academy of Visual Arts",
+      "description": "This position sits under the Academy of Visual Arts at our Kowloon Tong campus. The core responsibilities include working on an international arts–science project involving Hong Kong and Switzerland, alongside research teams, scientific advisors and an in-house design studio.",
+      "department": null
+    },
+    "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270360": {
+      "title": "Post-doctoral Research Fellow (Embodied AI and Artificial Agency)",
+      "description": "This position sits under the Academy of Visual Arts at our Kowloon Tong campus. The core responsibilities include building and evaluating machine-learning models of skilled action from motion, audio, and pose analysis data for technique assessment, and report accuracy, confusion, and failure cases.",
+      "department": null
+    },
+    "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270361": {
+      "title": "Post-doctoral Research Fellow (Swarm Robotic Response), Academy of Visual Arts",
+      "description": "This position sits under the Academy of Visual Arts at our Kowloon Tong campus. The core responsibilities include stabilising a minimal fleet of drawing robots that can read a gesture field, deposit marks, and communicate via the ESP-NOW protocol.",
+      "department": null
+    },
+    "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270366": {
+      "title": "Manager, University Engagement Office",
+      "description": "This position sits under the University Engagement Office at our Kowloon Tong campus. The core responsibilities include assisting in the formulation, execution, and review of the University's comprehensive strategies for engagement, communication, marketing, and branding.",
+      "department": null
+    },
+    "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270378": {
+      "title": "Senior Student Development Officer (Scholarship and Financial Aid)",
+      "description": "This position sits under the Office of Student Affairs at our Kowloon Tong campus. The core responsibilities include administrating various scholarships and financial assistance schemes for undergraduate and postgraduate students.",
+      "department": null
     }
   },
   "rows": {
@@ -3903,11 +3933,83 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270352": {
+      "school_id": 1834,
+      "posting_url": "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270352",
+      "job_title_in_post": "Manager, Knowledge Transfer Office",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270359": {
+      "school_id": 1834,
+      "posting_url": "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270359",
+      "job_title_in_post": "Post-doctoral Research Fellow (Traditional Chinese Medicine), Academy of Visual Arts",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Visual Arts",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270360": {
+      "school_id": 1834,
+      "posting_url": "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270360",
+      "job_title_in_post": "Post-doctoral Research Fellow (Embodied AI and Artificial Agency)",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270361": {
+      "school_id": 1834,
+      "posting_url": "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270361",
+      "job_title_in_post": "Post-doctoral Research Fellow (Swarm Robotic Response), Academy of Visual Arts",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Visual Arts",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270366": {
+      "school_id": 1834,
+      "posting_url": "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270366",
+      "job_title_in_post": "Manager, University Engagement Office",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270378": {
+      "school_id": 1834,
+      "posting_url": "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270378",
+      "job_title_in_post": "Senior Student Development Officer (Scholarship and Financial Aid)",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1834,
   "status": "complete",
-  "updated_at": "2026-12-01T21:02:33+00:00",
-  "completed_at": "2026-12-01T21:02:33+00:00",
+  "updated_at": "2026-12-02T22:03:57+00:00",
+  "completed_at": "2026-12-02T22:03:57+00:00",
   "last_error": ""
 }

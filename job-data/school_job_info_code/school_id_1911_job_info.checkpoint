@@ -55,6 +55,10 @@
     "https://my.corehr.com/pls/esbshedkitrecruit/erq_jobspec_version_4.jobspec?p_id=016497": {
       "title": "",
       "description": "Vacancy Description : Job Title : Vacancy ID : 016497 Vacancy Type : "
+    },
+    "https://my.corehr.com/pls/esbshedkitrecruit/erq_jobspec_version_4.jobspec?p_id=016537": {
+      "title": "",
+      "description": "Vacancy Description : Job Title : Caretaker/Porter Vacancy ID : 016537 Vacancy Type : Development & Maintenance Posts"
     }
   },
   "rows": {
@@ -225,11 +229,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://my.corehr.com/pls/esbshedkitrecruit/erq_jobspec_version_4.jobspec?p_id=016537": {
+      "school_id": 1911,
+      "posting_url": "https://my.corehr.com/pls/esbshedkitrecruit/erq_jobspec_version_4.jobspec?p_id=016537",
+      "job_title_in_post": "",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1911,
   "status": "complete",
-  "updated_at": "2026-12-01T21:03:43+00:00",
-  "completed_at": "2026-12-01T21:03:43+00:00",
+  "updated_at": "2026-12-02T22:04:43+00:00",
+  "completed_at": "2026-12-02T22:04:43+00:00",
   "last_error": ""
 }

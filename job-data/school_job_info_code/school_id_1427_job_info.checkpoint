@@ -637,6 +637,21 @@
       "title": "Technical Staff Associate III, School of Civil & Environmental Engineering, and Construction Management",
       "description": "Posted: 11/30/2026 Location: San Antonio, TX Department: KCEID CVL ENV ENGR & CONST MGT Technical Staff Associate III, School of Civil & Environmental Engineering, and Construction Management",
       "department": "KCEID CVL ENV ENGR & CONST MGT"
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16939&PostingSeq=1&SiteId=21": {
+      "title": "Director, Enrollment CRM Systems",
+      "description": "Posted: 12/01/2026 Location: San Antonio, TX Department: ENROLLMENT MKT, COMM & SYSTEMS Director, Enrollment CRM Systems",
+      "department": "ENROLLMENT MKT, COMM & SYSTEMS"
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16932&PostingSeq=1&SiteId=21": {
+      "title": "Lab Services Supervisor III - College of Sciences, Physics & Astronomy",
+      "description": "Posted: 12/01/2026 Location: San Antonio, TX Department: COS PHYSICS & ASTRONOMY Lab Services Supervisor III - College of Sciences, Physics & Astronomy",
+      "department": "COS PHYSICS & ASTRONOMY"
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16908&PostingSeq=1&SiteId=21": {
+      "title": "Lecturer (Part Time) - Alvarez College of Business, Economics",
+      "description": "Posted: 12/01/2026 Location: San Antonio, TX Department: COB ECONOMICS Lecturer (Part Time) - Alvarez College of Business, Economics",
+      "department": "COB ECONOMICS"
     }
   },
   "rows": {
@@ -2171,11 +2186,47 @@
       "deadline_of_application": "",
       "posted_date": "11/30/2026",
       "position_start_date": ""
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16939&PostingSeq=1&SiteId=21": {
+      "school_id": 1427,
+      "posting_url": "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16939&PostingSeq=1&SiteId=21",
+      "job_title_in_post": "Director, Enrollment CRM Systems",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "ENROLLMENT MKT, COMM & SYSTEMS",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/01/2026",
+      "position_start_date": ""
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16932&PostingSeq=1&SiteId=21": {
+      "school_id": 1427,
+      "posting_url": "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16932&PostingSeq=1&SiteId=21",
+      "job_title_in_post": "Lab Services Supervisor III - College of Sciences, Physics & Astronomy",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "COS PHYSICS & ASTRONOMY",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/01/2026",
+      "position_start_date": ""
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16908&PostingSeq=1&SiteId=21": {
+      "school_id": 1427,
+      "posting_url": "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16908&PostingSeq=1&SiteId=21",
+      "job_title_in_post": "Lecturer (Part Time) - Alvarez College of Business, Economics",
+      "position_type": "Lecturer",
+      "job_term": "Part-time",
+      "department_or_school": "COB ECONOMICS",
+      "area_key_words": "Economics",
+      "deadline_of_application": "",
+      "posted_date": "12/01/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 1427,
   "status": "complete",
-  "updated_at": "2026-12-01T20:44:13+00:00",
-  "completed_at": "2026-12-01T20:44:13+00:00",
+  "updated_at": "2026-12-02T21:47:58+00:00",
+  "completed_at": "2026-12-02T21:47:58+00:00",
   "last_error": ""
 }

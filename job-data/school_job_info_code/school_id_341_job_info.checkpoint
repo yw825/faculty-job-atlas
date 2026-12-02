@@ -55,6 +55,14 @@
     "https://my.uiu.edu/ICS/Employment_Opportunities.jnz#director-print-and-mail-services": {
       "title": "Director, Print and Mail Services",
       "description": "Director, Print and Mail Services. Department: Auxiliary Services. Classification: Staff. Full Time. Posted: 11/20/2026."
+    },
+    "https://my.uiu.edu/ICS/Employment_Opportunities.jnz#grounds-services-lead": {
+      "title": "Grounds Services Lead",
+      "description": "Grounds Services Lead. Department: Facilities Management & Services - Maintenance/Grounds. Classification: Staff. Full Time. Posted: 12/02/2026."
+    },
+    "https://my.uiu.edu/ICS/Employment_Opportunities.jnz#success-coach": {
+      "title": "Success Coach",
+      "description": "Success Coach. Department: Academic Advising. Classification: Staff. Full Time. Posted: 12/01/2026."
     }
   },
   "rows": {
@@ -225,11 +233,35 @@
       "deadline_of_application": "",
       "posted_date": "11/20/2026",
       "position_start_date": ""
+    },
+    "https://my.uiu.edu/ICS/Employment_Opportunities.jnz#grounds-services-lead": {
+      "school_id": 341,
+      "posting_url": "https://my.uiu.edu/ICS/Employment_Opportunities.jnz#grounds-services-lead",
+      "job_title_in_post": "Grounds Services Lead",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/02/2026",
+      "position_start_date": ""
+    },
+    "https://my.uiu.edu/ICS/Employment_Opportunities.jnz#success-coach": {
+      "school_id": 341,
+      "posting_url": "https://my.uiu.edu/ICS/Employment_Opportunities.jnz#success-coach",
+      "job_title_in_post": "Success Coach",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/01/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 341,
   "status": "complete",
-  "updated_at": "2026-12-01T20:22:44+00:00",
-  "completed_at": "2026-12-01T20:22:44+00:00",
+  "updated_at": "2026-12-02T21:29:53+00:00",
+  "completed_at": "2026-12-02T21:29:53+00:00",
   "last_error": ""
 }

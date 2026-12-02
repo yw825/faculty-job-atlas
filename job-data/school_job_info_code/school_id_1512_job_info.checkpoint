@@ -624,6 +624,9 @@
       "title": "Career and Technical Education (CTE) Program Coordinator",
       "description": "Posted: 11/25/2026 Location: Ellensburg, WA Department: Family & Consumer Sciences Career and Technical Education (CTE) Program Coordinator",
       "department": "Family & Consumer Sciences"
+    },
+    "https://cwuhrprdcg.peoplesoft.cwu.edu/psc/careers/EMPLOYEE/CAREERS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=7658&PostingSeq=1&SiteId=1": {
+      "error": "not present in bulk fetch result"
     }
   },
   "rows": {
@@ -2126,11 +2129,14 @@
       "deadline_of_application": "",
       "posted_date": "11/25/2026",
       "position_start_date": ""
+    },
+    "https://cwuhrprdcg.peoplesoft.cwu.edu/psc/careers/EMPLOYEE/CAREERS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=7658&PostingSeq=1&SiteId=1": {
+      "error": "not present in bulk fetch result"
     }
   },
   "school_id": 1512,
   "status": "complete",
-  "updated_at": "2026-12-01T20:46:32+00:00",
-  "completed_at": "2026-12-01T20:46:32+00:00",
+  "updated_at": "2026-12-02T21:49:19+00:00",
+  "completed_at": "2026-12-02T21:49:19+00:00",
   "last_error": ""
 }

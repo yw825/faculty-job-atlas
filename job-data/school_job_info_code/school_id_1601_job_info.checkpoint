@@ -147,6 +147,10 @@
     "https://viprecprod.ad.umanitoba.ca/A#req-52020": {
       "title": "Assistant, Associate or Full Professor",
       "description": "Assistant, Associate or Full Professor | Requisition No: 52020 - Category:  FULL TIME ACADEMICS | Full time -  Permanent | Manitoba | Fort Garry Campus [011] | Nov/27/2026 | Assistant or Associate Professor - CRC Tier 2"
+    },
+    "https://viprecprod.ad.umanitoba.ca/A#req-52141": {
+      "title": "Assistant Professor/Associate Professor",
+      "description": "Assistant Professor/Associate Professor | Requisition No: 52141 - Category:  FULL TIME ACADEMICS | Full time -  Permanent | Manitoba | Bannatyne Campus [021] | Dec/02/2026 | RT Instructor/Lecturer"
     }
   },
   "rows": {
@@ -585,11 +589,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://viprecprod.ad.umanitoba.ca/A#req-52141": {
+      "school_id": 1601,
+      "posting_url": "https://viprecprod.ad.umanitoba.ca/A#req-52141",
+      "job_title_in_post": "Assistant Professor/Associate Professor",
+      "position_type": "Assistant_Professor; Associate_Professor; Full_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1601,
   "status": "complete",
-  "updated_at": "2026-12-01T20:54:54+00:00",
-  "completed_at": "2026-12-01T20:54:54+00:00",
+  "updated_at": "2026-12-02T21:57:22+00:00",
+  "completed_at": "2026-12-02T21:57:22+00:00",
   "last_error": ""
 }

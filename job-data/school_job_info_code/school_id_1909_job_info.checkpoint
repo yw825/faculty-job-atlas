@@ -231,6 +231,14 @@
     "https://my.corehr.com/pls/nuimrecruit/erq_jobspec_version_4.jobspec?p_id=045303": {
       "title": "Post Doctoral Researcher, Specified Purpose Contract, Department of Computer Science",
       "description": "Closing Date: 10/12/2026 Job Title : Post Doctoral Researcher Department : Computer Science Vacancy ID : 045303 Closing Date : 10-Dec-2026 The PACT team at Maynooth University Department of Computer Science develops resources and supports to allow teachers to teach topics in computer science at both primary and secondary school. We are seeking a Post Doctoral Research / Experience CS Expert (experience-cs.org) to support the work of the PACT team working with The Raspberry Pi Foundation. The appointee will play a key role in supporting the successful rollout of Experience CS across Ireland. The postholder will work with schools, teachers, education partners, and programme staff to promote high-quality computing and STEM education through professional learning, resource development, and programme delivery. The successful candidate will be required to travel so a full driving licence would be beneficial. The successful candidate will be a passionate educator with a strong interest in computing, STEM education, and supporting teachers to develop confidence in teaching technology-related concepts. They will be comfortable working with a broad range of stakeholders and contributing to a growing national education initiative aligned with the goals of the project. Post Doctoral Researcher (2026) Salary Scale: €47,273 - €53,925 p.a. (6 points) Appointments will be made in accordance with public sector pay provisions. Closing Date: 23:30hrs (local Irish time) on 10th December 2026. Applications must be submitted by the closing date and time specified above. Any applications which are still in progress at the closing time on the specified closing date will be cancelled automatically by the system. Late applications will not be accepted. Maynooth University is an equal opportunities employer The position is subject to the Statutes of the University"
+    },
+    "https://my.corehr.com/pls/nuimrecruit/erq_jobspec_version_4.jobspec?p_id=045323": {
+      "title": "Research Assistant, Part-time/0.2FTE, Specified Purpose Contract, School of Business",
+      "description": "Closing Date: 13/12/2026 Job Title : Research Assistant Department : School of Business Vacancy ID : 045323 Closing Date : 13-Dec-2026 The International Research on Energy Systems Integration, Education & Environment for Sustainability and Innovation Centre (IRESI) is a research centre housed in the School of Business. IRESI’s research focuses on propelling sustainable energy systems into the future by helping individuals, organisations and institutions in the pursuit of a cleaner, greener and more sustainable energy landscape. We are seeking a motivated and well-organised part-time Research Assistant (0.2FTE) to support the Business Developer in the commercialisation and growth of EleVate, an innovative EV battery management and analytics platform that enhances EV battery lifespan, optimises fleet performance and enables a sustainable second-life supply chain. Working closely with the Business Developer and the wider research team, the successful candidate will carry out market research, prepare commercial materials, coordinate stakeholder engagement and help turn pilot data and feedback into clear insights that support the platform’s route to market. Research Assistant 2026 Salary Scale: €34,130 - €34,966 p.a. pro rata (2 points) Appointments will be made in accordance with public sector pay provisions. Closing Date: 23:30hrs (local Irish time) on 13th December 2026. Applications must be submitted by the closing date and time specified above. Any applications which are still in progress at the closing time on the specified closing date will be cancelled automatically by the system. Late applications will not be accepted. Maynooth University is an equal opportunities employer The position is subject to the Statutes of the University"
+    },
+    "https://my.corehr.com/pls/nuimrecruit/erq_jobspec_version_4.jobspec?p_id=045343": {
+      "title": "Research Assistant, Specified Purpose Contract, National Centre for Inclusive Higher Education",
+      "description": "Closing Date: 16/12/2026 Job Title : Research Assistant Level 1 Department : National Centre for Inclusive Higher Edu Vacancy ID : 045343 Closing Date : 16-Dec-2026 Maynooth University is committed to a strategy in which the primary University goals of excellent research and scholarship and outstanding education are interlinked and equally valued. The Strategic Plan 2023 -2028 states that we will consolidate and increase our existing reputation and leadership in widening participation through the establishment of the National Centre for Inclusive Education. This aligns with MU’s vision to be a university of ‘Excellence, Opportunity, and Impact’ and our purpose ‘to imagine and create better futures for all’. We are seeking an experienced Research Assistant with a strong passion for inclusive education to lead and deliver a longitudinal research study examining the impact of participation in hands-on STEM learning experiences delivered on a technology campus for primary and secondary level learners. The role will contribute to the Centre's wider programme of research on equity, diversity, inclusion and widening participation, with a particular emphasis on understanding and addressing barriers to participation and success for underrepresented groups in education and STEM. The appointee will be responsible for the design, implementation, management, analysis and dissemination of a two-year longitudinal study, working closely with education, industry and community stakeholders. In addition, they will contribute to the Centre's broader research agenda through supporting the development, delivery, analysis and dissemination of projects exploring barriers to participation and success across the educational lifecycle. Research Assistant Level 1 - €34,130 - €38,102 p.a. (6 points) Appointments will be made in accordance with public sector pay provisions. Closing Date: 23:30hrs (local Irish time) on Wednesday, 16th of December 2026. Applications must be submitted by the closing date and time specified above. Any applications which are still in progress at the closing time on the specified closing date will be cancelled automatically by the system. Late applications will not be accepted. Maynooth University is an equal opportunities employer The position is subject to the Statutes of the University"
     }
   },
   "rows": {
@@ -915,11 +923,35 @@
       "deadline_of_application": "10/12/2026",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://my.corehr.com/pls/nuimrecruit/erq_jobspec_version_4.jobspec?p_id=045323": {
+      "school_id": 1909,
+      "posting_url": "https://my.corehr.com/pls/nuimrecruit/erq_jobspec_version_4.jobspec?p_id=045323",
+      "job_title_in_post": "Research Assistant, Part-time/0.2FTE, Specified Purpose Contract, School of Business",
+      "position_type": "Lecturer",
+      "job_term": "Part-time",
+      "department_or_school": "School of Business",
+      "area_key_words": "Business; Energy Systems Integration; Innovation Centre",
+      "deadline_of_application": "13/12/2026",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://my.corehr.com/pls/nuimrecruit/erq_jobspec_version_4.jobspec?p_id=045343": {
+      "school_id": 1909,
+      "posting_url": "https://my.corehr.com/pls/nuimrecruit/erq_jobspec_version_4.jobspec?p_id=045343",
+      "job_title_in_post": "Research Assistant, Specified Purpose Contract, National Centre for Inclusive Higher Education",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Centre for Inclusive Higher Education",
+      "area_key_words": "widening participation; addressing barriers",
+      "deadline_of_application": "16/12/2026",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1909,
   "status": "complete",
-  "updated_at": "2026-12-01T21:03:40+00:00",
-  "completed_at": "2026-12-01T21:03:40+00:00",
+  "updated_at": "2026-12-02T22:04:45+00:00",
+  "completed_at": "2026-12-02T22:04:45+00:00",
   "last_error": ""
 }

@@ -374,6 +374,21 @@
       "title": "Student Assistant Desk Assistant",
       "description": "Posted: 12/01/2026 Location: CCGA- Main Campus (Brunswick) Department: Residential Life & Housing Student Assistant Desk Assistant",
       "department": "Residential Life & Housing"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306472&PostingSeq=1&SiteId=63000": {
+      "title": "Director of Student Success",
+      "description": "Posted: 12/02/2026 Location: CCGA- Main Campus (Brunswick) Department: Academic Affairs Director of Student Success",
+      "department": "Academic Affairs"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306494&PostingSeq=1&SiteId=63000": {
+      "title": "Student Assistant",
+      "description": "Posted: 12/02/2026 Location: CCGA- Main Campus (Brunswick) Department: Dept of NS Student Assistant",
+      "department": "Dept of NS"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306496&PostingSeq=1&SiteId=63000": {
+      "title": "Student Assistant - Natural Sciences",
+      "description": "Posted: 12/02/2026 Location: CCGA- Main Campus (Brunswick) Department: Dept of NS Student Assistant - Natural Sciences",
+      "department": "Dept of NS"
     }
   },
   "rows": {
@@ -1272,11 +1287,47 @@
       "deadline_of_application": "",
       "posted_date": "12/01/2026",
       "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306472&PostingSeq=1&SiteId=63000": {
+      "school_id": 284,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306472&PostingSeq=1&SiteId=63000",
+      "job_title_in_post": "Director of Student Success",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Academic Affairs",
+      "area_key_words": "Student Success",
+      "deadline_of_application": "",
+      "posted_date": "12/02/2026",
+      "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306494&PostingSeq=1&SiteId=63000": {
+      "school_id": 284,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306494&PostingSeq=1&SiteId=63000",
+      "job_title_in_post": "Student Assistant",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Dept of NS",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/02/2026",
+      "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306496&PostingSeq=1&SiteId=63000": {
+      "school_id": 284,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306496&PostingSeq=1&SiteId=63000",
+      "job_title_in_post": "Student Assistant - Natural Sciences",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Dept of NS",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/02/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 284,
   "status": "complete",
-  "updated_at": "2026-12-01T20:22:58+00:00",
-  "completed_at": "2026-12-01T20:22:58+00:00",
+  "updated_at": "2026-12-02T21:28:06+00:00",
+  "completed_at": "2026-12-02T21:28:06+00:00",
   "last_error": ""
 }

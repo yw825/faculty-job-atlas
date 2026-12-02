@@ -183,6 +183,10 @@
     "https://cdu.t1cloud.com/T1Default/CiAnywhere/Web/CDU/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#student-finance-officer": {
       "title": "Student Finance Officer",
       "description": "Student Finance Officer. Charles Darwin University. Employment type: Continuing."
+    },
+    "https://cdu.t1cloud.com/T1Default/CiAnywhere/Web/CDU/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#research-ethics-administrator": {
+      "title": "Research Ethics Administrator",
+      "description": "Research Ethics Administrator. Charles Darwin University. Employment type: Contingent Continuing."
     }
   },
   "rows": {
@@ -732,11 +736,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://cdu.t1cloud.com/T1Default/CiAnywhere/Web/CDU/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#research-ethics-administrator": {
+      "school_id": 1794,
+      "posting_url": "https://cdu.t1cloud.com/T1Default/CiAnywhere/Web/CDU/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#research-ethics-administrator",
+      "job_title_in_post": "Research Ethics Administrator",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1794,
   "status": "complete",
-  "updated_at": "2026-12-01T20:51:05+00:00",
-  "completed_at": "2026-12-01T20:51:05+00:00",
+  "updated_at": "2026-12-02T21:55:50+00:00",
+  "completed_at": "2026-12-02T21:55:50+00:00",
   "last_error": ""
 }

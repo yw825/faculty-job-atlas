@@ -1599,6 +1599,21 @@
       "title": "Extension Educator, Assistant - 4-H Youth Development, Teton County",
       "description": "Extension Educators are part of the University’s educational outreach system. In keeping with the University’s status as a landgrant institution, Extension Educators form an essential link between the people of Wyoming and the teaching, research, and service missions of the University. The primary function of these employees is to provide non-credit education to an off-campus clientele. Extension Educators provide Wyoming youth, adults, and communities with life-long learning opportunities, especially through the application of research-supported information and leadership skills.",
       "department": null
+    },
+    "https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/262858": {
+      "title": "Assistant Director, Internships - VP for Research & Economic Development Office",
+      "description": "The Assistant Director for Internships, with guidance from the Director, Innovation and Economic Engagement, will lead the University of Wyoming Internship Program by expanding high-quality internship and experiential learning opportunities across the state.  They will also connect academic learning with Wyoming’s workforce and economic development needs, oversee state-funded internship initiatives, build partnerships with employers and campus stakeholders, and advance strategies that support student success, career readiness, retention, and post-graduation employment in Wyoming. ",
+      "department": null
+    },
+    "https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/263210": {
+      "title": "Hourly Pooled - Convenience Store Attendant, Retail Dining",
+      "description": "Looking for someone with great customer service and cash handling experience to work at CJ's Marketplace in the Wyoming Union Building. Weekday and weekend availability between the times of 7:00 am – 7:00 pm Monday – Friday, 9:00 am to 2:00 pm Saturdays.",
+      "department": null
+    },
+    "https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/263186": {
+      "title": "Teacher, Early Childhood - Early Care & Education Center",
+      "description": "Preschool Lead Teacher, Early Care and Education Center",
+      "department": null
     }
   },
   "rows": {
@@ -5422,11 +5437,47 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/262858": {
+      "school_id": 1583,
+      "posting_url": "https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/262858",
+      "job_title_in_post": "Assistant Director, Internships - VP for Research & Economic Development Office",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/263210": {
+      "school_id": 1583,
+      "posting_url": "https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/263210",
+      "job_title_in_post": "Hourly Pooled - Convenience Store Attendant, Retail Dining",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/263186": {
+      "school_id": 1583,
+      "posting_url": "https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/263186",
+      "job_title_in_post": "Teacher, Early Childhood - Early Care & Education Center",
+      "position_type": "Lecturer",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1583,
   "status": "complete",
-  "updated_at": "2026-12-01T20:44:59+00:00",
-  "completed_at": "2026-12-01T20:44:59+00:00",
+  "updated_at": "2026-12-02T21:49:37+00:00",
+  "completed_at": "2026-12-02T21:49:37+00:00",
   "last_error": ""
 }

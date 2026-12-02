@@ -2404,6 +2404,21 @@
       "title": "BUS 800 - Strategic Management - Academic Assistant: PhD",
       "description": "Posted: 11/30/2026 Location: Toronto, ON Department: TRSM Entrepreneur & Strategy BUS 800 - Strategic Management - Academic Assistant: PhD",
       "department": "TRSM Entrepreneur & Strategy"
+    },
+    "https://careers.torontomu.ca/psc/hrcgprd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=399495&PostingSeq=1&SiteId=1": {
+      "title": "Law & Bus Department Contract Lecturer - Unit 1 - Winter 2027",
+      "description": "Posted: 12/02/2026 Location: Toronto, ON Department: TRSM Law and Business Law & Bus Department Contract Lecturer - Unit 1 - Winter 2027",
+      "department": "TRSM Law and Business"
+    },
+    "https://careers.torontomu.ca/psc/hrcgprd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=399479&PostingSeq=1&SiteId=1": {
+      "title": "Exam Invigilator - School of Nutrition Date: Fri, Dec 11, 2026  Time: 15:00 EST  Location: KHE119  Duration: 3 hrs (4 hours paid)",
+      "description": "Posted: 12/01/2026 Location: Toronto, ON Department: FCS, School of Nutrition Exam Invigilator - School of Nutrition Date: Fri, Dec 11, 2026  Time: 15:00 EST  Location: KHE119  Duration: 3 hrs (4 hours paid)",
+      "department": "FCS, School of Nutrition"
+    },
+    "https://careers.torontomu.ca/psc/hrcgprd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=399474&PostingSeq=1&SiteId=1": {
+      "title": "Total Compensation Specialist",
+      "description": "Posted: 12/01/2026 Location: Toronto, ON Department: HR, Total Compensation Total Compensation Specialist",
+      "department": "HR, Total Compensation"
     }
   },
   "rows": {
@@ -8111,11 +8126,47 @@
       "deadline_of_application": "",
       "posted_date": "11/30/2026",
       "position_start_date": ""
+    },
+    "https://careers.torontomu.ca/psc/hrcgprd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=399495&PostingSeq=1&SiteId=1": {
+      "school_id": 1632,
+      "posting_url": "https://careers.torontomu.ca/psc/hrcgprd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=399495&PostingSeq=1&SiteId=1",
+      "job_title_in_post": "Law & Bus Department Contract Lecturer - Unit 1 - Winter 2027",
+      "position_type": "Lecturer",
+      "job_term": "Full-time",
+      "department_or_school": "TRSM Law and Business",
+      "area_key_words": "Law & Bus Department Contract",
+      "deadline_of_application": "",
+      "posted_date": "12/02/2026",
+      "position_start_date": ""
+    },
+    "https://careers.torontomu.ca/psc/hrcgprd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=399479&PostingSeq=1&SiteId=1": {
+      "school_id": 1632,
+      "posting_url": "https://careers.torontomu.ca/psc/hrcgprd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=399479&PostingSeq=1&SiteId=1",
+      "job_title_in_post": "Exam Invigilator - School of Nutrition Date: Fri, Dec 11, 2026  Time: 15:00 EST  Location: KHE119  Duration: 3 hrs (4 hours paid)",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "FCS, School of Nutrition",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/01/2026",
+      "position_start_date": ""
+    },
+    "https://careers.torontomu.ca/psc/hrcgprd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=399474&PostingSeq=1&SiteId=1": {
+      "school_id": 1632,
+      "posting_url": "https://careers.torontomu.ca/psc/hrcgprd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=399474&PostingSeq=1&SiteId=1",
+      "job_title_in_post": "Total Compensation Specialist",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "HR, Total Compensation",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/01/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 1632,
   "status": "complete",
-  "updated_at": "2026-12-01T20:55:50+00:00",
-  "completed_at": "2026-12-01T20:55:50+00:00",
+  "updated_at": "2026-12-02T21:58:13+00:00",
+  "completed_at": "2026-12-02T21:58:13+00:00",
   "last_error": ""
 }

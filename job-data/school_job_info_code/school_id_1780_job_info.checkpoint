@@ -143,6 +143,10 @@
     "https://hr.une.edu.au/ords/concept_ords/WK8127$APP.draw_attachments?P_VACANCY_REF_NO=225349": {
       "title": "Human Research Ethics Officer",
       "description": "Human Research Ethics Officer. University of New England. Reference 225349. 225349 Human Research Ethics Officer Secondment Opportunity - Commencing 1 February 2027 with an agreed end date of 29 October 2027 - HEO7 - Full- Time Research Services 13-DEC-2026 11:59:59 pm"
+    },
+    "https://hr.une.edu.au/ords/concept_ords/WK8127$APP.draw_attachments?P_VACANCY_REF_NO=225348": {
+      "title": "Soil Education and Engagement Officer",
+      "description": "Soil Education and Engagement Officer. University of New England. Reference 225348. 225348 Soil Education and Engagement Officer Professional - Fixed term to 01 December 2028 - HEO6 School of E&RS - Agronomy and Soil Science 14-DEC-2026 11:59:59 pm"
     }
   },
   "rows": {
@@ -571,11 +575,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": "1 February 2027"
+    },
+    "https://hr.une.edu.au/ords/concept_ords/WK8127$APP.draw_attachments?P_VACANCY_REF_NO=225348": {
+      "school_id": 1780,
+      "posting_url": "https://hr.une.edu.au/ords/concept_ords/WK8127$APP.draw_attachments?P_VACANCY_REF_NO=225348",
+      "job_title_in_post": "Soil Education and Engagement Officer",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "School of E&RS",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1780,
   "status": "complete",
-  "updated_at": "2026-12-01T20:50:31+00:00",
-  "completed_at": "2026-12-01T20:50:31+00:00",
+  "updated_at": "2026-12-02T21:55:15+00:00",
+  "completed_at": "2026-12-02T21:55:15+00:00",
   "last_error": ""
 }

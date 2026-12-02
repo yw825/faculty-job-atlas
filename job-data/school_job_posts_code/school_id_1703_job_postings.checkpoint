@@ -18,9 +18,9 @@
     "https://my.corehr.com/pls/dcurecruit/erq_jobspec_version_4.jobspec?p_id=003550"
   ],
   "school_id": 1703,
-  "status": "complete",
-  "updated_at": "2026-12-01T19:55:57+00:00",
+  "status": "error",
+  "updated_at": "2026-12-02T21:02:50+00:00",
   "started_at": "2026-10-05T21:21:38+00:00",
   "completed_at": "2026-12-01T19:55:57+00:00",
-  "last_error": ""
+  "last_error": "RuntimeError: corehr search page status=570"
 }

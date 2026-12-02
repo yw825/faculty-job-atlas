@@ -994,6 +994,16 @@
       "title": "Assistant Professor of AI, Automation, Robotics, and Emerging Technologies in Structures and Construction",
       "description": "Posted: 11/17/2026 Location: Columbia Department: Civil/Environmental Engr Assistant Professor of AI, Automation, Robotics, and Emerging Technologies in Structures and Construction",
       "department": "Civil/Environmental Engr"
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61882&PostingSeq=1&SiteId=9": {
+      "title": "Academic General Obstetrics and Gynecology Physician (NTT)",
+      "description": "Posted: 12/01/2026 Location: Columbia Department: Ob, Gyn & Women's Health Academic General Obstetrics and Gynecology Physician (NTT)",
+      "department": "Ob, Gyn & Women's Health"
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61867&PostingSeq=1&SiteId=9": {
+      "title": "Academic Interventional/Structural Heart Cardiologist (NTT)",
+      "description": "Posted: 12/01/2026 Location: Columbia Department: Medicine-Cardiology Academic Interventional/Structural Heart Cardiologist (NTT)",
+      "department": "Medicine-Cardiology"
     }
   },
   "rows": {
@@ -3379,11 +3389,35 @@
       "deadline_of_application": "",
       "posted_date": "11/17/2026",
       "position_start_date": ""
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61882&PostingSeq=1&SiteId=9": {
+      "school_id": 707,
+      "posting_url": "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61882&PostingSeq=1&SiteId=9",
+      "job_title_in_post": "Academic General Obstetrics and Gynecology Physician (NTT)",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Ob, Gyn & Women's Health",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/01/2026",
+      "position_start_date": ""
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61867&PostingSeq=1&SiteId=9": {
+      "school_id": 707,
+      "posting_url": "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61867&PostingSeq=1&SiteId=9",
+      "job_title_in_post": "Academic Interventional/Structural Heart Cardiologist (NTT)",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Medicine-Cardiology",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/01/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 707,
   "status": "complete",
-  "updated_at": "2026-12-01T20:34:30+00:00",
-  "completed_at": "2026-12-01T20:34:30+00:00",
+  "updated_at": "2026-12-02T21:41:17+00:00",
+  "completed_at": "2026-12-02T21:41:17+00:00",
   "last_error": ""
 }

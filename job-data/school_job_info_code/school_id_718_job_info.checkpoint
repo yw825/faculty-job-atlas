@@ -507,6 +507,16 @@
     },
     "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61833&PostingSeq=1&SiteId=8": {
       "error": "not present in bulk fetch result"
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61880&PostingSeq=1&SiteId=8": {
+      "title": "Postdoctoral Resident –  UMKC Counseling Services",
+      "description": "Posted: 12/01/2026 Location: UMKC Volker Campus Department: Counseling Services Postdoctoral Resident –  UMKC Counseling Services",
+      "department": "Counseling Services"
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61847&PostingSeq=1&SiteId=8": {
+      "title": "[2] ASSISTANT/ASSOCIATE CLINICAL PROFESSORS of General Dentistry/Prosthodontia / UMKC School of Dentistry / Restorative Clinical Sciences",
+      "description": "Posted: 11/24/2026 Location: Kansas City Department: Restorative Clinical Sciences [2] ASSISTANT/ASSOCIATE CLINICAL PROFESSORS of General Dentistry/Prosthodontia / UMKC School of Dentistry / Restorative Clinical Sciences",
+      "department": "Restorative Clinical Sciences"
     }
   },
   "rows": {
@@ -1714,11 +1724,35 @@
     },
     "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61833&PostingSeq=1&SiteId=8": {
       "error": "not present in bulk fetch result"
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61880&PostingSeq=1&SiteId=8": {
+      "school_id": 718,
+      "posting_url": "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61880&PostingSeq=1&SiteId=8",
+      "job_title_in_post": "Postdoctoral Resident –  UMKC Counseling Services",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "Counseling Services",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/01/2026",
+      "position_start_date": ""
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61847&PostingSeq=1&SiteId=8": {
+      "school_id": 718,
+      "posting_url": "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61847&PostingSeq=1&SiteId=8",
+      "job_title_in_post": "[2] ASSISTANT/ASSOCIATE CLINICAL PROFESSORS of General Dentistry/Prosthodontia / UMKC School of Dentistry / Restorative Clinical Sciences",
+      "position_type": "Lecturer",
+      "job_term": "Full-time",
+      "department_or_school": "Restorative Clinical Sciences",
+      "area_key_words": "General Dentistry/Prosthodontia / UMKC School of Dentistry / Restorative Clinical Sciences",
+      "deadline_of_application": "",
+      "posted_date": "11/24/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 718,
   "status": "complete",
-  "updated_at": "2026-12-01T20:33:17+00:00",
-  "completed_at": "2026-12-01T20:33:17+00:00",
+  "updated_at": "2026-12-02T21:39:28+00:00",
+  "completed_at": "2026-12-02T21:39:28+00:00",
   "last_error": ""
 }

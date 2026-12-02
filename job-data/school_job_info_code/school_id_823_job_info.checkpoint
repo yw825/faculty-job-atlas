@@ -744,6 +744,34 @@
       "title": "Accountant 1 - Fixed Assets",
       "description": "Posted: 10/02/2026 Location: Fargo Department: Accounting Accountant 1 - Fixed Assets",
       "department": "Accounting"
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960296&PostingSeq=1&SiteId=1": {
+      "title": "Marketing & Communications Intern",
+      "description": "Posted: 12/02/2026 Location: Fargo Department: NCI Marketing & Communications Intern",
+      "department": "NCI"
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960298&PostingSeq=1&SiteId=1": {
+      "title": "NCI Program Intern",
+      "description": "Posted: 12/02/2026 Location: Fargo Department: NCI NCI Program Intern",
+      "department": "NCI"
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960301&PostingSeq=1&SiteId=1": {
+      "title": "NDSU Temp Forestry Intern",
+      "description": "Posted: 12/02/2026 Location: Bottineau Department: North Dakota Forest Service NDSU Temp Forestry Intern",
+      "department": "North Dakota Forest Service"
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960271&PostingSeq=1&SiteId=1": {
+      "error": "not present in bulk fetch result"
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960300&PostingSeq=1&SiteId=1": {
+      "title": "Summer Ag Academy Chaperone",
+      "description": "Posted: 12/02/2026 Location: Fargo Department: NCI Summer Ag Academy Chaperone",
+      "department": "NCI"
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960290&PostingSeq=1&SiteId=1": {
+      "title": "Football Quality Control",
+      "description": "Posted: 12/01/2026 Location: Fargo Department: Athletics Football Quality Control",
+      "department": "Athletics"
     }
   },
   "rows": {
@@ -2513,11 +2541,74 @@
       "deadline_of_application": "",
       "posted_date": "10/02/2026",
       "position_start_date": ""
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960296&PostingSeq=1&SiteId=1": {
+      "school_id": 823,
+      "posting_url": "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960296&PostingSeq=1&SiteId=1",
+      "job_title_in_post": "Marketing & Communications Intern",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "NCI",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/02/2026",
+      "position_start_date": ""
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960298&PostingSeq=1&SiteId=1": {
+      "school_id": 823,
+      "posting_url": "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960298&PostingSeq=1&SiteId=1",
+      "job_title_in_post": "NCI Program Intern",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "NCI",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/02/2026",
+      "position_start_date": ""
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960301&PostingSeq=1&SiteId=1": {
+      "school_id": 823,
+      "posting_url": "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960301&PostingSeq=1&SiteId=1",
+      "job_title_in_post": "NDSU Temp Forestry Intern",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "North Dakota Forest Service",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/02/2026",
+      "position_start_date": ""
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960271&PostingSeq=1&SiteId=1": {
+      "error": "not present in bulk fetch result"
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960300&PostingSeq=1&SiteId=1": {
+      "school_id": 823,
+      "posting_url": "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960300&PostingSeq=1&SiteId=1",
+      "job_title_in_post": "Summer Ag Academy Chaperone",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "NCI",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/02/2026",
+      "position_start_date": ""
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960290&PostingSeq=1&SiteId=1": {
+      "school_id": 823,
+      "posting_url": "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960290&PostingSeq=1&SiteId=1",
+      "job_title_in_post": "Football Quality Control",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Athletics",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/01/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 823,
   "status": "complete",
-  "updated_at": "2026-12-01T20:32:46+00:00",
-  "completed_at": "2026-12-01T20:32:46+00:00",
+  "updated_at": "2026-12-02T21:41:02+00:00",
+  "completed_at": "2026-12-02T21:41:02+00:00",
   "last_error": ""
 }
