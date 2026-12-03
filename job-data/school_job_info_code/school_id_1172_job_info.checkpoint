@@ -10,6 +10,10 @@
     },
     "https://psu.wd1.myworkdayjobs.com/PSU_Academic/job/Penn-State-Fayette/Part-Time---Nursing---Adjunct-and-Clinical-Instructor_REQ_0000083500-1": {
       "error": "RuntimeError: workday cxs detail fetch failed"
+    },
+    "https://psu.wd1.myworkdayjobs.com/PSU_Academic/job/Penn-State-Fayette/Part-Time---Sociology---Adjunct-Faculty_REQ_0000084745-1": {
+      "title": "Part Time - Sociology - Adjunct Faculty",
+      "description": "Posted: 2026-12-02\nPart time\n\nAPPLICATION INSTRUCTIONS: CURRENT PENN STATE EMPLOYEE (faculty, staff, technical service, or student), please login to Workday to complete the internal application process . Please do not apply here, apply internally through Workday. CURRENT PENN STATE STUDENT (not employed previously at the university) and seeking employment with Penn State, please login to Workday to complete the student application process. Please do not apply here, apply internally through Workday. If you are NOT a current employee or student, please click “Apply” and complete the application process for external applicants .   Approval of remote and hybrid work is not guaranteed regardless of work location. For additional information on remote work at Penn State, see  Notice to Out of State Applicants .   JOB DESCRIPTION AND POSITION REQUIREMENTS Penn State Fayette, located near Uniontown PA, has a need for highly qualified part-time faculty to teach a course in Sociology. The ideal candidates should be open to offering flexibility in course scheduling and methods of course delivery.  Requirements and Qualifications Minimum of an earned Master’s degree. Preference will be given to candidates with demonstrated excellence in teaching at the college level. The review process will begin immediately and continue until the vacancy is filled. Applicants should submit a cover letter and a curriculum vitae which includes a list of courses taught at the college level; all of which must be submitted online through our career site. Hard copies and eMail applications will not be accepted.   BACKGROUND CHECKS/CLEARANCES Employment with the University will require successful completion of background check(s) in accordance with University policies.       CAMPUS SECURITY CRIME STATISTICS Pursuant to the Jeanne Clery Disclosure of Campus Security Policy and Campus Crime Statistics Act and the Pennsylvania Act of 1988, Penn State publishes a combined Annual Security and Annual Fire Safety Report (ASR). The ASR includes crime statistics and institutional policies concerning campus security, such as those concerning alcohol and drug use, crime prevention, the reporting of crimes, sexual assault, and other matters. The ASR is available for review here .   EEO IS THE LAW Penn State is an equal opportunity employer and is committed to providing employment opportunities to all qualified applicants without regard to race, color, religion, age, sex, sexual orientation, gender identity, national origin, disability or protected veteran status. If you are unable to use our online application process due to an impairment or disability, please contact 814-865-1473.   Penn State is committed to and accountable for advancing equity, respect, and belonging. We embrace individual uniqueness, as well as a culture of belonging that supports equity initiatives, leverages the educational and institutional benefits of inclusion in society, and provides opportunities for engagement intended to help all members of the community thrive. We value belonging as a core strength and an essential element of the university’s teaching, research, and service mission.   Federal Contractors Labor Law Poster PA State Labor Law Poster Penn State Policies Copyright Information Hotlines"
     }
   },
   "rows": {
@@ -39,11 +43,23 @@
     },
     "https://psu.wd1.myworkdayjobs.com/PSU_Academic/job/Penn-State-Fayette/Part-Time---Nursing---Adjunct-and-Clinical-Instructor_REQ_0000083500-1": {
       "error": "RuntimeError: workday cxs detail fetch failed"
+    },
+    "https://psu.wd1.myworkdayjobs.com/PSU_Academic/job/Penn-State-Fayette/Part-Time---Sociology---Adjunct-Faculty_REQ_0000084745-1": {
+      "school_id": 1172,
+      "posting_url": "https://psu.wd1.myworkdayjobs.com/PSU_Academic/job/Penn-State-Fayette/Part-Time---Sociology---Adjunct-Faculty_REQ_0000084745-1",
+      "job_title_in_post": "Part Time - Sociology - Adjunct Faculty",
+      "position_type": "Lecturer",
+      "job_term": "Part-time",
+      "department_or_school": "",
+      "area_key_words": "Sociology",
+      "deadline_of_application": "",
+      "posted_date": "2026-12-02",
+      "position_start_date": ""
     }
   },
   "school_id": 1172,
   "status": "complete",
-  "updated_at": "2026-12-02T21:44:33+00:00",
-  "completed_at": "2026-12-02T21:44:33+00:00",
+  "updated_at": "2026-12-03T21:36:50+00:00",
+  "completed_at": "2026-12-03T21:36:50+00:00",
   "last_error": ""
 }

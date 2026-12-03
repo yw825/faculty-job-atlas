@@ -1539,6 +1539,21 @@
       "title": "Post-Doctoral Associate",
       "description": "Posted: 12/01/2026 Location: Twin Cities Department: Bioprod&Biosys Eng, Dept of Post-Doctoral Associate",
       "department": "Bioprod&Biosys Eng, Dept of"
+    },
+    "https://hr.myu.umn.edu/psc/hrprd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=377238&PostingSeq=1": {
+      "title": "Post-doctoral Associate in AI and Causal Inference",
+      "description": "Posted: 12/03/2026 Location: Twin Cities Department: SPH Biostatistics Division Post-doctoral Associate in AI and Causal Inference",
+      "department": "SPH Biostatistics Division"
+    },
+    "https://hr.myu.umn.edu/psc/hrprd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=377367&PostingSeq=1": {
+      "title": "IARPA Post-Doctoral Associate",
+      "description": "Posted: 12/02/2026 Location: Twin Cities Department: CSENG Mathematics Admin IARPA Post-Doctoral Associate",
+      "department": "CSENG Mathematics Admin"
+    },
+    "https://hr.myu.umn.edu/psc/hrprd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=377067&PostingSeq=1": {
+      "title": "MRI/fMRI Post Doctoral Associate",
+      "description": "Posted: 11/09/2026 Location: Twin Cities Department: Magnetic Resonance Res, Ctr Fr MRI/fMRI Post Doctoral Associate",
+      "department": "Magnetic Resonance Res, Ctr Fr"
     }
   },
   "rows": {
@@ -5225,11 +5240,47 @@
       "deadline_of_application": "",
       "posted_date": "12/01/2026",
       "position_start_date": ""
+    },
+    "https://hr.myu.umn.edu/psc/hrprd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=377238&PostingSeq=1": {
+      "school_id": 680,
+      "posting_url": "https://hr.myu.umn.edu/psc/hrprd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=377238&PostingSeq=1",
+      "job_title_in_post": "Post-doctoral Associate in AI and Causal Inference",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "SPH Biostatistics Division",
+      "area_key_words": "AI and Causal Inference",
+      "deadline_of_application": "",
+      "posted_date": "12/03/2026",
+      "position_start_date": ""
+    },
+    "https://hr.myu.umn.edu/psc/hrprd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=377367&PostingSeq=1": {
+      "school_id": 680,
+      "posting_url": "https://hr.myu.umn.edu/psc/hrprd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=377367&PostingSeq=1",
+      "job_title_in_post": "IARPA Post-Doctoral Associate",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "CSENG Mathematics Admin",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/02/2026",
+      "position_start_date": ""
+    },
+    "https://hr.myu.umn.edu/psc/hrprd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=377067&PostingSeq=1": {
+      "school_id": 680,
+      "posting_url": "https://hr.myu.umn.edu/psc/hrprd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=377067&PostingSeq=1",
+      "job_title_in_post": "MRI/fMRI Post Doctoral Associate",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "Magnetic Resonance Res, Ctr Fr",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "11/09/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 680,
   "status": "complete",
-  "updated_at": "2026-12-02T21:37:59+00:00",
-  "completed_at": "2026-12-02T21:37:59+00:00",
+  "updated_at": "2026-12-03T21:30:20+00:00",
+  "completed_at": "2026-12-03T21:30:20+00:00",
   "last_error": ""
 }

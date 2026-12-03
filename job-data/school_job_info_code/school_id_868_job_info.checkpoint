@@ -203,6 +203,14 @@
     "https://www.paycomonline.net/v4/ats/web.php/portal/055E28882001FE667534B0880CFCD275/jobs/103786": {
       "title": "Laboratory Manager",
       "description": "Laboratory Manager You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/055E28882001FE667534B0880CFCD275/jobs/105996": {
+      "title": "Adjunct of Health and Exercise Science",
+      "description": "Adjunct of Health and Exercise Science You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/055E28882001FE667534B0880CFCD275/jobs/106133": {
+      "title": "Dean of Arts and Sciences",
+      "description": "Dean of Arts and Sciences You need to enable JavaScript to run this app."
     }
   },
   "rows": {
@@ -817,11 +825,35 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/055E28882001FE667534B0880CFCD275/jobs/105996": {
+      "school_id": 868,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/055E28882001FE667534B0880CFCD275/jobs/105996",
+      "job_title_in_post": "Adjunct of Health and Exercise Science",
+      "position_type": "Lecturer",
+      "job_term": "Part-time",
+      "department_or_school": "",
+      "area_key_words": "Health and Exercise Science",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/055E28882001FE667534B0880CFCD275/jobs/106133": {
+      "school_id": 868,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/055E28882001FE667534B0880CFCD275/jobs/106133",
+      "job_title_in_post": "Dean of Arts and Sciences",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Arts and Sciences",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 868,
   "status": "complete",
-  "updated_at": "2026-12-02T21:42:46+00:00",
-  "completed_at": "2026-12-02T21:42:46+00:00",
+  "updated_at": "2026-12-03T21:35:23+00:00",
+  "completed_at": "2026-12-03T21:35:23+00:00",
   "last_error": ""
 }

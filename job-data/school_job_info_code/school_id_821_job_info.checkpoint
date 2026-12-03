@@ -1203,6 +1203,11 @@
       "title": "FWS/IWS - Office of Marketing and Communications Student Assistant",
       "description": "Posted: 11/30/2026 Location: Dickinson Department: Marketing & Communications FWS/IWS - Office of Marketing and Communications Student Assistant",
       "department": "Marketing & Communications"
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960289&PostingSeq=1&SiteId=1": {
+      "title": "Campus Security Officer",
+      "description": "Posted: 12/03/2026 Location: Dickinson Department: Campus Security Campus Security Officer",
+      "department": "Campus Security"
     }
   },
   "rows": {
@@ -2821,11 +2826,23 @@
       "deadline_of_application": "",
       "posted_date": "11/30/2026",
       "position_start_date": ""
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960289&PostingSeq=1&SiteId=1": {
+      "school_id": 821,
+      "posting_url": "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960289&PostingSeq=1&SiteId=1",
+      "job_title_in_post": "Campus Security Officer",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Campus Security",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/03/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 821,
   "status": "complete",
-  "updated_at": "2026-12-02T21:41:14+00:00",
-  "completed_at": "2026-12-02T21:41:14+00:00",
+  "updated_at": "2026-12-03T21:34:08+00:00",
+  "completed_at": "2026-12-03T21:34:08+00:00",
   "last_error": ""
 }

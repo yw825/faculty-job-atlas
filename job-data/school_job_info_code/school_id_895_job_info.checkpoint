@@ -327,6 +327,10 @@
     "https://www.paycomonline.net/v4/ats/web.php/portal/2881FFE43C19E2921F626A9C2B366153/jobs/243819": {
       "title": "Center of Excellence in Social Work and Special Projects Coordinator",
       "description": "Center of Excellence in Social Work and Special Projects Coordinator You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/2881FFE43C19E2921F626A9C2B366153/jobs/244411": {
+      "title": "Set-Up Crew/Operations Custodian",
+      "description": "Set-Up Crew/Operations Custodian You need to enable JavaScript to run this app."
     }
   },
   "rows": {
@@ -1309,11 +1313,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/2881FFE43C19E2921F626A9C2B366153/jobs/244411": {
+      "school_id": 895,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/2881FFE43C19E2921F626A9C2B366153/jobs/244411",
+      "job_title_in_post": "Set-Up Crew/Operations Custodian",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 895,
   "status": "complete",
-  "updated_at": "2026-12-02T21:43:36+00:00",
-  "completed_at": "2026-12-02T21:43:36+00:00",
+  "updated_at": "2026-12-03T21:36:19+00:00",
+  "completed_at": "2026-12-03T21:36:19+00:00",
   "last_error": ""
 }

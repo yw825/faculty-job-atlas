@@ -187,6 +187,10 @@
     "https://cdu.t1cloud.com/T1Default/CiAnywhere/Web/CDU/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#research-ethics-administrator": {
       "title": "Research Ethics Administrator",
       "description": "Research Ethics Administrator. Charles Darwin University. Employment type: Contingent Continuing."
+    },
+    "https://cdu.t1cloud.com/T1Default/CiAnywhere/Web/CDU/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#learning-advisor": {
+      "title": "Learning Advisor",
+      "description": "Learning Advisor. Charles Darwin University. Employment type: Contingent Continuing."
     }
   },
   "rows": {
@@ -748,11 +752,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://cdu.t1cloud.com/T1Default/CiAnywhere/Web/CDU/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#learning-advisor": {
+      "school_id": 1794,
+      "posting_url": "https://cdu.t1cloud.com/T1Default/CiAnywhere/Web/CDU/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#learning-advisor",
+      "job_title_in_post": "Learning Advisor",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1794,
   "status": "complete",
-  "updated_at": "2026-12-02T21:55:50+00:00",
-  "completed_at": "2026-12-02T21:55:50+00:00",
+  "updated_at": "2026-12-03T21:51:55+00:00",
+  "completed_at": "2026-12-03T21:51:55+00:00",
   "last_error": ""
 }

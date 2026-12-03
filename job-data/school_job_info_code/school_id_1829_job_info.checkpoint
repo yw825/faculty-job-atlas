@@ -319,6 +319,10 @@
     "https://massey.t1cloud.com/T1Default/CiAnywhere/Web/MASSEY/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#JR-2553": {
       "title": "Senior Lecturer/Associate Professor in Plant & Horticultural Science – NWAFU",
       "description": "Closing Date: 18/01/2027 Department: SAE - Farm and Agribusiness - Team 2 Senior Lecturer/Associate Professor in Plant & Horticultural Science – NWAFU. Massey University. 18-Jan-2027 11:00 PM | JR-2553 | Senior Lecturer/Associate Professor in Plant & Horticultural Science – NWAFU | Massey University | SAE - Farm and Agribusiness - Team 2 | Ongoing"
+    },
+    "https://massey.t1cloud.com/T1Default/CiAnywhere/Web/MASSEY/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#JR-2621": {
+      "title": "Flight Instructor",
+      "description": "Closing Date: 17/12/2026 Department: Aviation Centre Flight Instructor. Massey University. 17-Dec-2026 11:00 PM | JR-2621 | Flight Instructor | Massey University | Aviation Centre | Ongoing"
     }
   },
   "rows": {
@@ -1267,11 +1271,23 @@
       "deadline_of_application": "18/01/2027",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://massey.t1cloud.com/T1Default/CiAnywhere/Web/MASSEY/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#JR-2621": {
+      "school_id": 1829,
+      "posting_url": "https://massey.t1cloud.com/T1Default/CiAnywhere/Web/MASSEY/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#JR-2621",
+      "job_title_in_post": "Flight Instructor",
+      "position_type": "Lecturer",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Flight",
+      "deadline_of_application": "17/12/2026",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1829,
   "status": "complete",
-  "updated_at": "2026-12-02T22:06:34+00:00",
-  "completed_at": "2026-12-02T22:06:34+00:00",
+  "updated_at": "2026-12-03T22:04:32+00:00",
+  "completed_at": "2026-12-03T22:04:32+00:00",
   "last_error": ""
 }

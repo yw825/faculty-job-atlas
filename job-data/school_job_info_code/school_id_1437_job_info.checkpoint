@@ -869,6 +869,21 @@
       "title": "Project Manager",
       "description": "Posted: 11/30/2026 Location: Tyler, TX Department: SOM Dept of Gen Int Medicine Project Manager",
       "department": "SOM Dept of Gen Int Medicine"
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16947&PostingSeq=1&SiteId=12": {
+      "title": "Academic Advisor III",
+      "description": "Posted: 12/02/2026 Location: Tyler, TX Department: Academic Success Academic Advisor III",
+      "department": "Academic Success"
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16948&PostingSeq=1&SiteId=12": {
+      "title": "Stewardship Coordinator -  University Advancement",
+      "description": "Posted: 12/02/2026 Location: Tyler, TX Department: University Advancement Stewardship Coordinator -  University Advancement",
+      "department": "University Advancement"
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16950&PostingSeq=1&SiteId=12": {
+      "title": "Tenure-Track Faculty Position in Nutrition or Metabolism",
+      "description": "Posted: 12/02/2026 Location: Tyler, TX Department: Kinesiology Tenure-Track Faculty Position in Nutrition or Metabolism",
+      "department": "Kinesiology"
     }
   },
   "rows": {
@@ -2948,11 +2963,47 @@
       "deadline_of_application": "",
       "posted_date": "11/30/2026",
       "position_start_date": ""
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16947&PostingSeq=1&SiteId=12": {
+      "school_id": 1437,
+      "posting_url": "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16947&PostingSeq=1&SiteId=12",
+      "job_title_in_post": "Academic Advisor III",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Academic Success",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/02/2026",
+      "position_start_date": ""
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16948&PostingSeq=1&SiteId=12": {
+      "school_id": 1437,
+      "posting_url": "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16948&PostingSeq=1&SiteId=12",
+      "job_title_in_post": "Stewardship Coordinator -  University Advancement",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "University Advancement",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/02/2026",
+      "position_start_date": ""
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16950&PostingSeq=1&SiteId=12": {
+      "school_id": 1437,
+      "posting_url": "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16950&PostingSeq=1&SiteId=12",
+      "job_title_in_post": "Tenure-Track Faculty Position in Nutrition or Metabolism",
+      "position_type": "Assistant_Professor; Associate_Professor; Full_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "Kinesiology",
+      "area_key_words": "Nutrition or Metabolism",
+      "deadline_of_application": "",
+      "posted_date": "12/02/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 1437,
   "status": "complete",
-  "updated_at": "2026-12-02T21:48:10+00:00",
-  "completed_at": "2026-12-02T21:48:10+00:00",
+  "updated_at": "2026-12-03T21:42:33+00:00",
+  "completed_at": "2026-12-03T21:42:33+00:00",
   "last_error": ""
 }

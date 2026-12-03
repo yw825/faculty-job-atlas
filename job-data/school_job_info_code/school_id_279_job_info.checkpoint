@@ -79,6 +79,10 @@
     "https://www.paycomonline.net/v4/ats/web.php/portal/E89EC0BE36E642B4CF9B1208D8AFD807/jobs/357414": {
       "title": "Adjunct Instructor Biology (Nutrition)",
       "description": "Adjunct Instructor Biology (Nutrition) You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/E89EC0BE36E642B4CF9B1208D8AFD807/jobs/359624": {
+      "title": "PT Student Success Assistant",
+      "description": "PT Student Success Assistant You need to enable JavaScript to run this app."
     }
   },
   "rows": {
@@ -321,11 +325,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/E89EC0BE36E642B4CF9B1208D8AFD807/jobs/359624": {
+      "school_id": 279,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/E89EC0BE36E642B4CF9B1208D8AFD807/jobs/359624",
+      "job_title_in_post": "PT Student Success Assistant",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 279,
   "status": "complete",
-  "updated_at": "2026-12-02T21:27:09+00:00",
-  "completed_at": "2026-12-02T21:27:09+00:00",
+  "updated_at": "2026-12-03T21:23:44+00:00",
+  "completed_at": "2026-12-03T21:23:44+00:00",
   "last_error": ""
 }

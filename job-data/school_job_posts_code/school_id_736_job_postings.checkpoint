@@ -49,9 +49,9 @@
     "https://myjobs.adp.com/websteruniversity/cx/job-details?reqId=5000857329206"
   ],
   "school_id": 736,
-  "status": "complete",
-  "updated_at": "2026-12-02T19:24:19+00:00",
+  "status": "error",
+  "updated_at": "2026-12-03T20:37:46+00:00",
   "started_at": "2026-09-14T18:23:49+00:00",
   "completed_at": "2026-12-02T19:24:19+00:00",
-  "last_error": ""
+  "last_error": "RuntimeError: ADP MyJobs: the page made no job search request"
 }

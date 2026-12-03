@@ -444,6 +444,16 @@
       "title": "Tribal Outreach and Policy Specialist",
       "description": "",
       "department": null
+    },
+    "https://utulsa-ibvjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/729": {
+      "title": "Clinical Assistant Professor of Nursing",
+      "description": "The Clinical Associate Professor of Nursing is responsible for teaching undergraduate and/or graduate nursing courses in classroom, laboratory, simulation, and clinical settings; providing academic and professional mentorship to students; maintaining clinical expertise; and contributing to program development, accreditation, and service activities. This position emphasizes excellence in teaching, clinical practice, student success, and engagement with healthcare partners while supporting the School of Nursing's mission and strategic initiatives. ",
+      "department": null
+    },
+    "https://utulsa-ibvjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/728": {
+      "title": "Senior Director of Development",
+      "description": "Responsible for identification, cultivation, solicitation, and stewardship of major gift donors and prospects for the College of Engineering and Computer Sciences. This individual has strong organizational and communications skills, a commitment to the mission and values of the College, experience with a broad range of development programs and the ability to build productive relationships with a variety of constituents. The Senior Director of Development reports to the Dean of ECS, while dually serving as an integral member of the collaborative fundraising organization within Institutional Advancement, which will support performance and assessment through shared resources, services, reporting, coaching, professional development and evaluation.",
+      "department": null
     }
   },
   "rows": {
@@ -1514,11 +1524,35 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://utulsa-ibvjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/729": {
+      "school_id": 1103,
+      "posting_url": "https://utulsa-ibvjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/729",
+      "job_title_in_post": "Clinical Assistant Professor of Nursing",
+      "position_type": "Lecturer",
+      "job_term": "Full-time",
+      "department_or_school": "School of Nursing's mission and strategic initiatives",
+      "area_key_words": "Nursing; laboratory",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://utulsa-ibvjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/728": {
+      "school_id": 1103,
+      "posting_url": "https://utulsa-ibvjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/728",
+      "job_title_in_post": "Senior Director of Development",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "College of Engineering and Computer Sciences",
+      "area_key_words": "Development",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1103,
   "status": "complete",
-  "updated_at": "2026-12-02T21:45:21+00:00",
-  "completed_at": "2026-12-02T21:45:21+00:00",
+  "updated_at": "2026-12-03T21:41:48+00:00",
+  "completed_at": "2026-12-03T21:41:48+00:00",
   "last_error": ""
 }

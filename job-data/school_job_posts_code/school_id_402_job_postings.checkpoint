@@ -39,12 +39,14 @@
     "https://northcentralcollege.peopleadmin.com/postings/14331",
     "https://northcentralcollege.peopleadmin.com/postings/14140",
     "https://northcentralcollege.peopleadmin.com/postings/14131",
-    "https://northcentralcollege.peopleadmin.com/postings/13565"
+    "https://northcentralcollege.peopleadmin.com/postings/13565",
+    "https://northcentralcollege.peopleadmin.com/postings/16213"
   ],
   "school_id": 402,
   "status": "complete",
-  "updated_at": "2026-12-02T20:28:18+00:00",
+  "updated_at": "2026-12-03T20:36:07+00:00",
   "started_at": "2026-11-03T21:16:20+00:00",
   "last_error": "",
-  "completed_at": "2026-12-02T20:28:18+00:00"
+  "completed_at": "2026-12-03T20:36:07+00:00",
+  "last_warning": "2026-12-03T20:36:07+00:00: board returned 1 links vs 41 before; old set kept"
 }

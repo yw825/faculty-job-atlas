@@ -772,6 +772,26 @@
       "title": "Football Quality Control",
       "description": "Posted: 12/01/2026 Location: Fargo Department: Athletics Football Quality Control",
       "department": "Athletics"
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960277&PostingSeq=1&SiteId=1": {
+      "title": "Assistant Professor of Practice",
+      "description": "Posted: 12/03/2026 Location: Fargo Department: School of Education Assistant Professor of Practice",
+      "department": "School of Education"
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960292&PostingSeq=1&SiteId=1": {
+      "title": "Assistant Professor of Practice - Pharmacy Practice",
+      "description": "Posted: 12/03/2026 Location: Fargo Department: Pharmacy Practice Assistant Professor of Practice - Pharmacy Practice",
+      "department": "Pharmacy Practice"
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960279&PostingSeq=1&SiteId=1": {
+      "title": "Data Scientist",
+      "description": "Posted: 12/03/2026 Location: Fargo Department: AES Directors Office Data Scientist",
+      "department": "AES Directors Office"
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960275&PostingSeq=1&SiteId=1": {
+      "title": "Post Doctoral Research Scholar - Pharmaceutical Sciences",
+      "description": "Posted: 12/03/2026 Location: Fargo Department: Pharmaceutical Sciences Post Doctoral Research Scholar - Pharmaceutical Sciences",
+      "department": "Pharmaceutical Sciences"
     }
   },
   "rows": {
@@ -2604,11 +2624,59 @@
       "deadline_of_application": "",
       "posted_date": "12/01/2026",
       "position_start_date": ""
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960277&PostingSeq=1&SiteId=1": {
+      "school_id": 823,
+      "posting_url": "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960277&PostingSeq=1&SiteId=1",
+      "job_title_in_post": "Assistant Professor of Practice",
+      "position_type": "Lecturer",
+      "job_term": "Full-time",
+      "department_or_school": "School of Education",
+      "area_key_words": "Practice",
+      "deadline_of_application": "",
+      "posted_date": "12/03/2026",
+      "position_start_date": ""
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960292&PostingSeq=1&SiteId=1": {
+      "school_id": 823,
+      "posting_url": "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960292&PostingSeq=1&SiteId=1",
+      "job_title_in_post": "Assistant Professor of Practice - Pharmacy Practice",
+      "position_type": "Lecturer",
+      "job_term": "Full-time",
+      "department_or_school": "Pharmacy Practice",
+      "area_key_words": "Practice",
+      "deadline_of_application": "",
+      "posted_date": "12/03/2026",
+      "position_start_date": ""
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960279&PostingSeq=1&SiteId=1": {
+      "school_id": 823,
+      "posting_url": "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960279&PostingSeq=1&SiteId=1",
+      "job_title_in_post": "Data Scientist",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "AES Directors Office",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/03/2026",
+      "position_start_date": ""
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960275&PostingSeq=1&SiteId=1": {
+      "school_id": 823,
+      "posting_url": "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960275&PostingSeq=1&SiteId=1",
+      "job_title_in_post": "Post Doctoral Research Scholar - Pharmaceutical Sciences",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "Pharmaceutical Sciences",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/03/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 823,
   "status": "complete",
-  "updated_at": "2026-12-02T21:41:02+00:00",
-  "completed_at": "2026-12-02T21:41:02+00:00",
+  "updated_at": "2026-12-03T21:33:27+00:00",
+  "completed_at": "2026-12-03T21:33:27+00:00",
   "last_error": ""
 }

@@ -817,6 +817,21 @@
       "title": "Director of Real Estate, Space, and Asset Management - Facilities Management",
       "description": "Performs responsibilities relating to the overall management of space functions within university buildings, real estate functions, and asset management. Performs strategic analysis of space usage and makes recommendations for space efficiency and effectiveness. Manages the space request process for the university and performs due diligence researching space solutions. Oversight over university property, including all land acquisitions, leases, usage, and reporting. Management and oversight over all campus assets, including capitalized and controlled items. Responsible for the preparation, submittal and update of THECB campus master plan data, space planning, and all associated state and/or university reporting requirements. ",
       "department": null
+    },
+    "https://ewal.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13140": {
+      "title": "Custodian I - Facilities Management",
+      "description": "Performs manual work involving the cleaning and care of buildings and facilities.  Responsibilities include the cleaning, sanitizing, and related custodial maintenance of apartments, lounges, offices, bathrooms, classrooms, and other areas, requiring continuous physical activity. Work is performed under supervision and performance is based upon completion of assignments and results obtained. The performance evaluation is conducted through the performance evaluation system and in accordance with the University Policies & Procedures.",
+      "department": null
+    },
+    "https://ewal.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13141": {
+      "title": "Custodian I - Facilities Management",
+      "description": "Performs manual work involving the cleaning and care of buildings and facilities.  Responsibilities include the cleaning, sanitizing, and related custodial maintenance of apartments, lounges, offices, bathrooms, classrooms, and other areas, requiring continuous physical activity. Work is performed under supervision and performance is based upon completion of assignments and results obtained. The performance evaluation is conducted through the performance evaluation system and in accordance with the University Policies & Procedures.",
+      "department": null
+    },
+    "https://ewal.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13127": {
+      "title": "Network Engineer I - IT Solutions",
+      "description": "The Network Engineer is responsible for ensuring the stability and integrity of in-house voice, data, video, and wireless network services. In this role they will implement and support local area network (LAN) and wide area network (WAN) solutions across the university. The Network Engineer will also participate in the installation, monitoring, maintenance, support, and optimization of all network hardware, software, and communication links. As a member of the IT Solutions (ITS) team, the Network Engineer is expected to uphold the division’s mission to “empower an agile, digital university and elevate technology as a strategic institutional asset” and contribute positively to a collaborative, human-centered, innovative, accountable, transparent, and inclusive culture within ITS.",
+      "department": null
     }
   },
   "rows": {
@@ -2764,11 +2779,47 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://ewal.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13140": {
+      "school_id": 1382,
+      "posting_url": "https://ewal.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13140",
+      "job_title_in_post": "Custodian I - Facilities Management",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://ewal.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13141": {
+      "school_id": 1382,
+      "posting_url": "https://ewal.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13141",
+      "job_title_in_post": "Custodian I - Facilities Management",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://ewal.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13127": {
+      "school_id": 1382,
+      "posting_url": "https://ewal.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13127",
+      "job_title_in_post": "Network Engineer I - IT Solutions",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1382,
   "status": "complete",
-  "updated_at": "2026-12-02T21:47:02+00:00",
-  "completed_at": "2026-12-02T21:47:02+00:00",
+  "updated_at": "2026-12-03T21:41:07+00:00",
+  "completed_at": "2026-12-03T21:41:07+00:00",
   "last_error": ""
 }

@@ -59,6 +59,14 @@
     "https://my.corehr.com/pls/esbshedkitrecruit/erq_jobspec_version_4.jobspec?p_id=016537": {
       "title": "",
       "description": "Vacancy Description : Job Title : Caretaker/Porter Vacancy ID : 016537 Vacancy Type : Development & Maintenance Posts"
+    },
+    "https://my.corehr.com/pls/esbshedkitrecruit/erq_jobspec_version_4.jobspec?p_id=016517": {
+      "title": "Assistant Lecturer in Media (2.5 year Fixed Term) #IJ",
+      "description": "Assistant Lecturer in Media (2.5 year Fixed Term) #IJ Vacancy Description : The School of Informatics and Creative Arts at Dundalk Institute of Technology wishes to recruit an Assistant Lecturer in Media (Fixed-Term). The position will be located within the Department of Creative Arts, Media and Music. The role will involve supporting the programmes within the School, and the appointee will be expected to contribute to teaching and supervision at undergraduate and postgraduate levels across a range of areas as may be required in accordance with their qualifications and experience. Candidates should ideally have a record of achievement within an academic environment and demonstrate their record of research experience and scholarly output/applied practice in the discipline. The appointee will be expected to maintain a strong research profile, contributing to the Department’s dynamic research and enterprise environment, while supporting the development of media programmes. The position calls for a highly motivated individual who is multidisciplinary in nature with broad theoretical and practical knowledge and skills so as to work in a multidisciplinary academic environment. The successful candidate will demonstrate a strong record of achievement in the creative industries and contribute innovatively to the delivery of programmes in the School. Candidates should have strong technical and creative skills and professional experience with an awareness of all contemporary developments in the industry. A complete list of industry projects and scholarly outputs that demonstrates their research experience and technical and creative proficiency must be clearly and explicitly documented in the application. Job Title : Assistant Lecturer Vacancy ID : 016517 Vacancy Type : Academic"
+    },
+    "https://my.corehr.com/pls/esbshedkitrecruit/erq_jobspec_version_4.jobspec?p_id=016518": {
+      "title": "Part-Time Piano Tutor #IJ",
+      "description": "Part-Time Piano Tutor #IJ Vacancy Description : The School of Informatics and Creative Arts at Dundalk Institute of Technology wishes to recruit a part-time tutor in piano. The position will be located within the Department of Creative Arts, Media and Music. The position calls for a highly motivated individual who has significant expertise in working with piano students and can demonstrate a high standard as a performer on stage. Applicants should demonstrate substantial experience as a facilitator of performance skills and demonstrate strong keyboard skills. Candidates should have detailed knowledge and experience of current industry practice. The appointee will be expected to contribute to teaching a range of piano and performance modules at undergraduate level on BA Musical Theatre. Job Title : Tutor Vacancy ID : 016518 Vacancy Type : Academic"
     }
   },
   "rows": {
@@ -241,11 +249,35 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://my.corehr.com/pls/esbshedkitrecruit/erq_jobspec_version_4.jobspec?p_id=016517": {
+      "school_id": 1911,
+      "posting_url": "https://my.corehr.com/pls/esbshedkitrecruit/erq_jobspec_version_4.jobspec?p_id=016517",
+      "job_title_in_post": "Assistant Lecturer in Media (2.5 year Fixed Term) #IJ",
+      "position_type": "Lecturer",
+      "job_term": "Full-time",
+      "department_or_school": "School of Informatics and Creative Arts",
+      "area_key_words": "Media",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://my.corehr.com/pls/esbshedkitrecruit/erq_jobspec_version_4.jobspec?p_id=016518": {
+      "school_id": 1911,
+      "posting_url": "https://my.corehr.com/pls/esbshedkitrecruit/erq_jobspec_version_4.jobspec?p_id=016518",
+      "job_title_in_post": "Part-Time Piano Tutor #IJ",
+      "position_type": "Lecturer",
+      "job_term": "Part-time",
+      "department_or_school": "School of Informatics and Creative Arts",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1911,
   "status": "complete",
-  "updated_at": "2026-12-02T22:04:43+00:00",
-  "completed_at": "2026-12-02T22:04:43+00:00",
+  "updated_at": "2026-12-03T22:01:35+00:00",
+  "completed_at": "2026-12-03T22:01:35+00:00",
   "last_error": ""
 }

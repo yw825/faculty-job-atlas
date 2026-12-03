@@ -339,6 +339,16 @@
       "title": "Endowed Chair (Assistant/Associate Professor) in Indigenous Forestry",
       "description": "",
       "department": null
+    },
+    "https://iaejup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UOA-Careers/job/4684": {
+      "title": "Canada Impact+ Emerging Leader. Assistant Professor in Artificial Intelligence in Education",
+      "description": "",
+      "department": null
+    },
+    "https://iaejup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UOA-Careers/job/4689": {
+      "title": "Tier 2 Canada Research Chair (CRC) in Health Humanities, Equity, and Artificial Intelligence",
+      "description": "",
+      "department": null
     }
   },
   "rows": {
@@ -1147,11 +1157,35 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://iaejup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UOA-Careers/job/4684": {
+      "school_id": 1587,
+      "posting_url": "https://iaejup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UOA-Careers/job/4684",
+      "job_title_in_post": "Canada Impact+ Emerging Leader. Assistant Professor in Artificial Intelligence in Education",
+      "position_type": "Assistant_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Artificial Intelligence in Education",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://iaejup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UOA-Careers/job/4689": {
+      "school_id": 1587,
+      "posting_url": "https://iaejup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UOA-Careers/job/4689",
+      "job_title_in_post": "Tier 2 Canada Research Chair (CRC) in Health Humanities, Equity, and Artificial Intelligence",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Health Humanities, Equity, and Artificial Intelligence",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1587,
   "status": "complete",
-  "updated_at": "2026-12-02T21:57:19+00:00",
-  "completed_at": "2026-12-02T21:57:19+00:00",
+  "updated_at": "2026-12-03T21:55:38+00:00",
+  "completed_at": "2026-12-03T21:55:38+00:00",
   "last_error": ""
 }

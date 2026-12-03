@@ -1539,6 +1539,21 @@
       "title": "Senior Cybersecurity Analyst",
       "description": "Posted: 07/23/2026 Location: Kennesaw, Georgia Department: ISY-Cybersecurity Senior Cybersecurity Analyst",
       "department": "ISY-Cybersecurity"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=305827&PostingSeq=1&SiteId=43000": {
+      "title": "Dining Operations Associate - The Commons",
+      "description": "Posted: 12/03/2026 Location: Kennesaw, Georgia Department: BSC-AUX-KSU Dining Services Dining Operations Associate - The Commons",
+      "department": "BSC-AUX-KSU Dining Services"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306294&PostingSeq=1&SiteId=43000": {
+      "title": "Assistant Professor of Mechanical Engineering",
+      "description": "Posted: 12/02/2026 Location: Marietta, Georgia Department: EET-Mechanical Engineering Assistant Professor of Mechanical Engineering",
+      "department": "EET-Mechanical Engineering"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306376&PostingSeq=1&SiteId=43000": {
+      "title": "Senior Videographer",
+      "description": "Posted: 12/02/2026 Location: Kennesaw, Georgia Department: COM-Strategic Comm & Marketing Senior Videographer",
+      "department": "COM-Strategic Comm & Marketing"
     }
   },
   "rows": {
@@ -5237,11 +5252,47 @@
       "deadline_of_application": "",
       "posted_date": "07/23/2026",
       "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=305827&PostingSeq=1&SiteId=43000": {
+      "school_id": 297,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=305827&PostingSeq=1&SiteId=43000",
+      "job_title_in_post": "Dining Operations Associate - The Commons",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "BSC-AUX-KSU Dining Services",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/03/2026",
+      "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306294&PostingSeq=1&SiteId=43000": {
+      "school_id": 297,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306294&PostingSeq=1&SiteId=43000",
+      "job_title_in_post": "Assistant Professor of Mechanical Engineering",
+      "position_type": "Assistant_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "EET-Mechanical Engineering",
+      "area_key_words": "Mechanical Engineering",
+      "deadline_of_application": "",
+      "posted_date": "12/02/2026",
+      "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306376&PostingSeq=1&SiteId=43000": {
+      "school_id": 297,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306376&PostingSeq=1&SiteId=43000",
+      "job_title_in_post": "Senior Videographer",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "COM-Strategic Comm & Marketing",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/02/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 297,
   "status": "complete",
-  "updated_at": "2026-12-02T21:29:07+00:00",
+  "updated_at": "2026-12-03T21:24:07+00:00",
   "last_error": "",
-  "completed_at": "2026-12-02T21:29:07+00:00"
+  "completed_at": "2026-12-03T21:24:07+00:00"
 }

@@ -934,6 +934,21 @@
       "title": "Graduate Assistant for ORSP- Grants Accounting and Financial Compliance (Beg Spring 2027)",
       "description": "Posted: 12/01/2026 Location: UWG Recruiting Location Department: Research & Sponsored Projects Graduate Assistant for ORSP- Grants Accounting and Financial Compliance (Beg Spring 2027)",
       "department": "Research & Sponsored Projects"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306529&PostingSeq=1&SiteId=54000": {
+      "title": "Assistant Professor of Biology Biomedical Sciences Emphasis",
+      "description": "Posted: 12/03/2026 Location: UWG Recruiting Location Department: College of MCS Dean's Office Assistant Professor of Biology Biomedical Sciences Emphasis",
+      "department": "College of MCS Dean's Office"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306527&PostingSeq=1&SiteId=54000": {
+      "title": "Assistant Professor of Biology Organismal Biology Emphasis",
+      "description": "Posted: 12/03/2026 Location: UWG Recruiting Location Department: College of MCS Dean's Office Assistant Professor of Biology Organismal Biology Emphasis",
+      "department": "College of MCS Dean's Office"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306526&PostingSeq=1&SiteId=54000": {
+      "title": "Federal Work Study Student- Library Circulation Student Assistant",
+      "description": "Posted: 12/03/2026 Location: UWG Recruiting Location Department: Library Federal Work Study Student- Library Circulation Student Assistant",
+      "department": "Library"
     }
   },
   "rows": {
@@ -3180,11 +3195,47 @@
       "deadline_of_application": "",
       "posted_date": "12/01/2026",
       "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306529&PostingSeq=1&SiteId=54000": {
+      "school_id": 285,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306529&PostingSeq=1&SiteId=54000",
+      "job_title_in_post": "Assistant Professor of Biology Biomedical Sciences Emphasis",
+      "position_type": "Assistant_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "College of MCS Dean's Office",
+      "area_key_words": "Biology Biomedical Sciences Emphasis",
+      "deadline_of_application": "",
+      "posted_date": "12/03/2026",
+      "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306527&PostingSeq=1&SiteId=54000": {
+      "school_id": 285,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306527&PostingSeq=1&SiteId=54000",
+      "job_title_in_post": "Assistant Professor of Biology Organismal Biology Emphasis",
+      "position_type": "Assistant_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "College of MCS Dean's Office",
+      "area_key_words": "Biology Organismal Biology Emphasis",
+      "deadline_of_application": "",
+      "posted_date": "12/03/2026",
+      "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306526&PostingSeq=1&SiteId=54000": {
+      "school_id": 285,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306526&PostingSeq=1&SiteId=54000",
+      "job_title_in_post": "Federal Work Study Student- Library Circulation Student Assistant",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Library",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/03/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 285,
   "status": "complete",
-  "updated_at": "2026-12-02T21:28:03+00:00",
+  "updated_at": "2026-12-03T21:23:09+00:00",
   "last_error": "",
-  "completed_at": "2026-12-02T21:28:03+00:00"
+  "completed_at": "2026-12-03T21:23:09+00:00"
 }

@@ -484,6 +484,16 @@
       "title": "TDP Regional Housing Facilitator - NW Quadrant of ND",
       "description": "Posted: 11/30/2026 Location: Minot Department: ND Center For Persons w Disab TDP Regional Housing Facilitator - NW Quadrant of ND",
       "department": "ND Center For Persons w Disab"
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960297&PostingSeq=1&SiteId=1": {
+      "title": "Graduate Assistant (Marketing, Promotions, & External Operations)",
+      "description": "Posted: 12/03/2026 Location: Minot Department: Athletics Graduate Assistant (Marketing, Promotions, & External Operations)",
+      "department": "Athletics"
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960304&PostingSeq=1&SiteId=1": {
+      "title": "Student Leaders (College for Kids)",
+      "description": "Posted: 12/03/2026 Location: Minot Department: Center for Extended Learning Student Leaders (College for Kids)",
+      "department": "Center for Extended Learning"
     }
   },
   "rows": {
@@ -1649,11 +1659,35 @@
       "deadline_of_application": "",
       "posted_date": "11/30/2026",
       "position_start_date": ""
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960297&PostingSeq=1&SiteId=1": {
+      "school_id": 827,
+      "posting_url": "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960297&PostingSeq=1&SiteId=1",
+      "job_title_in_post": "Graduate Assistant (Marketing, Promotions, & External Operations)",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Athletics",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/03/2026",
+      "position_start_date": ""
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960304&PostingSeq=1&SiteId=1": {
+      "school_id": 827,
+      "posting_url": "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960304&PostingSeq=1&SiteId=1",
+      "job_title_in_post": "Student Leaders (College for Kids)",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Center for Extended Learning",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/03/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 827,
   "status": "complete",
-  "updated_at": "2026-12-02T21:41:31+00:00",
-  "completed_at": "2026-12-02T21:41:31+00:00",
+  "updated_at": "2026-12-03T21:34:00+00:00",
+  "completed_at": "2026-12-03T21:34:00+00:00",
   "last_error": ""
 }

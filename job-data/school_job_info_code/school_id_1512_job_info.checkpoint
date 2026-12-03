@@ -627,6 +627,11 @@
     },
     "https://cwuhrprdcg.peoplesoft.cwu.edu/psc/careers/EMPLOYEE/CAREERS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=7658&PostingSeq=1&SiteId=1": {
       "error": "not present in bulk fetch result"
+    },
+    "https://cwuhrprdcg.peoplesoft.cwu.edu/psc/careers/EMPLOYEE/CAREERS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=7657&PostingSeq=1&SiteId=1": {
+      "title": "Assistant Professor of Trumpet",
+      "description": "Posted: 12/02/2026 Location: Ellensburg, WA Department: Music Assistant Professor of Trumpet",
+      "department": "Music"
     }
   },
   "rows": {
@@ -2132,11 +2137,23 @@
     },
     "https://cwuhrprdcg.peoplesoft.cwu.edu/psc/careers/EMPLOYEE/CAREERS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=7658&PostingSeq=1&SiteId=1": {
       "error": "not present in bulk fetch result"
+    },
+    "https://cwuhrprdcg.peoplesoft.cwu.edu/psc/careers/EMPLOYEE/CAREERS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=7657&PostingSeq=1&SiteId=1": {
+      "school_id": 1512,
+      "posting_url": "https://cwuhrprdcg.peoplesoft.cwu.edu/psc/careers/EMPLOYEE/CAREERS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=7657&PostingSeq=1&SiteId=1",
+      "job_title_in_post": "Assistant Professor of Trumpet",
+      "position_type": "Assistant_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "Music",
+      "area_key_words": "Trumpet",
+      "deadline_of_application": "",
+      "posted_date": "12/02/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 1512,
   "status": "complete",
-  "updated_at": "2026-12-02T21:49:19+00:00",
-  "completed_at": "2026-12-02T21:49:19+00:00",
+  "updated_at": "2026-12-03T21:42:09+00:00",
+  "completed_at": "2026-12-03T21:42:09+00:00",
   "last_error": ""
 }

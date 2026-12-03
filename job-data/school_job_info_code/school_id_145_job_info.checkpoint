@@ -51,6 +51,14 @@
     "https://www.paycomonline.net/v4/ats/web.php/portal/379D25BEB04D4E67539308A7BD902D82/jobs/614056": {
       "title": "Assistant Women's Lacrosse Coach",
       "description": "Assistant Women's Lacrosse Coach You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/379D25BEB04D4E67539308A7BD902D82/jobs/620061": {
+      "title": "Athletics Trainer",
+      "description": "Athletics Trainer You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/379D25BEB04D4E67539308A7BD902D82/jobs/617563": {
+      "title": "ASL Interpreter",
+      "description": "ASL Interpreter You need to enable JavaScript to run this app."
     }
   },
   "rows": {
@@ -209,11 +217,35 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/379D25BEB04D4E67539308A7BD902D82/jobs/620061": {
+      "school_id": 145,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/379D25BEB04D4E67539308A7BD902D82/jobs/620061",
+      "job_title_in_post": "Athletics Trainer",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/379D25BEB04D4E67539308A7BD902D82/jobs/617563": {
+      "school_id": 145,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/379D25BEB04D4E67539308A7BD902D82/jobs/617563",
+      "job_title_in_post": "ASL Interpreter",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 145,
   "status": "complete",
-  "updated_at": "2026-12-02T21:25:39+00:00",
-  "completed_at": "2026-12-02T21:25:39+00:00",
+  "updated_at": "2026-12-03T21:20:31+00:00",
+  "completed_at": "2026-12-03T21:20:31+00:00",
   "last_error": ""
 }

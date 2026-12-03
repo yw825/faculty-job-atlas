@@ -31,9 +31,9 @@
     "https://bazaogloszen.nauka.gov.pl/oferta/uniwersytet-jagiellonski-collegium-medicum-w-krakowie-etat-asystent-w-grupie-pracownikow-badawczo-dydaktycznych-20/"
   ],
   "school_id": 1729,
-  "status": "complete",
-  "updated_at": "2026-12-02T21:10:01+00:00",
+  "status": "error",
+  "updated_at": "2026-12-03T21:04:38+00:00",
   "started_at": "2026-09-02T22:28:49+00:00",
   "completed_at": "2026-12-02T21:10:01+00:00",
-  "last_error": ""
+  "last_error": "RuntimeError: nauka listing status=None"
 }

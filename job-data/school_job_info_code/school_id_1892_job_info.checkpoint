@@ -1159,6 +1159,16 @@
       "title": "Videnskabelig assistent inden for eksistentiel psykologi søges, ved Institut for Psykologi, SDU",
       "description": "En midlertidig stilling som videnskabelig assistent med en beskæftigelsesgrad på 37 timer om ugen, er ledig ved Forskningsenheden for Samfundspsykologi, Institut for Psykologi, Syddansk Universitet.",
       "department": null
+    },
+    "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4511": {
+      "title": "Studenterstudievejledere til Team IMADA på Institut for Matematik og Datalogi",
+      "description": "",
+      "department": null
+    },
+    "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4533": {
+      "title": "Project & Consortium Development Manager - Faculty of Science, SDU",
+      "description": "Application deadline: 17 December 2026 at 23:59 hours local Danish time.   ",
+      "department": null
     }
   },
   "rows": {
@@ -3922,11 +3932,35 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4511": {
+      "school_id": 1892,
+      "posting_url": "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4511",
+      "job_title_in_post": "Studenterstudievejledere til Team IMADA på Institut for Matematik og Datalogi",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4533": {
+      "school_id": 1892,
+      "posting_url": "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4533",
+      "job_title_in_post": "Project & Consortium Development Manager - Faculty of Science, SDU",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Faculty of Science, SDU",
+      "area_key_words": "SDU",
+      "deadline_of_application": "17 December 2026",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1892,
   "status": "complete",
-  "updated_at": "2026-12-02T22:00:06+00:00",
-  "completed_at": "2026-12-02T22:00:06+00:00",
+  "updated_at": "2026-12-03T21:58:32+00:00",
+  "completed_at": "2026-12-03T21:58:32+00:00",
   "last_error": ""
 }

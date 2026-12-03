@@ -1,6 +1,5 @@
 {
   "links": [
-    "http://mcla.interviewexchange.com/jobofferdetails.jsp?JOBID=206957",
     "http://mcla.interviewexchange.com/jobofferdetails.jsp?JOBID=205729",
     "http://mcla.interviewexchange.com/jobofferdetails.jsp?JOBID=205713",
     "http://mcla.interviewexchange.com/jobofferdetails.jsp?JOBID=205068",
@@ -16,9 +15,8 @@
   ],
   "school_id": 562,
   "status": "complete",
-  "updated_at": "2026-12-02T20:33:24+00:00",
+  "updated_at": "2026-12-03T19:27:16+00:00",
   "started_at": "2026-09-08T01:58:48+00:00",
-  "completed_at": "2026-12-02T20:33:24+00:00",
-  "last_error": "",
-  "last_warning": "2026-12-02T20:33:24+00:00: board returned 0 links vs 13 before; old set kept"
+  "completed_at": "2026-12-03T19:27:16+00:00",
+  "last_error": ""
 }

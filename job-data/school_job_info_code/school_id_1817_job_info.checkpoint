@@ -119,6 +119,11 @@
       "title": "Admissions Officer",
       "description": "The overall purpose of the Admissions Officer is to assess and process student enquiries and applications relating to courses, credit, advanced standing, and pathways.  Admissions Officer, is also responsible for providing advice, information and guidance on matters relating to admissions, credit (advanced standing) and pathways to applicants.",
       "department": null
+    },
+    "https://fa-ercy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/18789": {
+      "title": "TAFE Sessional",
+      "description": "VU TAFE is seeking sessional trainers to teach the Certificate III in Information Technology and the Certificate IV in Cyber Security. \n",
+      "department": null
     }
   },
   "rows": {
@@ -409,11 +414,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://fa-ercy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/18789": {
+      "school_id": 1817,
+      "posting_url": "https://fa-ercy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/18789",
+      "job_title_in_post": "TAFE Sessional",
+      "position_type": "Lecturer",
+      "job_term": "Part-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1817,
   "status": "complete",
-  "updated_at": "2026-12-02T21:56:07+00:00",
-  "completed_at": "2026-12-02T21:56:07+00:00",
+  "updated_at": "2026-12-03T21:52:15+00:00",
+  "completed_at": "2026-12-03T21:52:15+00:00",
   "last_error": ""
 }

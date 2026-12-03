@@ -111,6 +111,10 @@
     "https://www.mercyhurst.edu/human-resources/jobs#assistant-professor-of-finance": {
       "title": "Assistant Professor of Finance",
       "description": "Assistant Professor of Finance. The Assistant Professor of Finance instructs a range of undergraduate courses in finance, including Introductory Financial Planning, Investments, Employee Benefits & Retirement Planning, Estate Planning, Financial Management, Financial Plan Development, and other finance-related courses as needed; demonstrates the ability to use a variety of instructional techniques to convey expertise in an effective and engaging manner to students; and regularly reviews and updates curriculum to align with CFP Board education standards, ensuring the continued compliance and quality of Mercyhurst’s CFP Board Registered Finance program. Responsibilities include advising students and supporting their academic and career development; providing service to the department and university; developing relationships with organizations in the finance industry to facilitate student projects, internships, and job placements; and serving as the advisor for the student investment club, Laker Asset Management. Learn more about this opportunity via the Assistant Professor of Finance position summary. Learn More"
+    },
+    "https://www.mercyhurst.edu/human-resources/jobs#adjunct-instuctors": {
+      "title": "Adjunct Instuctors",
+      "description": "Adjunct Instuctors. Adjunct Instructors' responsibilities include teaching in a wide variety of areas, including economics, sociology, psychology, and business management. Learn more about this opportunity via the Adjunct Instructors position summary. Learn More"
     }
   },
   "rows": {
@@ -449,11 +453,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://www.mercyhurst.edu/human-resources/jobs#adjunct-instuctors": {
+      "school_id": 1152,
+      "posting_url": "https://www.mercyhurst.edu/human-resources/jobs#adjunct-instuctors",
+      "job_title_in_post": "Adjunct Instuctors",
+      "position_type": "Lecturer",
+      "job_term": "Part-time",
+      "department_or_school": "",
+      "area_key_words": "wide variety of areas",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1152,
   "status": "complete",
-  "updated_at": "2026-12-02T21:43:51+00:00",
-  "completed_at": "2026-12-02T21:43:51+00:00",
+  "updated_at": "2026-12-03T21:36:12+00:00",
+  "completed_at": "2026-12-03T21:36:12+00:00",
   "last_error": ""
 }

@@ -319,6 +319,11 @@
       "title": "Moves/Special Events Crew",
       "description": "",
       "department": null
+    },
+    "https://fa-exci-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/1079": {
+      "title": "Budget Analyst",
+      "description": "The Budget Analyst is an integral part of the Finance and Administration team and supports the college’s mission by working with budget managers to develop, prepare and monitor budgets. This position also serves as subject matter expert for the college’s long range planning software. Reports to the Assistant Controller.",
+      "department": null
     }
   },
   "rows": {
@@ -1083,11 +1088,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://fa-exci-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/1079": {
+      "school_id": 780,
+      "posting_url": "https://fa-exci-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/1079",
+      "job_title_in_post": "Budget Analyst",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 780,
   "status": "complete",
-  "updated_at": "2026-12-02T21:40:14+00:00",
-  "completed_at": "2026-12-02T21:40:14+00:00",
+  "updated_at": "2026-12-03T21:32:43+00:00",
+  "completed_at": "2026-12-03T21:32:43+00:00",
   "last_error": ""
 }

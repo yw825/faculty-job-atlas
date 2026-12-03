@@ -151,6 +151,10 @@
     "https://viprecprod.ad.umanitoba.ca/A#req-52141": {
       "title": "Assistant Professor/Associate Professor",
       "description": "Assistant Professor/Associate Professor | Requisition No: 52141 - Category:  FULL TIME ACADEMICS | Full time -  Permanent | Manitoba | Bannatyne Campus [021] | Dec/02/2026 | RT Instructor/Lecturer"
+    },
+    "https://viprecprod.ad.umanitoba.ca/A#req-52195": {
+      "title": "Assistant/Associate Professor - Pediatric Dentistry",
+      "description": "Assistant/Associate Professor - Pediatric Dentistry | Requisition No: 52195 - Category:  FULL TIME ACADEMICS | Full time -  Permanent | Manitoba | Bannatyne Campus [021] | Dec/03/2026 | Assistant Professor/Associate Professor"
     }
   },
   "rows": {
@@ -601,11 +605,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://viprecprod.ad.umanitoba.ca/A#req-52195": {
+      "school_id": 1601,
+      "posting_url": "https://viprecprod.ad.umanitoba.ca/A#req-52195",
+      "job_title_in_post": "Assistant/Associate Professor - Pediatric Dentistry",
+      "position_type": "Assistant_Professor; Associate_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Pediatric Dentistry",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1601,
   "status": "complete",
-  "updated_at": "2026-12-02T21:57:22+00:00",
-  "completed_at": "2026-12-02T21:57:22+00:00",
+  "updated_at": "2026-12-03T21:56:05+00:00",
+  "completed_at": "2026-12-03T21:56:05+00:00",
   "last_error": ""
 }

@@ -63,6 +63,10 @@
     "https://eckerd.exacthire.com/job/213145": {
       "title": "Director of Practitioner Engagement",
       "description": "Director of Practitioner Engagement, Job In Eckerd College At St. Petersburg, FL"
+    },
+    "https://eckerd.exacthire.com/job/213177": {
+      "title": "LDI Testing Coordinator",
+      "description": "LDI Testing Coordinator, Job In Eckerd College At St. Petersburg, FL"
     }
   },
   "rows": {
@@ -257,11 +261,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://eckerd.exacthire.com/job/213177": {
+      "school_id": 259,
+      "posting_url": "https://eckerd.exacthire.com/job/213177",
+      "job_title_in_post": "LDI Testing Coordinator",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 259,
   "status": "complete",
-  "updated_at": "2026-12-02T21:25:58+00:00",
-  "completed_at": "2026-12-02T21:25:58+00:00",
+  "updated_at": "2026-12-03T21:20:28+00:00",
+  "completed_at": "2026-12-03T21:20:28+00:00",
   "last_error": ""
 }

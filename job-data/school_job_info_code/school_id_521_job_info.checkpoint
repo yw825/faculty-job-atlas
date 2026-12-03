@@ -854,6 +854,11 @@
       "title": "Associate Professor",
       "description": "The Adjunct Associate Professor will provide clinical research expertise and collaborative leadership in support of trauma, injury prevention, and violence intervention research within the Tulane University School of Medicine, Department of Surgery.",
       "department": null
+    },
+    "https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2386": {
+      "title": "Adjunct Instructor – Ecology and Evolutionary Biology",
+      "description": "The Department of Ecology and Evolutionary Biology in the School of Science and Engineering at Tulane University invites applications for Adjunct Instructor positions to support instructional needs across its undergraduate and graduate curricula.",
+      "department": null
     }
   },
   "rows": {
@@ -2904,11 +2909,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2386": {
+      "school_id": 521,
+      "posting_url": "https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2386",
+      "job_title_in_post": "Adjunct Instructor – Ecology and Evolutionary Biology",
+      "position_type": "Lecturer",
+      "job_term": "Part-time",
+      "department_or_school": "Department of Ecology and Evolutionary Biology in the School of Science and Engineering",
+      "area_key_words": "Ecology and Evolutionary Biology",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 521,
   "status": "complete",
-  "updated_at": "2026-12-02T21:34:01+00:00",
-  "completed_at": "2026-12-02T21:34:01+00:00",
+  "updated_at": "2026-12-03T21:26:35+00:00",
+  "completed_at": "2026-12-03T21:26:35+00:00",
   "last_error": ""
 }
