@@ -124,6 +124,31 @@
       "title": "TAFE Sessional",
       "description": "VU TAFE is seeking sessional trainers to teach the Certificate III in Information Technology and the Certificate IV in Cyber Security. \n",
       "department": null
+    },
+    "https://fa-ercy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/18768": {
+      "title": "Senior Operational Manager, Campus Security",
+      "description": "Victoria University is committed to fostering a safe, inclusive, and thriving environment for all students, staff, and visitors. The Senior Operational Manager, Campus Security, reports to the Director Campus Services and plays a critical role in delivering a comprehensive security strategy aligned with the University’s broader risk and operational priorities. This role requires a strategic thinker and decisive leader who can manage complex security operations, lead critical incident responses, and build trusted relationships across diverse stakeholders.",
+      "department": null
+    },
+    "https://fa-ercy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/18770": {
+      "title": "Tafe Sessional - Nursing",
+      "description": "VU TAFE is seeking a Nursing Teacher who can inspire and equip our students with current industry knowledge and skills.",
+      "department": null
+    },
+    "https://fa-ercy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/18769": {
+      "title": "Teacher, Nursing",
+      "description": "VU TAFE is seeking a Nursing Teacher who can inspire and equip our students with current industry knowledge and skills.",
+      "department": null
+    },
+    "https://fa-ercy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/18771": {
+      "title": "Teacher, Paramedicine",
+      "description": "As a Paramedicine TAFE Teacher, you will have the opportunity to share your ambulance experience with the next generation of students.",
+      "department": null
+    },
+    "https://fa-ercy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/18795": {
+      "title": "Teacher, Community Health",
+      "description": "",
+      "department": null
     }
   },
   "rows": {
@@ -426,11 +451,71 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://fa-ercy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/18768": {
+      "school_id": 1817,
+      "posting_url": "https://fa-ercy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/18768",
+      "job_title_in_post": "Senior Operational Manager, Campus Security",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://fa-ercy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/18770": {
+      "school_id": 1817,
+      "posting_url": "https://fa-ercy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/18770",
+      "job_title_in_post": "Tafe Sessional - Nursing",
+      "position_type": "Lecturer",
+      "job_term": "Part-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://fa-ercy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/18769": {
+      "school_id": 1817,
+      "posting_url": "https://fa-ercy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/18769",
+      "job_title_in_post": "Teacher, Nursing",
+      "position_type": "Lecturer",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://fa-ercy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/18771": {
+      "school_id": 1817,
+      "posting_url": "https://fa-ercy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/18771",
+      "job_title_in_post": "Teacher, Paramedicine",
+      "position_type": "Lecturer",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://fa-ercy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/18795": {
+      "school_id": 1817,
+      "posting_url": "https://fa-ercy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/18795",
+      "job_title_in_post": "Teacher, Community Health",
+      "position_type": "Lecturer",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1817,
   "status": "complete",
-  "updated_at": "2026-12-03T21:52:15+00:00",
-  "completed_at": "2026-12-03T21:52:15+00:00",
+  "updated_at": "2026-12-05T00:45:47+00:00",
+  "completed_at": "2026-12-05T00:45:47+00:00",
   "last_error": ""
 }

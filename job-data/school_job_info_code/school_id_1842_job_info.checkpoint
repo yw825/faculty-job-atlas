@@ -595,6 +595,10 @@
     "https://cuhk.taleo.net/careersection/cu_career_teach/jobdetail.ftl?job=2600021O": {
       "title": "Lecturer(s)",
       "description": "Job Description - Lecturer(s) (2600021O) Go to the main content section. Welcome. You are not signed in. | My Account Options My Job Cart | Sign In This service is set to disconnect automatically after {0} minutes of inactivity. Your session will end in {1} minutes. Click OK to reset the timer to {0} minutes. You have been signed out. This service is set to sign out after {0} minutes of inactivity. Job Search My Jobpage Basic Search | Beginning of the main content section. Return to the home page Printable Format Job Description - Lecturer(s) (2600021O) Job Description Lecturer(s) - ( 2600021O ) Description Department/ Unit: Department of Statistics and Data Science Closing date: until the position(s) is/are filled The Department of Statistics and Data Science at The Chinese University of Hong Kong (CUHK) was established in 1982. The Department is committed to providing students with high-quality, up-to-date education in statistics and related disciplines, while conducting cutting-edge statistical research. The Department and CUHK are committed to inclusive excellence and actively promote the success of a diverse community of students, staff and faculty members. We welcome applicants whose experience in teaching, research and/or community service has prepared them to contribute to this commitment. Applicants should have: (i) a relevant higher degree, preferably a doctoral degree in a relevant discipline; and (ii) a proven track record in teaching statistics or closely related areas. The appointees will: (a) teach undergraduate and postgraduate courses in statistics, risk management science and related areas, during daytime and evening hours; and (b) assist in curriculum development and the academic and administrative work of the Department. Appointment(s) will initially be made on a contract basis for up to two years, commencing in Fall 2027, renewable subject to satisfactory performance and mutual agreement. Application Procedure: Applicants should complete the online application form and upload the following document: a full curriculum vitae. The University only accepts and considers applications submitted online for the post above via the CUHK career site. For more information and to apply online, please visit http://career.cuhk.edu.hk . Review of applications will begin upon receipt and will continue until the position(s) is/are filled. Further information about the Department of Statistics and Data Science is available at the Department website: https://www.sta.cuhk.edu.hk/ . Job : Professoriate, Teaching and Research Academic Posts Organization : Department of Statistics and Data Science Unposting Date : Ongoing"
+    },
+    "https://cuhk.taleo.net/careersection/cu_career_teach/jobdetail.ftl?job=26000218": {
+      "title": "Assistant Professor (Non-clinical)",
+      "description": "Job Description - Assistant Professor (Non-clinical)  (26000218) Go to the main content section. Welcome. You are not signed in. | My Account Options My Job Cart | Sign In This service is set to disconnect automatically after {0} minutes of inactivity. Your session will end in {1} minutes. Click OK to reset the timer to {0} minutes. You have been signed out. This service is set to sign out after {0} minutes of inactivity. Job Search My Jobpage Basic Search | Beginning of the main content section. Return to the home page Printable Format Job Description - Assistant Professor (Non-clinical)  (26000218) Job Description Assistant Professor (Non-clinical) - ( 26000218 ) Description Department/Unit: Department of Clinical Oncology Closing Date: Until the post is filled We are seeking an experienced and highly skilled Data Scientist with a strong foundation in statistical genomics and biomedical data science to join our team. The appointee will a) strengthen the Department’s artificial intelligence (AI) capabilities in biomedical research by leveraging advanced statistical, computational and machine learning methods for the analysis and integration of multi-omics, biomedical imaging and healthcare data; b) collaborate with clinicians and interdisciplinary researchers to generate novel scientific insights and translate research findings into clinically relevant applications;  c) maintain a strong publication record; d) engage in teaching duties; and e) undertake administrative duties to support the strategic directions of the Department. Applicants should have (i) a Ph.D. in Biostatistics, Statistics, Bioinformatics, Data Science, or a related field; with strong technical skills such as proficiency in R, Python, SQL, Bash/Shell, or C/C++ for data analysis and statistical modelling; (ii) knowledge of cutting-edge technologies including but not limited to genomics, transcriptomics, proteomics, metabolomics, single-cell and spatial omics, and multi-omics data integration; (iii) expertise in AI and machine learning, including experience in developing or applying advanced AI models for omics data analysis, biomedical image analysis, or multimodal data integration; (iv) a track record of independent research and publications on related topics in international peer-reviewed journals; (v) 5 years or more experience working in an academic or research institution ; (vi) demonstration of past track record in grant applications; and (vii) hands-on experience with real-world healthcare and genomic datasets, knowledge of regulatory guidelines (e.g., FDA, EMA) and Good Clinical Practice, as well as experience with cloud computing platforms (e.g. AWS, Azure) and big data processing tools would be preferred. Appointment will normally be made on a contract basis for up to three years initially, which, subject to good performance and mutual agreement, may lead to longer-term appointment or substantiation later. The University only accepts and considers applications submitted online for the post above. For more information and to apply online, please visit http://career.cuhk.edu.hk . Job : Professoriate, Teaching and Research Academic Posts Organization : Department of Clinical Oncology Unposting Date : Ongoing"
     }
   },
   "rows": {
@@ -2379,11 +2383,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://cuhk.taleo.net/careersection/cu_career_teach/jobdetail.ftl?job=26000218": {
+      "school_id": 1842,
+      "posting_url": "https://cuhk.taleo.net/careersection/cu_career_teach/jobdetail.ftl?job=26000218",
+      "job_title_in_post": "Assistant Professor (Non-clinical)",
+      "position_type": "Lecturer",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "biomedical image analysis; machine learning",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1842,
   "status": "complete",
-  "updated_at": "2026-12-03T22:01:02+00:00",
-  "completed_at": "2026-12-03T22:01:02+00:00",
+  "updated_at": "2026-12-05T00:51:13+00:00",
+  "completed_at": "2026-12-05T00:51:13+00:00",
   "last_error": ""
 }

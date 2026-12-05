@@ -1709,6 +1709,31 @@
       "title": "Akademisk medarbejder til AI og digital udvikling (deltid) - Afd. for Økonomi og Regnskab",
       "description": "Vil du være med til at udvikle og implementere AI-løsninger på DTU? Afdelingen for Økonomi og Regnskab (AØR) søger 2 akademiske medarbejdere (bachelor) på deltid, der vil være med til at drive afdelingens AI-indsats. ",
       "department": null
+    },
+    "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8746": {
+      "title": "Project Manager for ESA Technology Broker Denmark (12-month maternity cover) - DTU Space",
+      "description": "Drive Danish innovation with European space technology. As Project Manager for ESA Technology Broker Denmark, you’ll connect industries with cutting-edge space solutions to fuel growth, sustainability, and cross-sector collaboration. 12-month maternity cover.",
+      "department": null
+    },
+    "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8753": {
+      "title": "PhD scholarship in Trustworthy and Cyber-Resilient Grid Intelligence for Digital Energy Systems - DTU Wind",
+      "description": "A fully funded 3-year PhD at DTU Wind and Energy Systems. Develop trustworthy, cyber-resilient grid intelligence for power grids and renewable energy systems, and validate the methods through simulation, real-time platforms, and industrially relevant cases.",
+      "department": null
+    },
+    "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8754": {
+      "title": "Postdoc in Structural Biology - DTU Bioengineering",
+      "description": "You will work at the interface between structural biology, synchrotron science and food science, in close collaboration with the Department of Food Science at the University of Copenhagen, and you will help shape how a brand-new beamline is used.",
+      "department": null
+    },
+    "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8757": {
+      "title": "Postdoc in the development of low impact fishing gears to promote sustainable fishing - DTU Aqua",
+      "description": "If you have a keen interest in fishing gear technology and the engineering and numerical modelling aspects of commercial fishing gear development, this may be the job for you.",
+      "department": null
+    },
+    "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8759": {
+      "title": "Administrativ medarbejder - DTU Campus Service",
+      "description": "Kan du se dig selv i et dynamisk og velfungerende team, der kendetegnes af indflydelse, flexibilitet og frihed?\n\n",
+      "department": null
     }
   },
   "rows": {
@@ -5780,11 +5805,71 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8746": {
+      "school_id": 1669,
+      "posting_url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8746",
+      "job_title_in_post": "Project Manager for ESA Technology Broker Denmark (12-month maternity cover) - DTU Space",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8753": {
+      "school_id": 1669,
+      "posting_url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8753",
+      "job_title_in_post": "PhD scholarship in Trustworthy and Cyber-Resilient Grid Intelligence for Digital Energy Systems - DTU Wind",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Trustworthy and Cyber-Resilient Grid Intelligence for Digital Energy Systems",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8754": {
+      "school_id": 1669,
+      "posting_url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8754",
+      "job_title_in_post": "Postdoc in Structural Biology - DTU Bioengineering",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "Department of Food Science",
+      "area_key_words": "Structural Biology",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8757": {
+      "school_id": 1669,
+      "posting_url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8757",
+      "job_title_in_post": "Postdoc in the development of low impact fishing gears to promote sustainable fishing - DTU Aqua",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8759": {
+      "school_id": 1669,
+      "posting_url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8759",
+      "job_title_in_post": "Administrativ medarbejder - DTU Campus Service",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1669,
   "status": "complete",
-  "updated_at": "2026-12-03T21:58:34+00:00",
-  "completed_at": "2026-12-03T21:58:34+00:00",
+  "updated_at": "2026-12-05T00:49:24+00:00",
+  "completed_at": "2026-12-05T00:49:24+00:00",
   "last_error": ""
 }

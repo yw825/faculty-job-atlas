@@ -39,12 +39,14 @@
     "https://bandi.mur.gov.it/jobs.php/public/job/id_job/153745",
     "https://bandi.mur.gov.it/jobs.php/public/job/id_job/153747",
     "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154303",
-    "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154524"
+    "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154524",
+    "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154867"
   ],
   "school_id": 1707,
   "status": "complete",
-  "updated_at": "2026-12-03T20:55:44+00:00",
+  "updated_at": "2026-12-04T23:56:17+00:00",
   "started_at": "2026-09-03T20:20:17+00:00",
-  "completed_at": "2026-12-03T20:55:44+00:00",
-  "last_error": ""
+  "completed_at": "2026-12-04T23:56:17+00:00",
+  "last_error": "",
+  "last_warning": "2026-12-04T23:56:17+00:00: board returned 6 links vs 41 before; old set kept"
 }

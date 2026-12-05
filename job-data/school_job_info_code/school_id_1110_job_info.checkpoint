@@ -143,6 +143,10 @@
     "https://www.paycomonline.net/v4/ats/web.php/portal/ABFDAFED645B6920CFDB8559C078F8A5/jobs/362628": {
       "title": "Assistant Professor - Kinesiology",
       "description": "Assistant Professor - Kinesiology You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/ABFDAFED645B6920CFDB8559C078F8A5/jobs/364309": {
+      "title": "Physician Associate - Student and Employee Health Center",
+      "description": "Physician Associate - Student and Employee Health Center You need to enable JavaScript to run this app."
     }
   },
   "rows": {
@@ -574,11 +578,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/ABFDAFED645B6920CFDB8559C078F8A5/jobs/364309": {
+      "school_id": 1110,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/ABFDAFED645B6920CFDB8559C078F8A5/jobs/364309",
+      "job_title_in_post": "Physician Associate - Student and Employee Health Center",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1110,
   "status": "complete",
-  "updated_at": "2026-12-03T21:37:27+00:00",
-  "completed_at": "2026-12-03T21:37:27+00:00",
+  "updated_at": "2026-12-05T00:32:09+00:00",
+  "completed_at": "2026-12-05T00:32:09+00:00",
   "last_error": ""
 }

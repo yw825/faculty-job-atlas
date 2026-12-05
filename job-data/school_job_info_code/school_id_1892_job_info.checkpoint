@@ -1169,6 +1169,26 @@
       "title": "Project & Consortium Development Manager - Faculty of Science, SDU",
       "description": "Application deadline: 17 December 2026 at 23:59 hours local Danish time.   ",
       "department": null
+    },
+    "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4504": {
+      "title": "Postdoctoral fellows in the Carlsberg-funded TechSov project (on Germany & UK): Defence Tech Ecosystems and Europe’s Technological Sovereignty",
+      "description": "Application deadline: 11 January 2027, at 11:59 PM / 23:59 (CET/CEST).\n\n",
+      "department": null
+    },
+    "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4531": {
+      "title": "PhD position at the Center for Polariton-driven Light-Matter Interactions (POLIMA)",
+      "description": "The Center for Polariton-driven Light-Matter Interactions (POLIMA) at the Mads Clausen Institute, University of Southern Denmark, is seeking a talented and highly motivated PhD student to investigate quantum phases and light-matter interactions in two-dimensional magnetic materials and van der Waals heterostructures. The position is funded by a Novo Nordisk Foundation international RECRUIT grant awarded to Associate Professor Nicolas Ubrig and will be part of the Quantum Optoelectronics group. The position is available starting 1 April 2027.\n\nThe application deadline is January 15, 2027, at 11:59 PM/23:59 (CET/CEST) ",
+      "department": null
+    },
+    "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4536": {
+      "title": "PhD Position in Dynamic Life Cycle Assessment of Buildings and Infrastructure",
+      "description": "The Center for Life Cycle Engineering at the Department of Green Technology, University of Southern Denmark, invites applications for a three-year PhD position in dynamic, prospective and system-expanded Life Cycle Assessment (LCA) of buildings and infrastructure. The position is available from February 1, 2027, or as soon as possible thereafter. \n\nThe application deadline is December 31, 2026, at 11:59 PM/23:59 (CET/CEST) \n",
+      "department": null
+    },
+    "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4538": {
+      "title": "PhD Position in Reinforcement Learning and Online Planning for Healthcare Logistics",
+      "description": "SDU Metaverse Lab, part of Maersk McKinney Moller Institute, University of Southern Denmark (SDU), invites applications for a 3-year PhD position within serious games and immersive simulation for healthcare and robotics. Funded by the Novo Nordisk Foundation, the positions are available from April 1, 2027, and the specific start date will be agreed upon with the successful candidate. \n\nThe application deadline is January 5, 2027, at 11:59 PM/23:59 (CET/CEST) ",
+      "department": null
     }
   },
   "rows": {
@@ -3956,11 +3976,59 @@
       "deadline_of_application": "17 December 2026",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4504": {
+      "school_id": 1892,
+      "posting_url": "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4504",
+      "job_title_in_post": "Postdoctoral fellows in the Carlsberg-funded TechSov project (on Germany & UK): Defence Tech Ecosystems and Europe’s Technological Sovereignty",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "11 January 2027",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4531": {
+      "school_id": 1892,
+      "posting_url": "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4531",
+      "job_title_in_post": "PhD position at the Center for Polariton-driven Light-Matter Interactions (POLIMA)",
+      "position_type": "Assistant_Professor; Associate_Professor; Full_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "January 15, 2027",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4536": {
+      "school_id": 1892,
+      "posting_url": "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4536",
+      "job_title_in_post": "PhD Position in Dynamic Life Cycle Assessment of Buildings and Infrastructure",
+      "position_type": "Assistant_Professor; Associate_Professor; Full_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "Center for Life Cycle Engineering",
+      "area_key_words": "Dynamic Life Cycle Assessment of Buildings and Infrastructure",
+      "deadline_of_application": "December 31, 2026",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4538": {
+      "school_id": 1892,
+      "posting_url": "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4538",
+      "job_title_in_post": "PhD Position in Reinforcement Learning and Online Planning for Healthcare Logistics",
+      "position_type": "Assistant_Professor; Associate_Professor; Full_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Reinforcement Learning and Online Planning for Healthcare Logistics",
+      "deadline_of_application": "January 5, 2027",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1892,
   "status": "complete",
-  "updated_at": "2026-12-03T21:58:32+00:00",
-  "completed_at": "2026-12-03T21:58:32+00:00",
+  "updated_at": "2026-12-05T00:49:21+00:00",
+  "completed_at": "2026-12-05T00:49:21+00:00",
   "last_error": ""
 }

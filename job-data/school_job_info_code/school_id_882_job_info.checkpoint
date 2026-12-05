@@ -803,6 +803,14 @@
     "https://apply.interfolio.com/197948": {
       "title": "Postdoctoral Research Associate",
       "description": "Department: Princeton University: Office of the Dean of the Faculty: Engineering: Andlinger Center for Energy and the Environment Location: Princeton, New Jersey Posted: Dec 02, 2026 Deadline: Jun 01, 2027 The Peng group at the Andlinger Center for Energy and the Environment and the School of Public and International Affairs is seeking applications for 1-2 postdoctoral research associates or more senior research associate positions. Dr. Wei Peng’s group (www.weipengenergy.com) focuses on modeling institutional and human dimensions of energy transition to identify realistic and robust decarbonization strategies. The appointment will be through the Andlinger Center for Energy and the Environment. The researcher is expected to contribute to projects that aim to couple models with different complexity and at different scales to examine socio-technical dynamics of energy transitions . The researcher will join a team of energy modelers and social scientists at the Andlinger Center and partner institutions to explore and develop model coupling strategies for examining how global trade and supply chains affect domestic energy transitions, as well as how socio-political processes shape energy deployment and policies. The initial country test cases for these coupling frameworks will be the US and South Korea, with Australia and China as potential additional cases. Individuals with expertise in relevant modeling methods are encouraged to apply, including but not limited to macro-energy systems modeling, supply chain modeling, dynamical system modeling, agent-based modeling, etc. All candidates must have strong, demonstrated research ability, be very comfortable in an interdisciplinary research environment, have excellent English written and spoken communication skills, and possess a PhD in a relevant field. The term of appointment is based on rank. The expected start date is Spring or Summer 2026. Postdoctoral research associate appointments will be for one year, renewable annually based on funding and meeting all other requirements; those hired at more senior ranks may have multi-year appointments. Salary and full employee benefits are offered in accordance with Princeton University guidelines. Applicants must submit a CV, contact information for three references, and a cover letter describing their areas of expertise and interest. References may be contacted for the candidates who make the shortlist for this position. Applicants must apply online. The review of applications will start in December 2026, and will continue until positions are filled. This position is subject to the University’s background check policy. The work location for this position is in-person on campus at Princeton University. Inquiries about the positions may be sent to weipeng@princeton.edu. The Andlinger Center is especially interested in candidates who will contribute to the diversity and excellence of the academic community. We actively seek colleagues of exceptional ability who represent a broad range of viewpoints, experience and value systems and who share Princeton University’s dedication to excellence and service. These positions are not eligible for sponsorship of an H-1B visa requiring consular processing; other visa sponsorships (including H-1B visas not requiring consular processing) may be available as appropriate."
+    },
+    "https://apply.interfolio.com/197936": {
+      "title": "Postdoctoral Research Associate",
+      "description": "Department: Princeton University: Office of the Dean of the Faculty: Natural Sciences: Atmospheric & Oceanic Sciences Location: Princeton, NJ Posted: Dec 04, 2026 Deadline: Jan 18, 2027 In collaboration with NOAA's Geophysical Fluid Dynamics Laboratory (GFDL), the Atmospheric and Oceanic Sciences Program at Princeton University solicits applications to its Postdoctoral Research Scientist Program funded by the Cooperative Institute for Modeling the Earth System (CIMES). The Atmospheric and Oceanic Sciences program at Princeton University seeks outstanding applicants and future potential for postdoctoral positions. The postdoctoral scientists with demonstrated capabilities may work with both Princeton University faculty and leading scientists at NOAA-GFDL , a preeminent NOAA Laboratory for Earth System Science. In consultation with their hosts, the selected candidates will have significant flexibility in selecting and pursuing their area of research in the field of Earth system science. The areas of potential focus include but are not limited to: atmospheric and oceanic dynamics, clouds and convection, Earth's radiation budget, atmospheric chemistry, weather to decadal variability and predictability, extreme weather and climate events, data assimilation and model initialization, land processes, biogeochemical processes, marine ecosystems, machine learning and artificial intelligence, and high-resolution global and global-nested modeling. Cross-cutting and interdisciplinary topics are encouraged. Applicants are strongly encouraged to contact GFDL and Princeton University scientists prior to application. To find potential research hosts, please consult the GFDL organizational chart and the AOS Faculty List . We primarily seek applications from recent Ph.D.s for postdoctoral positions but will accept applications from more experienced researchers. Applicants should have a PhD or expect to have a PhD by the start of the appointment. Appointments will be made at the Postdoctoral Research Associate rank.  The term of appointment is based on rank. Postdoctoral research associate appointments will be for one year, renewable annually based on funding and meeting all other requirements.  Appointments made at a more senior rank may have multi-year appointments.  A competitive salary is offered commensurate with experience and qualifications. Applications should include a cover letter, CV, three letters of recommendation, and a concise, well-written research proposal. This proposal should clearly outline the research the applicant wishes to conduct in collaboration with Princeton and NOAA-GFDL scientists and should list the proposed collaborators. Applications should be submitted by January 15, 2027, 11:59pm EST, for full consideration. These positions are subject to the University’s background check policy. The work location for this position is in-person at Princeton University. T his position is not eligible for sponsorship of an H-1B visa requiring consular processing; other visa sponsorships (including H-1B visas not requiring consular processing) may be available, as appropriate . Applicant should apply online."
+    },
+    "https://apply.interfolio.com/198420": {
+      "title": "Professor",
+      "description": "Department: Princeton University: Office of the Dean of the Faculty: Natural Sciences: Mathematics Location: Princeton Posted: Dec 02, 2026 2026-2027 Math/PACM Senior Faculty Position: The Department of Mathematics and the Program in Applied and Computational Mathematics at Princeton University invite applications from accomplished scholars in any field of mathematics to be considered for a tenured faculty appointment. The review of applications will begin immediately and continue until the position is filled. Applicants should have a well-established record of exceptional teaching and research. Ph.D. in mathematics or related field. Documents requested to apply for this position: Resume/CV Cover Letter Statement of Research Interest Bibliography/Publications List Statement of Teaching Interest Applicants should provide contact information for at least one reference; no references will be contacted until the final stage of the hiring process. This position is subject to the University's background check policy."
     }
   },
   "rows": {
@@ -3211,11 +3219,35 @@
       "deadline_of_application": "Jun 01, 2027",
       "posted_date": "Dec 02, 2026",
       "position_start_date": ""
+    },
+    "https://apply.interfolio.com/197936": {
+      "school_id": 882,
+      "posting_url": "https://apply.interfolio.com/197936",
+      "job_title_in_post": "Postdoctoral Research Associate",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "Institute for Modeling the Earth System",
+      "area_key_words": "Earth system",
+      "deadline_of_application": "Jan 18, 2027",
+      "posted_date": "Dec 04, 2026",
+      "position_start_date": ""
+    },
+    "https://apply.interfolio.com/198420": {
+      "school_id": 882,
+      "posting_url": "https://apply.interfolio.com/198420",
+      "job_title_in_post": "Professor",
+      "position_type": "Full_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "Department of Mathematics and the Program in Applied and Computational Mathematics",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "Dec 02, 2026",
+      "position_start_date": ""
     }
   },
   "school_id": 882,
   "status": "complete",
-  "updated_at": "2026-12-03T21:34:45+00:00",
-  "completed_at": "2026-12-03T21:34:45+00:00",
+  "updated_at": "2026-12-05T00:30:08+00:00",
+  "completed_at": "2026-12-05T00:30:08+00:00",
   "last_error": ""
 }

@@ -55,6 +55,10 @@
     "https://www.paycomonline.net/v4/ats/web.php/portal/0360F3B5A2EC741788B51C99C6E17513/jobs/403181": {
       "title": "Assistant Football Coach- Offensive Line",
       "description": "Assistant Football Coach- Offensive Line You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/0360F3B5A2EC741788B51C99C6E17513/jobs/403827": {
+      "title": "Assistant Football Coach - Wide Receivers",
+      "description": "Assistant Football Coach - Wide Receivers You need to enable JavaScript to run this app."
     }
   },
   "rows": {
@@ -225,11 +229,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/0360F3B5A2EC741788B51C99C6E17513/jobs/403827": {
+      "school_id": 499,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/0360F3B5A2EC741788B51C99C6E17513/jobs/403827",
+      "job_title_in_post": "Assistant Football Coach - Wide Receivers",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 499,
   "status": "complete",
-  "updated_at": "2026-12-03T21:30:15+00:00",
-  "completed_at": "2026-12-03T21:30:15+00:00",
+  "updated_at": "2026-12-05T00:25:21+00:00",
+  "completed_at": "2026-12-05T00:25:21+00:00",
   "last_error": ""
 }

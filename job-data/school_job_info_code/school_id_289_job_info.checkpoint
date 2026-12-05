@@ -1561,6 +1561,16 @@
       "title": "Lecturer, Chinese Flagship Program",
       "description": "Posted: 12/02/2026 Location: UNG-Dahlonega, GA Department: Chinese Flagship 2025 Lecturer, Chinese Flagship Program",
       "department": "Chinese Flagship 2025"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306582&PostingSeq=1&SiteId=53000": {
+      "title": "Limited Term Faculty Film and Digital Media",
+      "description": "Posted: 12/04/2026 Location: UNG - Gainesville Department: School of Comm, Film & Theatre Limited Term Faculty Film and Digital Media",
+      "department": "School of Comm, Film & Theatre"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306648&PostingSeq=1&SiteId=53000": {
+      "title": "Outdoor Adventures Program Staff- Institutional Student Worker",
+      "description": "Posted: 12/04/2026 Location: UNG-Dahlonega, GA Department: Outdoor Adventures Outdoor Adventures Program Staff- Institutional Student Worker",
+      "department": "Outdoor Adventures"
     }
   },
   "rows": {
@@ -5163,11 +5173,35 @@
       "deadline_of_application": "",
       "posted_date": "12/02/2026",
       "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306582&PostingSeq=1&SiteId=53000": {
+      "school_id": 289,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306582&PostingSeq=1&SiteId=53000",
+      "job_title_in_post": "Limited Term Faculty Film and Digital Media",
+      "position_type": "Assistant_Professor; Associate_Professor; Full_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "School of Comm, Film & Theatre",
+      "area_key_words": "Limited Term",
+      "deadline_of_application": "",
+      "posted_date": "12/04/2026",
+      "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306648&PostingSeq=1&SiteId=53000": {
+      "school_id": 289,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306648&PostingSeq=1&SiteId=53000",
+      "job_title_in_post": "Outdoor Adventures Program Staff- Institutional Student Worker",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Outdoor Adventures",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/04/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 289,
   "status": "complete",
-  "updated_at": "2026-12-03T21:22:08+00:00",
+  "updated_at": "2026-12-05T00:18:19+00:00",
   "last_error": "",
-  "completed_at": "2026-12-03T21:22:08+00:00"
+  "completed_at": "2026-12-05T00:18:19+00:00"
 }

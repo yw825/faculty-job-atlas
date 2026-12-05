@@ -517,6 +517,21 @@
       "title": "[2] ASSISTANT/ASSOCIATE CLINICAL PROFESSORS of General Dentistry/Prosthodontia / UMKC School of Dentistry / Restorative Clinical Sciences",
       "description": "Posted: 11/24/2026 Location: Kansas City Department: Restorative Clinical Sciences [2] ASSISTANT/ASSOCIATE CLINICAL PROFESSORS of General Dentistry/Prosthodontia / UMKC School of Dentistry / Restorative Clinical Sciences",
       "department": "Restorative Clinical Sciences"
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61927&PostingSeq=1&SiteId=8": {
+      "title": "ASSISTANT TEACHING PROFESSOR COMPUTER SCIENCE / UMKC School of Science & Engineering/ Division of Computing, Analytics & Mathematics",
+      "description": "Posted: 12/04/2026 Location: Kansas City Department: Computer Science ASSISTANT TEACHING PROFESSOR COMPUTER SCIENCE / UMKC School of Science & Engineering/ Division of Computing, Analytics & Mathematics",
+      "department": "Computer Science"
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61925&PostingSeq=1&SiteId=8": {
+      "title": "ASSISTANT/ASSOCIATE PROFESSOR of COMPUTER SCIENCE / ELECTRICAL ENGINEERING / UMKC School of Science & Engineering / Division of Computing, Analytics & Mathematics",
+      "description": "Posted: 12/04/2026 Location: Kansas City Department: Computer Science ASSISTANT/ASSOCIATE PROFESSOR of COMPUTER SCIENCE / ELECTRICAL ENGINEERING / UMKC School of Science & Engineering / Division of Computing, Analytics & Mathematics",
+      "department": "Computer Science"
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61909&PostingSeq=1&SiteId=8": {
+      "title": "ASSISTANT CLINICAL PROFESSOR of Pharmacy Practice & Administration / UMKC School of Pharmacy",
+      "description": "Posted: 12/03/2026 Location: Kansas City Department: Pharmacy - General ASSISTANT CLINICAL PROFESSOR of Pharmacy Practice & Administration / UMKC School of Pharmacy",
+      "department": "Pharmacy - General"
     }
   },
   "rows": {
@@ -1748,11 +1763,47 @@
       "deadline_of_application": "",
       "posted_date": "11/24/2026",
       "position_start_date": ""
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61927&PostingSeq=1&SiteId=8": {
+      "school_id": 718,
+      "posting_url": "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61927&PostingSeq=1&SiteId=8",
+      "job_title_in_post": "ASSISTANT TEACHING PROFESSOR COMPUTER SCIENCE / UMKC School of Science & Engineering/ Division of Computing, Analytics & Mathematics",
+      "position_type": "Lecturer",
+      "job_term": "Full-time",
+      "department_or_school": "Computer Science",
+      "area_key_words": "Science & Engineering/ Division of Computing, Analytics & Mathematics; PROFESSOR COMPUTER SCIENCE",
+      "deadline_of_application": "",
+      "posted_date": "12/04/2026",
+      "position_start_date": ""
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61925&PostingSeq=1&SiteId=8": {
+      "school_id": 718,
+      "posting_url": "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61925&PostingSeq=1&SiteId=8",
+      "job_title_in_post": "ASSISTANT/ASSOCIATE PROFESSOR of COMPUTER SCIENCE / ELECTRICAL ENGINEERING / UMKC School of Science & Engineering / Division of Computing, Analytics & Mathematics",
+      "position_type": "Assistant_Professor; Associate_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "Computer Science",
+      "area_key_words": "Science & Engineering / Division of Computing, Analytics & Mathematics",
+      "deadline_of_application": "",
+      "posted_date": "12/04/2026",
+      "position_start_date": ""
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61909&PostingSeq=1&SiteId=8": {
+      "school_id": 718,
+      "posting_url": "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61909&PostingSeq=1&SiteId=8",
+      "job_title_in_post": "ASSISTANT CLINICAL PROFESSOR of Pharmacy Practice & Administration / UMKC School of Pharmacy",
+      "position_type": "Lecturer",
+      "job_term": "Full-time",
+      "department_or_school": "Pharmacy - General",
+      "area_key_words": "Pharmacy Practice & Administration / UMKC School of Pharmacy",
+      "deadline_of_application": "",
+      "posted_date": "12/03/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 718,
   "status": "complete",
-  "updated_at": "2026-12-03T21:32:12+00:00",
-  "completed_at": "2026-12-03T21:32:12+00:00",
+  "updated_at": "2026-12-05T00:28:41+00:00",
+  "completed_at": "2026-12-05T00:28:41+00:00",
   "last_error": ""
 }

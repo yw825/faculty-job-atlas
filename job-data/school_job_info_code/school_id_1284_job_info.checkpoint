@@ -163,6 +163,10 @@
     "https://www.paycomonline.net/v4/ats/web.php/portal/716F3DBB868513EDA5A7657F756BBDD8/jobs/356387": {
       "title": "Senior Accountant",
       "description": "Senior Accountant You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/716F3DBB868513EDA5A7657F756BBDD8/jobs/358214": {
+      "title": "Head Coach, Men's Lacrosse",
+      "description": "Head Coach, Men's Lacrosse You need to enable JavaScript to run this app."
     }
   },
   "rows": {
@@ -656,11 +660,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/716F3DBB868513EDA5A7657F756BBDD8/jobs/358214": {
+      "school_id": 1284,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/716F3DBB868513EDA5A7657F756BBDD8/jobs/358214",
+      "job_title_in_post": "Head Coach, Men's Lacrosse",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1284,
   "status": "complete",
-  "updated_at": "2026-12-03T21:40:12+00:00",
-  "completed_at": "2026-12-03T21:40:12+00:00",
+  "updated_at": "2026-12-05T00:33:52+00:00",
+  "completed_at": "2026-12-05T00:33:52+00:00",
   "last_error": ""
 }

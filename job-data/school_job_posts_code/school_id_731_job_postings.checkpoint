@@ -1,17 +1,15 @@
 {
   "links": [
     "https://myjobs.adp.com/facultyandstaffmaryvilleuniversityexternalcs/cx/job-details?reqId=5001239928606",
-    "https://myjobs.adp.com/facultyandstaffmaryvilleuniversityexternalcs/cx/job-details?reqId=5001233606206",
     "https://myjobs.adp.com/facultyandstaffmaryvilleuniversityexternalcs/cx/job-details?reqId=5001215011606",
     "https://myjobs.adp.com/facultyandstaffmaryvilleuniversityexternalcs/cx/job-details?reqId=5001205208406",
-    "https://myjobs.adp.com/facultyandstaffmaryvilleuniversityexternalcs/cx/job-details?reqId=5001197335006",
     "https://myjobs.adp.com/facultyandstaffmaryvilleuniversityexternalcs/cx/job-details?reqId=5001189665006",
     "https://myjobs.adp.com/facultyandstaffmaryvilleuniversityexternalcs/cx/job-details?reqId=5001140622206"
   ],
   "school_id": 731,
-  "status": "error",
-  "updated_at": "2026-12-03T20:37:23+00:00",
+  "status": "complete",
+  "updated_at": "2026-12-04T21:56:05+00:00",
   "started_at": "2026-09-08T02:11:51+00:00",
-  "completed_at": "2026-12-02T19:09:19+00:00",
-  "last_error": "RuntimeError: ADP MyJobs: the page made no job search request"
+  "completed_at": "2026-12-04T21:56:05+00:00",
+  "last_error": ""
 }

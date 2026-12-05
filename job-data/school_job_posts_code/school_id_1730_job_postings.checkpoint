@@ -1,5 +1,8 @@
 {
   "links": [
+    "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1527/",
+    "https://bazaogloszen.nauka.gov.pl/oferta/asystent-lub-asystentka-1529/",
+    "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1507/",
     "https://bazaogloszen.nauka.gov.pl/oferta/starszy-asystent-lub-starsza-asystentka/",
     "https://bazaogloszen.nauka.gov.pl/oferta/asystent-lub-asystentka-1527/",
     "https://bazaogloszen.nauka.gov.pl/oferta/doktorant-lub-doktorantka-18/",
@@ -43,9 +46,9 @@
     "https://bazaogloszen.nauka.gov.pl/oferta/etat-lektor-jezyka-niemieckiego/"
   ],
   "school_id": 1730,
-  "status": "error",
-  "updated_at": "2026-12-03T21:05:18+00:00",
+  "status": "complete",
+  "updated_at": "2026-12-05T00:03:56+00:00",
   "started_at": "2026-11-02T19:51:59+00:00",
-  "completed_at": "2026-12-02T21:10:01+00:00",
-  "last_error": "RuntimeError: nauka listing status=None"
+  "completed_at": "2026-12-05T00:03:56+00:00",
+  "last_error": ""
 }

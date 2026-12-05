@@ -564,6 +564,11 @@
       "title": "Administrative Coordinator (Department of Music)",
       "description": "Posted: 12/03/2026 Location: Valdosta State University Department: Music Administrative Coordinator (Department of Music)",
       "department": "Music"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306256&PostingSeq=1&SiteId=51000": {
+      "title": "Assistant or Associate Professor - Communication Sciences & Disorders",
+      "description": "Posted: 12/03/2026 Location: Valdosta State University Department: Comm Sciences & Disorders Assistant or Associate Professor - Communication Sciences & Disorders",
+      "department": "Comm Sciences & Disorders"
     }
   },
   "rows": {
@@ -1921,11 +1926,23 @@
       "deadline_of_application": "",
       "posted_date": "12/03/2026",
       "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306256&PostingSeq=1&SiteId=51000": {
+      "school_id": 316,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306256&PostingSeq=1&SiteId=51000",
+      "job_title_in_post": "Assistant or Associate Professor - Communication Sciences & Disorders",
+      "position_type": "Associate_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "Comm Sciences & Disorders",
+      "area_key_words": "Communication Sciences & Disorders",
+      "deadline_of_application": "",
+      "posted_date": "12/03/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 316,
   "status": "complete",
-  "updated_at": "2026-12-03T21:23:40+00:00",
-  "completed_at": "2026-12-03T21:23:40+00:00",
+  "updated_at": "2026-12-05T00:18:57+00:00",
+  "completed_at": "2026-12-05T00:18:57+00:00",
   "last_error": ""
 }

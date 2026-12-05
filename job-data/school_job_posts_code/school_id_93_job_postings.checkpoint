@@ -107,7 +107,6 @@
     "https://recruit.ap.uci.edu/JPF10214",
     "https://recruit.ap.uci.edu/JPF10215",
     "https://recruit.ap.uci.edu/JPF10216",
-    "https://recruit.ap.uci.edu/JPF10218",
     "https://recruit.ap.uci.edu/JPF10219",
     "https://recruit.ap.uci.edu/JPF10220",
     "https://recruit.ap.uci.edu/JPF10221",
@@ -322,13 +321,16 @@
     "https://recruit.ap.uci.edu/JPF10514",
     "https://recruit.ap.uci.edu/JPF10518",
     "https://recruit.ap.uci.edu/JPF10522",
+    "https://recruit.ap.uci.edu/JPF10524",
     "https://recruit.ap.uci.edu/JPF10525",
-    "https://recruit.ap.uci.edu/JPF10526"
+    "https://recruit.ap.uci.edu/JPF10526",
+    "https://recruit.ap.uci.edu/JPF10530",
+    "https://recruit.ap.uci.edu/JPF10532"
   ],
   "school_id": 93,
   "status": "complete",
-  "updated_at": "2026-12-03T19:06:06+00:00",
+  "updated_at": "2026-12-04T18:13:48+00:00",
   "started_at": "2026-11-02T18:16:44+00:00",
-  "completed_at": "2026-12-03T19:06:06+00:00",
+  "completed_at": "2026-12-04T18:13:48+00:00",
   "last_error": ""
 }

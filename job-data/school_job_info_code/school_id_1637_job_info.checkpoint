@@ -94,6 +94,21 @@
       "title": "Manager, Enterprise Infrastructure Services (2026-MP-31)",
       "description": "Managerial & Professional\nManager, Enterprise Infrastructure Services in the Department of Information Technology Services",
       "department": null
+    },
+    "https://efhc.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4462": {
+      "title": "SAS Secretary/Exam Coordinator Temp (2026-PT-06)",
+      "description": "UNIFOR 2458 PT Temporary Student Accessibility Services Secretary / Exam Coordinator '7' (2026-PT-06) (until approx. May 28, 2027)",
+      "department": null
+    },
+    "https://efhc.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4574": {
+      "title": "Director, Indigenous Engagement and Initiatives",
+      "description": "Managerial & Professional \nDirector, Indigenous Engagement and Initiatives in the Office of Indigenous Engagement",
+      "department": null
+    },
+    "https://efhc.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4573": {
+      "title": "Academic Advisor, Medical Direct Pathway (2026-13-44)",
+      "description": "CUPE 1393 Academic Advisor, Medical Direct Pathway 'VII' - Division of Student Affairs, Central Academic Advising",
+      "department": null
     }
   },
   "rows": {
@@ -324,11 +339,47 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://efhc.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4462": {
+      "school_id": 1637,
+      "posting_url": "https://efhc.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4462",
+      "job_title_in_post": "SAS Secretary/Exam Coordinator Temp (2026-PT-06)",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://efhc.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4574": {
+      "school_id": 1637,
+      "posting_url": "https://efhc.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4574",
+      "job_title_in_post": "Director, Indigenous Engagement and Initiatives",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://efhc.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4573": {
+      "school_id": 1637,
+      "posting_url": "https://efhc.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4573",
+      "job_title_in_post": "Academic Advisor, Medical Direct Pathway (2026-13-44)",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Division of Student Affairs, Central Academic Advising",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1637,
   "status": "complete",
-  "updated_at": "2026-12-03T21:57:07+00:00",
-  "completed_at": "2026-12-03T21:57:07+00:00",
+  "updated_at": "2026-12-05T00:48:09+00:00",
+  "completed_at": "2026-12-05T00:48:09+00:00",
   "last_error": ""
 }

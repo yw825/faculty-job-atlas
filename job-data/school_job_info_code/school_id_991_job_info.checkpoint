@@ -95,6 +95,14 @@
     "https://mville.exacthire.com/job/212284": {
       "title": "Registered Nurse",
       "description": "Registered Nurse, Job In Manhattanville University At Purchase, NY"
+    },
+    "https://mville.exacthire.com/job/213225": {
+      "title": "Clinical Adjunct Nursing Faculty, Pediatrics (Clinical Instructor)",
+      "description": "Clinical Adjunct Nursing Faculty, Pediatrics (Clinical Instructor), Job In Manhattanville University At Purchase, NY"
+    },
+    "https://mville.exacthire.com/job/213222": {
+      "title": "Clinical Assistant Professor: Full Time Faculty, Pre-Licensure Nursing",
+      "description": "Clinical Assistant Professor: Full Time Faculty, Pre-Licensure Nursing, Job In Manhattanville University At Purchase, NY"
     }
   },
   "rows": {
@@ -385,11 +393,35 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://mville.exacthire.com/job/213225": {
+      "school_id": 991,
+      "posting_url": "https://mville.exacthire.com/job/213225",
+      "job_title_in_post": "Clinical Adjunct Nursing Faculty, Pediatrics (Clinical Instructor)",
+      "position_type": "Lecturer",
+      "job_term": "Part-time",
+      "department_or_school": "",
+      "area_key_words": "Nursing",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://mville.exacthire.com/job/213222": {
+      "school_id": 991,
+      "posting_url": "https://mville.exacthire.com/job/213222",
+      "job_title_in_post": "Clinical Assistant Professor: Full Time Faculty, Pre-Licensure Nursing",
+      "position_type": "Lecturer",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Pre-Licensure Nursing",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 991,
   "status": "complete",
-  "updated_at": "2026-12-03T21:39:10+00:00",
-  "completed_at": "2026-12-03T21:39:10+00:00",
+  "updated_at": "2026-12-05T00:33:26+00:00",
+  "completed_at": "2026-12-05T00:33:26+00:00",
   "last_error": ""
 }

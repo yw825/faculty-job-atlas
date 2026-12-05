@@ -91,6 +91,10 @@
     "https://www.paycomonline.net/v4/ats/web.php/portal/AB201C499D53A5D603D5BE296513B383/jobs/448561": {
       "title": "Activity Director, Student Success",
       "description": "Activity Director, Student Success You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/AB201C499D53A5D603D5BE296513B383/jobs/449087": {
+      "title": "Assistant Football Coach",
+      "description": "Assistant Football Coach You need to enable JavaScript to run this app."
     }
   },
   "rows": {
@@ -367,11 +371,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/AB201C499D53A5D603D5BE296513B383/jobs/449087": {
+      "school_id": 1921,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/AB201C499D53A5D603D5BE296513B383/jobs/449087",
+      "job_title_in_post": "Assistant Football Coach",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1921,
   "status": "complete",
-  "updated_at": "2026-12-03T21:44:15+00:00",
-  "completed_at": "2026-12-03T21:44:15+00:00",
+  "updated_at": "2026-12-05T00:37:14+00:00",
+  "completed_at": "2026-12-05T00:37:14+00:00",
   "last_error": ""
 }

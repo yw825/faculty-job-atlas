@@ -323,6 +323,22 @@
     "https://massey.t1cloud.com/T1Default/CiAnywhere/Web/MASSEY/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#JR-2621": {
       "title": "Flight Instructor",
       "description": "Closing Date: 17/12/2026 Department: Aviation Centre Flight Instructor. Massey University. 17-Dec-2026 11:00 PM | JR-2621 | Flight Instructor | Massey University | Aviation Centre | Ongoing"
+    },
+    "https://massey.t1cloud.com/T1Default/CiAnywhere/Web/MASSEY/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#JR-2635": {
+      "title": "AI Data & Knowledge Engineer",
+      "description": "Closing Date: 18/12/2026 Department: ITS - AI Innovation and Enablement AI Data & Knowledge Engineer. Massey University. 18-Dec-2026 4:00 PM | JR-2635 | AI Data & Knowledge Engineer | Massey University | ITS - AI Innovation and Enablement | Ongoing"
+    },
+    "https://massey.t1cloud.com/T1Default/CiAnywhere/Web/MASSEY/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#JR-2637": {
+      "title": "Principal Engineer - AI & Agentic Systems",
+      "description": "Closing Date: 18/12/2026 Department: ITS - AI Innovation and Enablement Principal Engineer - AI & Agentic Systems. Massey University. 18-Dec-2026 4:00 PM | JR-2637 | Principal Engineer - AI & Agentic Systems | Massey University | ITS - AI Innovation and Enablement | Ongoing"
+    },
+    "https://massey.t1cloud.com/T1Default/CiAnywhere/Web/MASSEY/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#JR-2628": {
+      "title": "Research Ethics Advisor",
+      "description": "Closing Date: 06/01/2027 Department: GRSE - Ethics Research Ethics Advisor. Massey University. 06-Jan-2027 11:00 PM | JR-2628 | Research Ethics Advisor | Massey University | GRSE - Ethics | Fixed-Term"
+    },
+    "https://massey.t1cloud.com/T1Default/CiAnywhere/Web/MASSEY/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#JR-2658": {
+      "title": "Research Technician - Whenua Haumanu",
+      "description": "Closing Date: 18/12/2026 Department: SAE - Whenua Haumanu Research Technician - Whenua Haumanu. Massey University. 18-Dec-2026 11:00 PM | JR-2658 | Research Technician - Whenua Haumanu | Massey University | SAE - Whenua Haumanu | Fixed-Term"
     }
   },
   "rows": {
@@ -1283,11 +1299,59 @@
       "deadline_of_application": "17/12/2026",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://massey.t1cloud.com/T1Default/CiAnywhere/Web/MASSEY/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#JR-2635": {
+      "school_id": 1829,
+      "posting_url": "https://massey.t1cloud.com/T1Default/CiAnywhere/Web/MASSEY/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#JR-2635",
+      "job_title_in_post": "AI Data & Knowledge Engineer",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "18/12/2026",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://massey.t1cloud.com/T1Default/CiAnywhere/Web/MASSEY/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#JR-2637": {
+      "school_id": 1829,
+      "posting_url": "https://massey.t1cloud.com/T1Default/CiAnywhere/Web/MASSEY/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#JR-2637",
+      "job_title_in_post": "Principal Engineer - AI & Agentic Systems",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "18/12/2026",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://massey.t1cloud.com/T1Default/CiAnywhere/Web/MASSEY/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#JR-2628": {
+      "school_id": 1829,
+      "posting_url": "https://massey.t1cloud.com/T1Default/CiAnywhere/Web/MASSEY/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#JR-2628",
+      "job_title_in_post": "Research Ethics Advisor",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "06/01/2027",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://massey.t1cloud.com/T1Default/CiAnywhere/Web/MASSEY/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#JR-2658": {
+      "school_id": 1829,
+      "posting_url": "https://massey.t1cloud.com/T1Default/CiAnywhere/Web/MASSEY/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#JR-2658",
+      "job_title_in_post": "Research Technician - Whenua Haumanu",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "18/12/2026",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1829,
   "status": "complete",
-  "updated_at": "2026-12-03T22:04:32+00:00",
-  "completed_at": "2026-12-03T22:04:32+00:00",
+  "updated_at": "2026-12-05T01:23:56+00:00",
+  "completed_at": "2026-12-05T01:23:56+00:00",
   "last_error": ""
 }

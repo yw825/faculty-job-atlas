@@ -1179,6 +1179,26 @@
       "title": "Senior Student Development Officer (Scholarship and Financial Aid)",
       "description": "This position sits under the Office of Student Affairs at our Kowloon Tong campus. The core responsibilities include administrating various scholarships and financial assistance schemes for undergraduate and postgraduate students.",
       "department": null
+    },
+    "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270374": {
+      "title": "Assistant Academic Registrar",
+      "description": "This position sits under the Academic Registry at our Kowloon Tong campus. The core responsibilities include leading the full lifecycle of taught postgraduate services, driving continuous enhancements of the Student Information Systems and partnering with academic departments and faculty to provide processional advice.",
+      "department": null
+    },
+    "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270375": {
+      "title": "Data Analyst, Research Office",
+      "description": "This position sits under the Research Office at our Kowloon Tong campus. The core responsibilities include supporting system and data integrity, supporting regular data maintenance and reporting, and coordinating data collection exercises.",
+      "department": null
+    },
+    "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270381": {
+      "title": "Executive Officer, Academic Registry",
+      "description": "This position sits under the Academic Registry at our Kowloon Tong campus. The core responsibilities include processing application and admission for professional doctorate and taught postgraduate programmes, providing support for programme administration and assisting in applications processing.",
+      "department": null
+    },
+    "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270382": {
+      "title": "Senior Manager (Chinese Mainland Affairs Focused), University Engagement Office",
+      "description": "This position sits under the University Engagement Office at our Kowloon Tong campus. The core responsibilities include assisting in the formulation, execution, and review of the University’s comprehensive strategies and initiatives for engagement and communication in the Chinese Mainland and developing strong relationships, exploring and fostering academic exchanges and collaborations with counterparts in the Chinese Mainland.",
+      "department": null
     }
   },
   "rows": {
@@ -4005,11 +4025,59 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270374": {
+      "school_id": 1834,
+      "posting_url": "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270374",
+      "job_title_in_post": "Assistant Academic Registrar",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270375": {
+      "school_id": 1834,
+      "posting_url": "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270375",
+      "job_title_in_post": "Data Analyst, Research Office",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270381": {
+      "school_id": 1834,
+      "posting_url": "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270381",
+      "job_title_in_post": "Executive Officer, Academic Registry",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270382": {
+      "school_id": 1834,
+      "posting_url": "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270382",
+      "job_title_in_post": "Senior Manager (Chinese Mainland Affairs Focused), University Engagement Office",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1834,
   "status": "complete",
-  "updated_at": "2026-12-03T22:00:26+00:00",
-  "completed_at": "2026-12-03T22:00:26+00:00",
+  "updated_at": "2026-12-05T00:51:19+00:00",
+  "completed_at": "2026-12-05T00:51:19+00:00",
   "last_error": ""
 }

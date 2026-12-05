@@ -884,6 +884,16 @@
       "title": "Tenure-Track Faculty Position in Nutrition or Metabolism",
       "description": "Posted: 12/02/2026 Location: Tyler, TX Department: Kinesiology Tenure-Track Faculty Position in Nutrition or Metabolism",
       "department": "Kinesiology"
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16969&PostingSeq=1&SiteId=12": {
+      "title": "Nursing Adjunct Faculty - PMHNP",
+      "description": "Posted: 12/04/2026 Location: Tyler, TX Department: Nursing - Grad Program Nursing Adjunct Faculty - PMHNP",
+      "department": "Nursing - Grad Program"
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16960&PostingSeq=1&SiteId=12": {
+      "title": "Accounts Payable and Travel Specialist I",
+      "description": "Posted: 12/03/2026 Location: Tyler, TX Department: Accounting Accounts Payable and Travel Specialist I",
+      "department": "Accounting"
     }
   },
   "rows": {
@@ -2999,11 +3009,35 @@
       "deadline_of_application": "",
       "posted_date": "12/02/2026",
       "position_start_date": ""
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16969&PostingSeq=1&SiteId=12": {
+      "school_id": 1437,
+      "posting_url": "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16969&PostingSeq=1&SiteId=12",
+      "job_title_in_post": "Nursing Adjunct Faculty - PMHNP",
+      "position_type": "Lecturer",
+      "job_term": "Part-time",
+      "department_or_school": "Nursing - Grad Program",
+      "area_key_words": "Nursing Adjunct",
+      "deadline_of_application": "",
+      "posted_date": "12/04/2026",
+      "position_start_date": ""
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16960&PostingSeq=1&SiteId=12": {
+      "school_id": 1437,
+      "posting_url": "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16960&PostingSeq=1&SiteId=12",
+      "job_title_in_post": "Accounts Payable and Travel Specialist I",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Accounting",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/03/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 1437,
   "status": "complete",
-  "updated_at": "2026-12-03T21:42:33+00:00",
-  "completed_at": "2026-12-03T21:42:33+00:00",
+  "updated_at": "2026-12-05T00:35:50+00:00",
+  "completed_at": "2026-12-05T00:35:50+00:00",
   "last_error": ""
 }

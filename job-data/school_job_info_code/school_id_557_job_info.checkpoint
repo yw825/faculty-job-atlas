@@ -139,6 +139,10 @@
     "https://www.paycomonline.net/v4/ats/web.php/portal/3A2948EF284B8722FEE42E01FB156C27/jobs/131592": {
       "title": "Director of Clinical Education & Assistant Professor,  Bay Path University-Cambridge Physician Assistant Program",
       "description": "Director of Clinical Education & Assistant Professor,  Bay Path University-Cambridge Physician Assistant Program You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/3A2948EF284B8722FEE42E01FB156C27/jobs/134936": {
+      "title": "EMTB Instructor Coordinator",
+      "description": "EMTB Instructor Coordinator You need to enable JavaScript to run this app."
     }
   },
   "rows": {
@@ -558,11 +562,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/3A2948EF284B8722FEE42E01FB156C27/jobs/134936": {
+      "school_id": 557,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/3A2948EF284B8722FEE42E01FB156C27/jobs/134936",
+      "job_title_in_post": "EMTB Instructor Coordinator",
+      "position_type": "Lecturer",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "EMTB",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 557,
   "status": "complete",
-  "updated_at": "2026-12-03T21:27:07+00:00",
-  "completed_at": "2026-12-03T21:27:07+00:00",
+  "updated_at": "2026-12-05T00:22:19+00:00",
+  "completed_at": "2026-12-05T00:22:19+00:00",
   "last_error": ""
 }

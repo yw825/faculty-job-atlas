@@ -143,6 +143,10 @@
     "https://www.paycomonline.net/v4/ats/web.php/portal/DEB43C3FD051B594AA4F4829C8587DC3/jobs/181921": {
       "title": "Graduate Assistant, Accessibility Services (Compliance)",
       "description": "Graduate Assistant, Accessibility Services (Compliance) You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/DEB43C3FD051B594AA4F4829C8587DC3/jobs/183651": {
+      "title": "Instructor or Assistant Professor of Sport Management",
+      "description": "Instructor or Assistant Professor of Sport Management You need to enable JavaScript to run this app."
     }
   },
   "rows": {
@@ -577,11 +581,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/DEB43C3FD051B594AA4F4829C8587DC3/jobs/183651": {
+      "school_id": 1340,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/DEB43C3FD051B594AA4F4829C8587DC3/jobs/183651",
+      "job_title_in_post": "Instructor or Assistant Professor of Sport Management",
+      "position_type": "Assistant_Professor; Lecturer",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Sport Management",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1340,
   "status": "complete",
-  "updated_at": "2026-12-03T21:39:38+00:00",
-  "completed_at": "2026-12-03T21:39:38+00:00",
+  "updated_at": "2026-12-05T00:32:15+00:00",
+  "completed_at": "2026-12-05T00:32:15+00:00",
   "last_error": ""
 }

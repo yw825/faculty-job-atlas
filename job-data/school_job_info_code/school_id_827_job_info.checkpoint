@@ -494,6 +494,26 @@
       "title": "Student Leaders (College for Kids)",
       "description": "Posted: 12/03/2026 Location: Minot Department: Center for Extended Learning Student Leaders (College for Kids)",
       "department": "Center for Extended Learning"
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960309&PostingSeq=1&SiteId=1": {
+      "title": "Graduate Assistant (Academic Advising)",
+      "description": "Posted: 12/03/2026 Location: Minot Department: Business Graduate Assistant (Academic Advising)",
+      "department": "Business"
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960316&PostingSeq=1&SiteId=1": {
+      "title": "Head Men's Club Soccer Coach",
+      "description": "Posted: 12/03/2026 Location: Minot Department: Athletics Head Men's Club Soccer Coach",
+      "department": "Athletics"
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960311&PostingSeq=1&SiteId=1": {
+      "title": "Performing Arts (Guest Artists)",
+      "description": "Posted: 12/03/2026 Location: Minot Department: Fine & Performing Arts Performing Arts (Guest Artists)",
+      "department": "Fine & Performing Arts"
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960315&PostingSeq=1&SiteId=1": {
+      "title": "Student Performing Arts (Various Artists)",
+      "description": "Posted: 12/03/2026 Location: Minot Department: Fine & Performing Arts Student Performing Arts (Various Artists)",
+      "department": "Fine & Performing Arts"
     }
   },
   "rows": {
@@ -1683,11 +1703,59 @@
       "deadline_of_application": "",
       "posted_date": "12/03/2026",
       "position_start_date": ""
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960309&PostingSeq=1&SiteId=1": {
+      "school_id": 827,
+      "posting_url": "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960309&PostingSeq=1&SiteId=1",
+      "job_title_in_post": "Graduate Assistant (Academic Advising)",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Business",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/03/2026",
+      "position_start_date": ""
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960316&PostingSeq=1&SiteId=1": {
+      "school_id": 827,
+      "posting_url": "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960316&PostingSeq=1&SiteId=1",
+      "job_title_in_post": "Head Men's Club Soccer Coach",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Athletics",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/03/2026",
+      "position_start_date": ""
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960311&PostingSeq=1&SiteId=1": {
+      "school_id": 827,
+      "posting_url": "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960311&PostingSeq=1&SiteId=1",
+      "job_title_in_post": "Performing Arts (Guest Artists)",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Fine & Performing Arts",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/03/2026",
+      "position_start_date": ""
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960315&PostingSeq=1&SiteId=1": {
+      "school_id": 827,
+      "posting_url": "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960315&PostingSeq=1&SiteId=1",
+      "job_title_in_post": "Student Performing Arts (Various Artists)",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Fine & Performing Arts",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/03/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 827,
   "status": "complete",
-  "updated_at": "2026-12-03T21:34:00+00:00",
-  "completed_at": "2026-12-03T21:34:00+00:00",
+  "updated_at": "2026-12-05T00:29:28+00:00",
+  "completed_at": "2026-12-05T00:29:28+00:00",
   "last_error": ""
 }

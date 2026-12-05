@@ -389,6 +389,16 @@
       "title": "Head Coach - Volleyball",
       "description": "Responsible for all aspects of the Women’s Volleyball program.\n\nTennessee Tech is an Equal Opportunity/Affirmative Action employer.",
       "department": null
+    },
+    "https://fa-eygi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26164": {
+      "title": "Assistant Professor_Ops & Supply Chain",
+      "description": "Teach undergraduate and graduate courses for the Department of Decision Sciences ; Management. \n\nTennessee Tech is an Equal Opportunity/Affirmative Action employer.",
+      "department": null
+    },
+    "https://fa-eygi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26172": {
+      "title": "Library Services Coordinator II",
+      "description": "Catalog new library materials.\n\nTennessee Tech is an Equal Opportunity/Affirmative Action employer.",
+      "department": null
     }
   },
   "rows": {
@@ -1324,11 +1334,35 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://fa-eygi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26164": {
+      "school_id": 1327,
+      "posting_url": "https://fa-eygi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26164",
+      "job_title_in_post": "Assistant Professor_Ops & Supply Chain",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://fa-eygi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26172": {
+      "school_id": 1327,
+      "posting_url": "https://fa-eygi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26172",
+      "job_title_in_post": "Library Services Coordinator II",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1327,
   "status": "complete",
-  "updated_at": "2026-12-03T21:44:12+00:00",
-  "completed_at": "2026-12-03T21:44:12+00:00",
+  "updated_at": "2026-12-05T00:37:41+00:00",
+  "completed_at": "2026-12-05T00:37:41+00:00",
   "last_error": ""
 }

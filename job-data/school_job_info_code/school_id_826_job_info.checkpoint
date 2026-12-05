@@ -149,6 +149,11 @@
       "title": "(S) Undergraduate Researcher",
       "description": "Posted: 11/30/2026 Location: Mayville Department: Physics (S) Undergraduate Researcher",
       "department": "Physics"
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960310&PostingSeq=1&SiteId=1": {
+      "title": "(S) Library Assistant - Work Study Only (Spring 2027)",
+      "description": "Posted: 12/03/2026 Location: Mayville Department: Library (S) Library Assistant - Work Study Only (Spring 2027)",
+      "department": "Library"
     }
   },
   "rows": {
@@ -511,11 +516,23 @@
       "deadline_of_application": "",
       "posted_date": "11/30/2026",
       "position_start_date": ""
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960310&PostingSeq=1&SiteId=1": {
+      "school_id": 826,
+      "posting_url": "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960310&PostingSeq=1&SiteId=1",
+      "job_title_in_post": "(S) Library Assistant - Work Study Only (Spring 2027)",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Library",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/03/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 826,
   "status": "complete",
-  "updated_at": "2026-12-03T21:34:36+00:00",
-  "completed_at": "2026-12-03T21:34:36+00:00",
+  "updated_at": "2026-12-05T00:30:23+00:00",
+  "completed_at": "2026-12-05T00:30:23+00:00",
   "last_error": ""
 }

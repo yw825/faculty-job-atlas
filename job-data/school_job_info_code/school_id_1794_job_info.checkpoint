@@ -191,6 +191,14 @@
     "https://cdu.t1cloud.com/T1Default/CiAnywhere/Web/CDU/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#learning-advisor": {
       "title": "Learning Advisor",
       "description": "Learning Advisor. Charles Darwin University. Employment type: Contingent Continuing."
+    },
+    "https://cdu.t1cloud.com/T1Default/CiAnywhere/Web/CDU/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#professor-general-practice-central-australia": {
+      "title": "Professor General Practice (Central Australia)",
+      "description": "Professor General Practice (Central Australia). Charles Darwin University. Employment type: Continuing."
+    },
+    "https://cdu.t1cloud.com/T1Default/CiAnywhere/Web/CDU/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#senior-lecturer-in-nursing": {
+      "title": "Senior Lecturer in Nursing",
+      "description": "Senior Lecturer in Nursing. Charles Darwin University. Employment type: Continuing."
     }
   },
   "rows": {
@@ -764,11 +772,35 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://cdu.t1cloud.com/T1Default/CiAnywhere/Web/CDU/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#professor-general-practice-central-australia": {
+      "school_id": 1794,
+      "posting_url": "https://cdu.t1cloud.com/T1Default/CiAnywhere/Web/CDU/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#professor-general-practice-central-australia",
+      "job_title_in_post": "Professor General Practice (Central Australia)",
+      "position_type": "Full_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://cdu.t1cloud.com/T1Default/CiAnywhere/Web/CDU/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#senior-lecturer-in-nursing": {
+      "school_id": 1794,
+      "posting_url": "https://cdu.t1cloud.com/T1Default/CiAnywhere/Web/CDU/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#senior-lecturer-in-nursing",
+      "job_title_in_post": "Senior Lecturer in Nursing",
+      "position_type": "Associate_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Nursing",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1794,
   "status": "complete",
-  "updated_at": "2026-12-03T21:51:55+00:00",
-  "completed_at": "2026-12-03T21:51:55+00:00",
+  "updated_at": "2026-12-05T00:45:17+00:00",
+  "completed_at": "2026-12-05T00:45:17+00:00",
   "last_error": ""
 }

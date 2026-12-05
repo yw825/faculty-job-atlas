@@ -95,6 +95,10 @@
     "https://www.paycomonline.net/v4/ats/web.php/portal/AB201C499D53A5D603D5BE296513B383/jobs/448557": {
       "title": "Activity Director, Student Success (Ottawa, Kansas)",
       "description": "Activity Director, Student Success (Ottawa, Kansas) You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/AB201C499D53A5D603D5BE296513B383/jobs/449083": {
+      "title": "Safety & Security Officer",
+      "description": "Safety & Security Officer You need to enable JavaScript to run this app."
     }
   },
   "rows": {
@@ -385,11 +389,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/AB201C499D53A5D603D5BE296513B383/jobs/449083": {
+      "school_id": 473,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/AB201C499D53A5D603D5BE296513B383/jobs/449083",
+      "job_title_in_post": "Safety & Security Officer",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 473,
   "status": "complete",
-  "updated_at": "2026-12-03T21:27:13+00:00",
-  "completed_at": "2026-12-03T21:27:13+00:00",
+  "updated_at": "2026-12-05T00:22:37+00:00",
+  "completed_at": "2026-12-05T00:22:37+00:00",
   "last_error": ""
 }

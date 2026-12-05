@@ -1,20 +1,20 @@
 {
   "links": [
+    "https://bazaogloszen.nauka.gov.pl/oferta/asystent-lub-asystentka-1539/",
+    "https://bazaogloszen.nauka.gov.pl/oferta/asystent-lub-asystentka-1533/",
+    "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1531/",
     "https://bazaogloszen.nauka.gov.pl/oferta/asystent-lub-asystentka-1531/",
     "https://bazaogloszen.nauka.gov.pl/oferta/starszy-wykladowca-lub-starsza-wykladowczyni-40/",
     "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1517/",
     "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1516/",
     "https://bazaogloszen.nauka.gov.pl/oferta/pracownik-naukowo-techniczny-7/",
     "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1500/",
-    "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1497/",
     "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1495/",
     "https://bazaogloszen.nauka.gov.pl/oferta/asystent-lub-asystentka-1507/",
     "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-755/",
-    "https://bazaogloszen.nauka.gov.pl/oferta/pracownik-inz-tech-student-trainee-jr-2/",
     "https://bazaogloszen.nauka.gov.pl/oferta/asystent-lub-asystentka-1489/",
     "https://bazaogloszen.nauka.gov.pl/oferta/asystent-lub-asystentka-1485/",
     "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1445/",
-    "https://bazaogloszen.nauka.gov.pl/oferta/asystent-lub-asystentka-1449/",
     "https://bazaogloszen.nauka.gov.pl/oferta/asystent-lub-asystentka-1444/",
     "https://bazaogloszen.nauka.gov.pl/oferta/krakow-phd-candidate/",
     "https://bazaogloszen.nauka.gov.pl/oferta/krakow-doktorant-stypendysta-3/",
@@ -31,9 +31,9 @@
     "https://bazaogloszen.nauka.gov.pl/oferta/uniwersytet-jagiellonski-collegium-medicum-w-krakowie-etat-asystent-w-grupie-pracownikow-badawczo-dydaktycznych-20/"
   ],
   "school_id": 1729,
-  "status": "error",
-  "updated_at": "2026-12-03T21:04:38+00:00",
+  "status": "complete",
+  "updated_at": "2026-12-05T00:03:56+00:00",
   "started_at": "2026-09-02T22:28:49+00:00",
-  "completed_at": "2026-12-02T21:10:01+00:00",
-  "last_error": "RuntimeError: nauka listing status=None"
+  "completed_at": "2026-12-05T00:03:56+00:00",
+  "last_error": ""
 }

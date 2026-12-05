@@ -13,15 +13,12 @@
     "https://bazaogloszen.nauka.gov.pl/oferta/asystent-lub-asystentka-1478/",
     "https://bazaogloszen.nauka.gov.pl/oferta/asystent-lub-asystentka-1477/",
     "https://bazaogloszen.nauka.gov.pl/oferta/asystent-lub-asystentka-1476/",
-    "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1408/",
-    "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1404/",
-    "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1403/",
     "https://bazaogloszen.nauka.gov.pl/oferta/asystent-lub-asystentka-1454/"
   ],
   "school_id": 1728,
-  "status": "error",
-  "updated_at": "2026-12-03T21:03:58+00:00",
+  "status": "complete",
+  "updated_at": "2026-12-05T00:03:56+00:00",
   "started_at": "2026-09-02T22:28:45+00:00",
-  "completed_at": "2026-12-02T21:10:02+00:00",
-  "last_error": "RuntimeError: nauka listing status=None"
+  "completed_at": "2026-12-05T00:03:56+00:00",
+  "last_error": ""
 }

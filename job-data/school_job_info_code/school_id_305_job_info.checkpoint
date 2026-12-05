@@ -514,6 +514,11 @@
       "title": "Groundskeeper II",
       "description": "Posted: 12/02/2026 Location: Georgia College & State Univ Department: Landscape & Ground Maintenance Groundskeeper II",
       "department": "Landscape & Ground Maintenance"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306603&PostingSeq=1&SiteId=36000": {
+      "title": "Student Assistant - University Advancement",
+      "description": "Posted: 12/04/2026 Location: Georgia College & State Univ Department: University Advancement Student Assistant - University Advancement",
+      "department": "University Advancement"
     }
   },
   "rows": {
@@ -1733,11 +1738,23 @@
       "deadline_of_application": "",
       "posted_date": "12/02/2026",
       "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306603&PostingSeq=1&SiteId=36000": {
+      "school_id": 305,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306603&PostingSeq=1&SiteId=36000",
+      "job_title_in_post": "Student Assistant - University Advancement",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "University Advancement",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/04/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 305,
   "status": "complete",
-  "updated_at": "2026-12-03T21:22:52+00:00",
-  "completed_at": "2026-12-03T21:22:52+00:00",
+  "updated_at": "2026-12-05T00:19:02+00:00",
+  "completed_at": "2026-12-05T00:19:02+00:00",
   "last_error": ""
 }

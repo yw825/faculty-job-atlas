@@ -155,6 +155,10 @@
     "https://viprecprod.ad.umanitoba.ca/A#req-52195": {
       "title": "Assistant/Associate Professor - Pediatric Dentistry",
       "description": "Assistant/Associate Professor - Pediatric Dentistry | Requisition No: 52195 - Category:  FULL TIME ACADEMICS | Full time -  Permanent | Manitoba | Bannatyne Campus [021] | Dec/03/2026 | Assistant Professor/Associate Professor"
+    },
+    "https://viprecprod.ad.umanitoba.ca/A#req-52237": {
+      "title": "Graduate and Postdoctoral  Professional Development Lead",
+      "description": "Graduate and Postdoctoral  Professional Development Lead | Requisition No: 52237 - Category:  EXCLUDED SUPPORT STAFF | Full time - Temporary | Manitoba | Bannatyne Campus [021] | Dec/04/2026 | Assistant/Associate Professor - Pediatric Dentistry"
     }
   },
   "rows": {
@@ -617,11 +621,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://viprecprod.ad.umanitoba.ca/A#req-52237": {
+      "school_id": 1601,
+      "posting_url": "https://viprecprod.ad.umanitoba.ca/A#req-52237",
+      "job_title_in_post": "Graduate and Postdoctoral  Professional Development Lead",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1601,
   "status": "complete",
-  "updated_at": "2026-12-03T21:56:05+00:00",
-  "completed_at": "2026-12-03T21:56:05+00:00",
+  "updated_at": "2026-12-05T00:47:25+00:00",
+  "completed_at": "2026-12-05T00:47:25+00:00",
   "last_error": ""
 }

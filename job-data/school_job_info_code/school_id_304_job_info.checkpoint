@@ -111,6 +111,10 @@
     "https://www.paycomonline.net/v4/ats/web.php/portal/39C3B08FA765F09BC547D09C6AC939C8/jobs/84380": {
       "title": "Senior Manager of PEAK",
       "description": "Senior Manager of PEAK You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/39C3B08FA765F09BC547D09C6AC939C8/jobs/85977": {
+      "title": "Admissions Operations Specialist",
+      "description": "Admissions Operations Specialist You need to enable JavaScript to run this app."
     }
   },
   "rows": {
@@ -449,11 +453,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/39C3B08FA765F09BC547D09C6AC939C8/jobs/85977": {
+      "school_id": 304,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/39C3B08FA765F09BC547D09C6AC939C8/jobs/85977",
+      "job_title_in_post": "Admissions Operations Specialist",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 304,
   "status": "complete",
-  "updated_at": "2026-12-03T21:24:33+00:00",
-  "completed_at": "2026-12-03T21:24:33+00:00",
+  "updated_at": "2026-12-05T00:20:35+00:00",
+  "completed_at": "2026-12-05T00:20:35+00:00",
   "last_error": ""
 }
