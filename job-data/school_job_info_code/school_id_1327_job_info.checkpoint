@@ -399,6 +399,16 @@
       "title": "Library Services Coordinator II",
       "description": "Catalog new library materials.\n\nTennessee Tech is an Equal Opportunity/Affirmative Action employer.",
       "department": null
+    },
+    "https://fa-eygi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26162": {
+      "title": "Instructor-DS",
+      "description": "Teach courses for the Department of Decision Sciences and Management.\n\nTennessee Tech is an Equal Opportunity/Affirmative Action employer.",
+      "department": null
+    },
+    "https://fa-eygi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26174": {
+      "title": "Financial Aid Associate (Administrative Services Coordinator III)",
+      "description": "The overall purpose of this job is to verify and post all discounts and waivers according to state and institutional regulations, interpret and post graduate assistantship tuition funds, perform administrative duties, work closely with multiple departments on campus as well as meet, greet and direct students applying for federal, state and institutional student aid.\n\nTennessee Tech is an Equal Opportunity/Affirmative Action employer.",
+      "department": null
     }
   },
   "rows": {
@@ -1358,11 +1368,35 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://fa-eygi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26162": {
+      "school_id": 1327,
+      "posting_url": "https://fa-eygi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26162",
+      "job_title_in_post": "Instructor-DS",
+      "position_type": "Lecturer",
+      "job_term": "Full-time",
+      "department_or_school": "Department of Decision Sciences and Management",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://fa-eygi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26174": {
+      "school_id": 1327,
+      "posting_url": "https://fa-eygi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26174",
+      "job_title_in_post": "Financial Aid Associate (Administrative Services Coordinator III)",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1327,
   "status": "complete",
-  "updated_at": "2026-12-05T00:37:41+00:00",
-  "completed_at": "2026-12-05T00:37:41+00:00",
+  "updated_at": "2026-12-08T00:14:07+00:00",
+  "completed_at": "2026-12-08T00:14:07+00:00",
   "last_error": ""
 }

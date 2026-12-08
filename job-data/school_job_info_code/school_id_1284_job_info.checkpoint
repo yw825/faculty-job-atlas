@@ -167,6 +167,14 @@
     "https://www.paycomonline.net/v4/ats/web.php/portal/716F3DBB868513EDA5A7657F756BBDD8/jobs/358214": {
       "title": "Head Coach, Men's Lacrosse",
       "description": "Head Coach, Men's Lacrosse You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/716F3DBB868513EDA5A7657F756BBDD8/jobs/358488": {
+      "title": "Senior Instructional Designer",
+      "description": "Senior Instructional Designer You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/716F3DBB868513EDA5A7657F756BBDD8/jobs/358444": {
+      "title": "Assistant Coach, Men's Lacrosse",
+      "description": "Assistant Coach, Men's Lacrosse You need to enable JavaScript to run this app."
     }
   },
   "rows": {
@@ -672,11 +680,35 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/716F3DBB868513EDA5A7657F756BBDD8/jobs/358488": {
+      "school_id": 1284,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/716F3DBB868513EDA5A7657F756BBDD8/jobs/358488",
+      "job_title_in_post": "Senior Instructional Designer",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/716F3DBB868513EDA5A7657F756BBDD8/jobs/358444": {
+      "school_id": 1284,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/716F3DBB868513EDA5A7657F756BBDD8/jobs/358444",
+      "job_title_in_post": "Assistant Coach, Men's Lacrosse",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1284,
   "status": "complete",
-  "updated_at": "2026-12-05T00:33:52+00:00",
-  "completed_at": "2026-12-05T00:33:52+00:00",
+  "updated_at": "2026-12-08T00:09:41+00:00",
+  "completed_at": "2026-12-08T00:09:41+00:00",
   "last_error": ""
 }

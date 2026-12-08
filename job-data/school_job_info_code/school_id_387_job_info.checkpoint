@@ -190,6 +190,11 @@
     },
     "https://apply.interfolio.com/69563": {
       "error": "not present in bulk fetch result"
+    },
+    "https://apply.interfolio.com/198529": {
+      "title": "FA27-048: Tenure-track Assistant Professor in Mathematics and Statistics",
+      "description": "Posted: 2026-12-04 Location: Edwardsville, Il Southern Illinois University Edwardsville, a comprehensive state university 20 miles from downtown St. Louis, Missouri, invites applications for a tenure-track position at the rank of Assistant Professor in Mathematics and Statistics beginning in August 2027. Applied statistics and data science are the intended research focus. We seek a candidate with a strong commitment to teaching and the potential to develop an active research program. Duties and responsibilities of this position will include teaching introductory and upper-level courses in statistics and mathematics; mentoring students through undergraduate senior projects and master’s projects or theses; conducting research, with an intended focus in applied statistics and data science; and contributing to the department, college, and university through appropriate service activities. Some statistics and mathematics courses may require use of computer labs. The Department of Mathematics and Statistics offers undergraduate programs in mathematical studies and graduate study in mathematics, including opportunities in statistics and operations research, actuarial science, computational and applied mathematics, and postsecondary mathematics education. For more information, visit https://www.siue.edu/arts-and-sciences/math TERM OF CONTRACT: Full-time, tenure-track, academic year appointment beginning on August 16, 2027. SOURCE OF FUNDS: State The applicant should have a Ph.D. or equivalent in Statistics, Biostatistics, Mathematics, Applied Mathematics, or Mathematical Science by the beginning of the contract period. For applicants with a Ph.D. or equivalent in Mathematics, Applied Mathematics, or Mathematical Science, significant academic preparation in statistics or data science is expected. Candidates should have a commitment to excellence in teaching undergraduate and graduate courses and the capacity to establish an independent research program that will produce peer-reviewed products. Applicants who have not completed all degree requirements (ABD) by the beginning of the contract period may be considered for a one-year term interim appointment at the rank of instructor. Application Materials Applicants should submit: A letter of application; Curriculum vitae; Unofficial transcripts; Names and contact information for at least three references (at least one should address teaching). Letters of recommendation will be requested from candidates who advance in the search. All materials will be submitted electronically through Interfolio Faculty Search at https://apply.interfolio.com/69563/positions . Application Timeline Review of applications will begin on January 5, 2027 and continue until position is filled. Search Contact General correspondence about this position should be sent to Beidi Qiang, Search Committee Chair, at bqiang@siue.edu. Southern Illinois University Edwardsville (SIUE), the College of Arts and Sciences, and the Department of Mathematics and Statistics are committed to fostering an inclusive academic environment in which individuals with diverse backgrounds, experiences, and perspectives can learn, teach, conduct research, and thrive. We seek a colleague who will contribute to this mission through effective teaching and mentoring, scholarly research, and service to the department, College, University, and broader community. We value approaches that promote equitable learning opportunities, inclusive academic practices, and meaningful engagement with students and colleagues from diverse backgrounds. Applicants will be subject to a background check prior to an offer of employment. Employment is contingent upon satisfying all legal requirements as set forth by the U.S. Citizenship and Immigration Services in regard to employability in the United States. SIUE makes no representation, warranty, or agreement that third parties, including government agencies, will approve submitted documents, applications, or petitions for an H-1B visa or Optional Practical Training. SIUE is a state university - benefits under state sponsored plans may not be available to holders of F1 or J1 visas. The State of Illinois requires that immigrant employees achieve H-1 status before they become eligible for certain benefits.",
+      "department": "Mathematics and Statistics"
     }
   },
   "rows": {
@@ -642,11 +647,23 @@
     },
     "https://apply.interfolio.com/69563": {
       "error": "not present in bulk fetch result"
+    },
+    "https://apply.interfolio.com/198529": {
+      "school_id": 387,
+      "posting_url": "https://apply.interfolio.com/198529",
+      "job_title_in_post": "FA27-048: Tenure-track Assistant Professor in Mathematics and Statistics",
+      "position_type": "Assistant_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "Mathematics and Statistics",
+      "area_key_words": "Mathematics and Statistics",
+      "deadline_of_application": "January 5, 2027",
+      "posted_date": "2026-12-04",
+      "position_start_date": ""
     }
   },
   "school_id": 387,
   "status": "complete",
-  "updated_at": "2026-12-05T00:22:40+00:00",
-  "completed_at": "2026-12-05T00:22:40+00:00",
+  "updated_at": "2026-12-08T00:00:10+00:00",
+  "completed_at": "2026-12-08T00:00:10+00:00",
   "last_error": ""
 }

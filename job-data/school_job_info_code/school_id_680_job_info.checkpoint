@@ -1554,6 +1554,31 @@
       "title": "MRI/fMRI Post Doctoral Associate",
       "description": "Posted: 11/09/2026 Location: Twin Cities Department: Magnetic Resonance Res, Ctr Fr MRI/fMRI Post Doctoral Associate",
       "department": "Magnetic Resonance Res, Ctr Fr"
+    },
+    "https://hr.myu.umn.edu/psc/hrprd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=377442&PostingSeq=1": {
+      "title": "Post-Doctoral Associate -  Zhang Lab",
+      "description": "Posted: 12/07/2026 Location: Twin Cities Department: CBS Plant & Microbial Biology Post-Doctoral Associate -  Zhang Lab",
+      "department": "CBS Plant & Microbial Biology"
+    },
+    "https://hr.myu.umn.edu/psc/hrprd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=377446&PostingSeq=1": {
+      "title": "Post-Doctoral Associate - Zhang Lab",
+      "description": "Posted: 12/07/2026 Location: Twin Cities Department: CBS Plant & Microbial Biology Post-Doctoral Associate - Zhang Lab",
+      "department": "CBS Plant & Microbial Biology"
+    },
+    "https://hr.myu.umn.edu/psc/hrprd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=377435&PostingSeq=1": {
+      "title": "Post-Doctoral Associate- Prof. John Bischof",
+      "description": "Posted: 12/07/2026 Location: Twin Cities Department: CSENG Mech Engineering Admin Post-Doctoral Associate- Prof. John Bischof",
+      "department": "CSENG Mech Engineering Admin"
+    },
+    "https://hr.myu.umn.edu/psc/hrprd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=377420&PostingSeq=1": {
+      "title": "Post-Doctoral Associate - Department of Microbiology and Immunology",
+      "description": "Posted: 12/04/2026 Location: Twin Cities Department: MICRO Microbiology Admin Post-Doctoral Associate - Department of Microbiology and Immunology",
+      "department": "MICRO Microbiology Admin"
+    },
+    "https://hr.myu.umn.edu/psc/hrprd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=377421&PostingSeq=1": {
+      "title": "Post-Doctoral Associate - Department of Microbiology and Immunology",
+      "description": "Posted: 12/04/2026 Location: Twin Cities Department: MICRO Microbiology Admin Post-Doctoral Associate - Department of Microbiology and Immunology",
+      "department": "MICRO Microbiology Admin"
     }
   },
   "rows": {
@@ -5276,11 +5301,71 @@
       "deadline_of_application": "",
       "posted_date": "11/09/2026",
       "position_start_date": ""
+    },
+    "https://hr.myu.umn.edu/psc/hrprd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=377442&PostingSeq=1": {
+      "school_id": 680,
+      "posting_url": "https://hr.myu.umn.edu/psc/hrprd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=377442&PostingSeq=1",
+      "job_title_in_post": "Post-Doctoral Associate -  Zhang Lab",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "CBS Plant & Microbial Biology",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/07/2026",
+      "position_start_date": ""
+    },
+    "https://hr.myu.umn.edu/psc/hrprd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=377446&PostingSeq=1": {
+      "school_id": 680,
+      "posting_url": "https://hr.myu.umn.edu/psc/hrprd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=377446&PostingSeq=1",
+      "job_title_in_post": "Post-Doctoral Associate - Zhang Lab",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "CBS Plant & Microbial Biology",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/07/2026",
+      "position_start_date": ""
+    },
+    "https://hr.myu.umn.edu/psc/hrprd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=377435&PostingSeq=1": {
+      "school_id": 680,
+      "posting_url": "https://hr.myu.umn.edu/psc/hrprd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=377435&PostingSeq=1",
+      "job_title_in_post": "Post-Doctoral Associate- Prof. John Bischof",
+      "position_type": "Associate_Professor; Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "CSENG Mech Engineering Admin",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/07/2026",
+      "position_start_date": ""
+    },
+    "https://hr.myu.umn.edu/psc/hrprd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=377420&PostingSeq=1": {
+      "school_id": 680,
+      "posting_url": "https://hr.myu.umn.edu/psc/hrprd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=377420&PostingSeq=1",
+      "job_title_in_post": "Post-Doctoral Associate - Department of Microbiology and Immunology",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "MICRO Microbiology Admin",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/04/2026",
+      "position_start_date": ""
+    },
+    "https://hr.myu.umn.edu/psc/hrprd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=377421&PostingSeq=1": {
+      "school_id": 680,
+      "posting_url": "https://hr.myu.umn.edu/psc/hrprd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=377421&PostingSeq=1",
+      "job_title_in_post": "Post-Doctoral Associate - Department of Microbiology and Immunology",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "MICRO Microbiology Admin",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/04/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 680,
   "status": "complete",
-  "updated_at": "2026-12-05T00:26:38+00:00",
-  "completed_at": "2026-12-05T00:26:38+00:00",
+  "updated_at": "2026-12-08T00:03:27+00:00",
+  "completed_at": "2026-12-08T00:03:27+00:00",
   "last_error": ""
 }

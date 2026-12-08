@@ -797,6 +797,21 @@
       "title": "Farm Operations Specialist",
       "description": "Posted: 12/03/2026 Location: Minot Department: AES North Central R/E Ctr Farm Operations Specialist",
       "department": "AES North Central R/E Ctr"
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960287&PostingSeq=1&SiteId=1": {
+      "title": "Marketing Manager",
+      "description": "Posted: 12/07/2026 Location: Fargo Department: NSF AgTech Engine Marketing Manager",
+      "department": "NSF AgTech Engine"
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960314&PostingSeq=1&SiteId=1": {
+      "title": "Grounds Operations Specialist",
+      "description": "Posted: 12/04/2026 Location: Fargo Department: Facilities Management Grounds Operations Specialist",
+      "department": "Facilities Management"
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960307&PostingSeq=1&SiteId=1": {
+      "title": "Assistant Professor of Practice - Robotics and Automation",
+      "description": "Posted: 12/03/2026 Location: Fargo Department: Industrial & Manufacturing Eng Assistant Professor of Practice - Robotics and Automation",
+      "department": "Industrial & Manufacturing Eng"
     }
   },
   "rows": {
@@ -2689,11 +2704,47 @@
       "deadline_of_application": "",
       "posted_date": "12/03/2026",
       "position_start_date": ""
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960287&PostingSeq=1&SiteId=1": {
+      "school_id": 823,
+      "posting_url": "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960287&PostingSeq=1&SiteId=1",
+      "job_title_in_post": "Marketing Manager",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "NSF AgTech Engine",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/07/2026",
+      "position_start_date": ""
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960314&PostingSeq=1&SiteId=1": {
+      "school_id": 823,
+      "posting_url": "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960314&PostingSeq=1&SiteId=1",
+      "job_title_in_post": "Grounds Operations Specialist",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Facilities Management",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/04/2026",
+      "position_start_date": ""
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960307&PostingSeq=1&SiteId=1": {
+      "school_id": 823,
+      "posting_url": "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960307&PostingSeq=1&SiteId=1",
+      "job_title_in_post": "Assistant Professor of Practice - Robotics and Automation",
+      "position_type": "Lecturer",
+      "job_term": "Full-time",
+      "department_or_school": "Industrial & Manufacturing Eng",
+      "area_key_words": "Practice",
+      "deadline_of_application": "",
+      "posted_date": "12/03/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 823,
   "status": "complete",
-  "updated_at": "2026-12-05T00:28:57+00:00",
-  "completed_at": "2026-12-05T00:28:57+00:00",
+  "updated_at": "2026-12-08T00:05:34+00:00",
+  "completed_at": "2026-12-08T00:05:34+00:00",
   "last_error": ""
 }

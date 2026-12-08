@@ -389,6 +389,11 @@
       "title": "Student Assistant - Natural Sciences",
       "description": "Posted: 12/02/2026 Location: CCGA- Main Campus (Brunswick) Department: Dept of NS Student Assistant - Natural Sciences",
       "department": "Dept of NS"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306609&PostingSeq=1&SiteId=63000": {
+      "title": "Student Assistant",
+      "description": "Posted: 12/07/2026 Location: CCGA- Main Campus (Brunswick) Department: Library Student Assistant",
+      "department": "Library"
     }
   },
   "rows": {
@@ -1323,11 +1328,23 @@
       "deadline_of_application": "",
       "posted_date": "12/02/2026",
       "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306609&PostingSeq=1&SiteId=63000": {
+      "school_id": 284,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306609&PostingSeq=1&SiteId=63000",
+      "job_title_in_post": "Student Assistant",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Library",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/07/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 284,
   "status": "complete",
-  "updated_at": "2026-12-05T00:18:59+00:00",
-  "completed_at": "2026-12-05T00:18:59+00:00",
+  "updated_at": "2026-12-07T23:59:04+00:00",
+  "completed_at": "2026-12-07T23:59:04+00:00",
   "last_error": ""
 }

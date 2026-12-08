@@ -339,6 +339,14 @@
     "https://massey.t1cloud.com/T1Default/CiAnywhere/Web/MASSEY/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#JR-2658": {
       "title": "Research Technician - Whenua Haumanu",
       "description": "Closing Date: 18/12/2026 Department: SAE - Whenua Haumanu Research Technician - Whenua Haumanu. Massey University. 18-Dec-2026 11:00 PM | JR-2658 | Research Technician - Whenua Haumanu | Massey University | SAE - Whenua Haumanu | Fixed-Term"
+    },
+    "https://massey.t1cloud.com/T1Default/CiAnywhere/Web/MASSEY/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#JR-2597": {
+      "title": "College Executive Manager",
+      "description": "Closing Date: 10/01/2027 Department: CoS - Professional Administration College Executive Manager. Massey University. 10-Jan-2027 11:00 PM | JR-2597 | College Executive Manager | Massey University | CoS - Professional Administration | Ongoing"
+    },
+    "https://massey.t1cloud.com/T1Default/CiAnywhere/Web/MASSEY/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#JR-2665": {
+      "title": "Lecturer",
+      "description": "Closing Date: 04/01/2027 Department: School of People, Environment and Planning Lecturer. Massey University. 04-Jan-2027 11:00 PM | JR-2665 | Lecturer | Massey University | School of People, Environment and Planning | Fixed-Term"
     }
   },
   "rows": {
@@ -1347,11 +1355,35 @@
       "deadline_of_application": "18/12/2026",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://massey.t1cloud.com/T1Default/CiAnywhere/Web/MASSEY/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#JR-2597": {
+      "school_id": 1829,
+      "posting_url": "https://massey.t1cloud.com/T1Default/CiAnywhere/Web/MASSEY/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#JR-2597",
+      "job_title_in_post": "College Executive Manager",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "10/01/2027",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://massey.t1cloud.com/T1Default/CiAnywhere/Web/MASSEY/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#JR-2665": {
+      "school_id": 1829,
+      "posting_url": "https://massey.t1cloud.com/T1Default/CiAnywhere/Web/MASSEY/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#JR-2665",
+      "job_title_in_post": "Lecturer",
+      "position_type": "Assistant_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "School of People, Environment and Planning Lecturer",
+      "area_key_words": "",
+      "deadline_of_application": "04/01/2027",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1829,
   "status": "complete",
-  "updated_at": "2026-12-05T01:23:56+00:00",
-  "completed_at": "2026-12-05T01:23:56+00:00",
+  "updated_at": "2026-12-08T01:07:25+00:00",
+  "completed_at": "2026-12-08T01:07:25+00:00",
   "last_error": ""
 }

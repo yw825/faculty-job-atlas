@@ -114,6 +114,11 @@
       "title": "Kairuruku | Postdoctoral Research Fellow",
       "description": "Fixed-term, full-time role conducting research in the field of synthetic biology.",
       "department": null
+    },
+    "https://ejye.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1010411": {
+      "title": "Pūkenga Matua/Ahonuku | Senior Lecturer/Associate Professor in Landscape Architecture, ZZU",
+      "description": "Provide academic leadership and teaching in this permanent, full-time role based in China.",
+      "department": null
     }
   },
   "rows": {
@@ -386,11 +391,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://ejye.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1010411": {
+      "school_id": 1830,
+      "posting_url": "https://ejye.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1010411",
+      "job_title_in_post": "Pūkenga Matua/Ahonuku | Senior Lecturer/Associate Professor in Landscape Architecture, ZZU",
+      "position_type": "Associate_Professor; Lecturer",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Landscape Architecture, ZZU; full-time role based",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1830,
   "status": "complete",
-  "updated_at": "2026-12-05T01:24:04+00:00",
-  "completed_at": "2026-12-05T01:24:04+00:00",
+  "updated_at": "2026-12-08T01:07:24+00:00",
+  "completed_at": "2026-12-08T01:07:24+00:00",
   "last_error": ""
 }

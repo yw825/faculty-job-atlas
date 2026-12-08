@@ -207,6 +207,10 @@
     "https://ollusa.interviewexchange.com/jobofferdetails.jsp?JOBID=207281": {
       "title": "Just a moment...",
       "description": "Just a moment... ollusa.interviewexchange.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Verification successful. Waiting for ollusa.interviewexchange.com to respond Enable JavaScript and cookies to continue Ray ID: a64ef8842c5255c7 Performance and Security by Cloudflare Privacy"
+    },
+    "https://ollusa.interviewexchange.com/jobofferdetails.jsp?JOBID=207283": {
+      "title": "Just a moment...",
+      "description": "Just a moment... ollusa.interviewexchange.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Verification successful. Waiting for ollusa.interviewexchange.com to respond Enable JavaScript and cookies to continue Ray ID: a6678cf2ea8c2ca0 Performance and Security by Cloudflare Privacy"
     }
   },
   "rows": {
@@ -833,11 +837,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://ollusa.interviewexchange.com/jobofferdetails.jsp?JOBID=207283": {
+      "school_id": 1423,
+      "posting_url": "https://ollusa.interviewexchange.com/jobofferdetails.jsp?JOBID=207283",
+      "job_title_in_post": "Just a moment...",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1423,
   "status": "complete",
-  "updated_at": "2026-12-05T00:35:28+00:00",
-  "completed_at": "2026-12-05T00:35:28+00:00",
+  "updated_at": "2026-12-08T00:11:09+00:00",
+  "completed_at": "2026-12-08T00:11:09+00:00",
   "last_error": ""
 }

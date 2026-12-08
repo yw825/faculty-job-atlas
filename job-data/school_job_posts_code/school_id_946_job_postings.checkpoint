@@ -13,9 +13,9 @@
     "https://www.colgate.edu/jobs-colgate/faculty-positions#teaching-and-research-fellows-for-innovative-human-centered-ai"
   ],
   "school_id": 946,
-  "status": "complete",
-  "updated_at": "2026-12-04T22:13:02+00:00",
+  "status": "error",
+  "updated_at": "2026-12-07T23:13:00+00:00",
   "started_at": "2026-09-08T02:30:42+00:00",
   "completed_at": "2026-12-04T22:13:02+00:00",
-  "last_error": ""
+  "last_error": "RuntimeError: page status=403"
 }

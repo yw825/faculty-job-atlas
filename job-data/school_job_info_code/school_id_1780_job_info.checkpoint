@@ -151,6 +151,10 @@
     "https://hr.une.edu.au/ords/concept_ords/WK8127$APP.draw_attachments?P_VACANCY_REF_NO=225350": {
       "title": "Student Mental Health Advisor",
       "description": "Student Mental Health Advisor. University of New England. Reference 225350. 225350 Student Mental Health Advisor Professional - Fixed term contract for 12 months from commencement date - HEO7 - 0.6 FTE 17-DEC-2026 11:59:59 pm"
+    },
+    "https://hr.une.edu.au/ords/concept_ords/WK8127$APP.draw_attachments?P_VACANCY_REF_NO=225351": {
+      "title": "Head of School Health",
+      "description": "Head of School Health. University of New England. Reference 225351. 225351 Head of School Health Executive Contract - Full-Time - 5 year fixed term School of Health 28-JAN-2027 11:59:59 pm"
     }
   },
   "rows": {
@@ -603,11 +607,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://hr.une.edu.au/ords/concept_ords/WK8127$APP.draw_attachments?P_VACANCY_REF_NO=225351": {
+      "school_id": 1780,
+      "posting_url": "https://hr.une.edu.au/ords/concept_ords/WK8127$APP.draw_attachments?P_VACANCY_REF_NO=225351",
+      "job_title_in_post": "Head of School Health",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "School Health",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1780,
   "status": "complete",
-  "updated_at": "2026-12-05T00:44:47+00:00",
-  "completed_at": "2026-12-05T00:44:47+00:00",
+  "updated_at": "2026-12-08T00:20:34+00:00",
+  "completed_at": "2026-12-08T00:20:34+00:00",
   "last_error": ""
 }

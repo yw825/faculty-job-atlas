@@ -83,6 +83,10 @@
     "https://www.paycomonline.net/v4/ats/web.php/portal/A99CE46A67143A8F77A8C7BDEA7155DA/jobs/585488": {
       "title": "Assistant Director of Admissions",
       "description": "Assistant Director of Admissions You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/A99CE46A67143A8F77A8C7BDEA7155DA/jobs/592596": {
+      "title": "Adjunct Instructor, School of Business Undergraduate Computer Applications",
+      "description": "Adjunct Instructor, School of Business Undergraduate Computer Applications You need to enable JavaScript to run this app."
     }
   },
   "rows": {
@@ -336,11 +340,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/A99CE46A67143A8F77A8C7BDEA7155DA/jobs/592596": {
+      "school_id": 497,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/A99CE46A67143A8F77A8C7BDEA7155DA/jobs/592596",
+      "job_title_in_post": "Adjunct Instructor, School of Business Undergraduate Computer Applications",
+      "position_type": "Lecturer",
+      "job_term": "Part-time",
+      "department_or_school": "School of Business Undergraduate Computer Applications",
+      "area_key_words": "Business Undergraduate Computer Applications",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 497,
   "status": "complete",
-  "updated_at": "2026-12-05T00:22:38+00:00",
-  "completed_at": "2026-12-05T00:22:38+00:00",
+  "updated_at": "2026-12-08T00:02:45+00:00",
+  "completed_at": "2026-12-08T00:02:45+00:00",
   "last_error": ""
 }

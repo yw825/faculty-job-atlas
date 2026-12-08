@@ -191,6 +191,10 @@
     "https://portal.flsouthern.edu/ICS/Employment_App/#dispatcher": {
       "title": "Dispatcher",
       "description": "Dispatcher. Department: Dispatch. Classification: Staff. Full Time. Posted: 07/02/2026."
+    },
+    "https://portal.flsouthern.edu/ICS/Employment_App/#shop-manager": {
+      "title": "Shop Manager",
+      "description": "Shop Manager. Department: Architecture. Classification: Staff. Full Time. Posted: 12/07/2026."
     }
   },
   "rows": {
@@ -769,11 +773,23 @@
       "deadline_of_application": "",
       "posted_date": "07/02/2026",
       "position_start_date": ""
+    },
+    "https://portal.flsouthern.edu/ICS/Employment_App/#shop-manager": {
+      "school_id": 238,
+      "posting_url": "https://portal.flsouthern.edu/ICS/Employment_App/#shop-manager",
+      "job_title_in_post": "Shop Manager",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/07/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 238,
   "status": "complete",
-  "updated_at": "2026-12-05T00:18:34+00:00",
-  "completed_at": "2026-12-05T00:18:34+00:00",
+  "updated_at": "2026-12-07T23:57:09+00:00",
+  "completed_at": "2026-12-07T23:57:09+00:00",
   "last_error": ""
 }

@@ -149,6 +149,11 @@
       "title": "Teacher, Community Health",
       "description": "",
       "department": null
+    },
+    "https://fa-ercy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/18765": {
+      "title": "Pre-School Teacher",
+      "description": "Shape young minds through play-based learning and help children thrive in a nurturing and inclusive early learning environment. ",
+      "department": null
     }
   },
   "rows": {
@@ -511,11 +516,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://fa-ercy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/18765": {
+      "school_id": 1817,
+      "posting_url": "https://fa-ercy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/18765",
+      "job_title_in_post": "Pre-School Teacher",
+      "position_type": "Lecturer",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1817,
   "status": "complete",
-  "updated_at": "2026-12-05T00:45:47+00:00",
-  "completed_at": "2026-12-05T00:45:47+00:00",
+  "updated_at": "2026-12-08T00:21:49+00:00",
+  "completed_at": "2026-12-08T00:21:49+00:00",
   "last_error": ""
 }

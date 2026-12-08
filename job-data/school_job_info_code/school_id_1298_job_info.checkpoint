@@ -59,6 +59,10 @@
     "https://www.paycomonline.net/v4/ats/web.php/portal/CBB2694288FE9606215883F78F64E0A2/jobs/179906": {
       "title": "Adjunct Faculty (Pool)",
       "description": "Adjunct Faculty (Pool) You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/CBB2694288FE9606215883F78F64E0A2/jobs/179961": {
+      "title": "Assistant Men's Wrestling Coach",
+      "description": "Assistant Men's Wrestling Coach You need to enable JavaScript to run this app."
     }
   },
   "rows": {
@@ -241,11 +245,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/CBB2694288FE9606215883F78F64E0A2/jobs/179961": {
+      "school_id": 1298,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/CBB2694288FE9606215883F78F64E0A2/jobs/179961",
+      "job_title_in_post": "Assistant Men's Wrestling Coach",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1298,
   "status": "complete",
-  "updated_at": "2026-12-05T00:34:45+00:00",
-  "completed_at": "2026-12-05T00:34:45+00:00",
+  "updated_at": "2026-12-08T00:14:06+00:00",
+  "completed_at": "2026-12-08T00:14:06+00:00",
   "last_error": ""
 }

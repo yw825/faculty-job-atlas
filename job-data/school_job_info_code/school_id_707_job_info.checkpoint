@@ -1009,6 +1009,21 @@
       "title": "Academic Pediatric Allergy & Immunology Physician (NTT)",
       "description": "Posted: 12/03/2026 Location: Columbia Department: Pediatrics-Pulmonary Academic Pediatric Allergy & Immunology Physician (NTT)",
       "department": "Pediatrics-Pulmonary"
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61922&PostingSeq=1&SiteId=9": {
+      "title": "Field Specialist in Community Development – Northeast Region, MO",
+      "description": "Posted: 12/04/2026 Location: Missouri Northeast Region Department: Ext Northeast Region-Comm Dev Field Specialist in Community Development – Northeast Region, MO",
+      "department": "Ext Northeast Region-Comm Dev"
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61918&PostingSeq=1&SiteId=9": {
+      "title": "Field Specialist in Regional Economic Development and Economic Developer – Howard County, MO",
+      "description": "Posted: 12/04/2026 Location: Missouri Northeast Region Department: Ext Northeast Region-Comm Dev Field Specialist in Regional Economic Development and Economic Developer – Howard County, MO",
+      "department": "Ext Northeast Region-Comm Dev"
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61932&PostingSeq=1&SiteId=9": {
+      "title": "Regional Director – MU Extension West Central Region, MO",
+      "description": "Posted: 12/04/2026 Location: Missouri West Central Region Department: Ext West Central Region Adm Regional Director – MU Extension West Central Region, MO",
+      "department": "Ext West Central Region Adm"
     }
   },
   "rows": {
@@ -3430,11 +3445,47 @@
       "deadline_of_application": "",
       "posted_date": "12/03/2026",
       "position_start_date": ""
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61922&PostingSeq=1&SiteId=9": {
+      "school_id": 707,
+      "posting_url": "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61922&PostingSeq=1&SiteId=9",
+      "job_title_in_post": "Field Specialist in Community Development – Northeast Region, MO",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Ext Northeast Region-Comm Dev",
+      "area_key_words": "Community Development",
+      "deadline_of_application": "",
+      "posted_date": "12/04/2026",
+      "position_start_date": ""
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61918&PostingSeq=1&SiteId=9": {
+      "school_id": 707,
+      "posting_url": "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61918&PostingSeq=1&SiteId=9",
+      "job_title_in_post": "Field Specialist in Regional Economic Development and Economic Developer – Howard County, MO",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Ext Northeast Region-Comm Dev",
+      "area_key_words": "Regional Economic Development and Economic Developer",
+      "deadline_of_application": "",
+      "posted_date": "12/04/2026",
+      "position_start_date": ""
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61932&PostingSeq=1&SiteId=9": {
+      "school_id": 707,
+      "posting_url": "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61932&PostingSeq=1&SiteId=9",
+      "job_title_in_post": "Regional Director – MU Extension West Central Region, MO",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Ext West Central Region Adm",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/04/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 707,
   "status": "complete",
-  "updated_at": "2026-12-05T00:31:08+00:00",
-  "completed_at": "2026-12-05T00:31:08+00:00",
+  "updated_at": "2026-12-08T00:08:08+00:00",
+  "completed_at": "2026-12-08T00:08:08+00:00",
   "last_error": ""
 }

@@ -63,6 +63,10 @@
     "https://www.desales.edu/about/employment#full-time-marketing": {
       "title": "Full-Time: Marketing",
       "description": "Full-Time: Marketing. The Waterbury Reilly School of Business (WRSB) at DeSales University seeks applications for a full-time teaching position in Marketing. Preference given to candidates that have a Ph.D. or D.B.A. with industry experience. We will also consider an A.B.D. with graduation by Fall, 2026. Programs in the WRSB are ACBSP accredited. This is a tenure track position. Candidates will be required to teach in the undergraduate, graduate (MBA) and adult studies programs and should have proven experience teaching in the online environment. The successful candidate will be expected to teach introductory and upper-level specialty marketing courses. Electronic submissions should be emailed to Ashley.Pinkowski@desales.edu . In the subject line of the email, please only include your Last Name – Marketing. Please include the following: Cover letter, specifically addressing the specific areas of required experience qualifications Curriculum vitae Three professional letters of reference Photocopies of all transcripts (official transcripts will be required, if hired) Applications will be considered immediately and accepted until the position is filled. DeSales University is an EEO employer - M/F/Vets/Disabled; Applicants must be authorized to work in the U.S. This position is not eligible for immigration sponsorship."
+    },
+    "https://www.desales.edu/about/employment#full-time-professor-of-practice-in-philosophy": {
+      "title": "Full-Time: Professor of Practice in Philosophy",
+      "description": "Full-Time: Professor of Practice in Philosophy. DeSales University's Department of Philosophy and Theology housed in the College of Arts, Education, and Humanities invites applications for a full-time Assistant Professor of Professional Practice in Philosophy to begin August 2027. AOS: Open. AOC: The department wishes to expand our course offerings in an interdisciplinary direction. We are therefore interested in a variety of AOC’s, including one or more in philosophy of technology, mind, science, applied ethics, and logic. The faculty member will be expected to teach the introductory philosophy course as part of the university’s general education curriculum and a wide variety of upper-level courses in both historical and systematic philosophy. Experience with debate teams a plus. The Department seeks a faculty member who is: rooted in the Catholic intellectual tradition, enjoys teaching undergraduates, and respects the Catholic, Salesian mission of the university. A Ph.D. is required; A.B.D. considered. College teaching experience is preferred. In addition to teaching a 5-4 course load (of 20-35 students), the faculty member will engage in service to the University. An active program of scholarship is a plus but not required. This is a non-tenure position, but successful applicants can take advantage of long-term contracts with the possibility of conversion to a tenure position in the distant future. Please send letter of application, including a brief discussion of how the applicant will support the mission and values of the university; curriculum vitae; three letters of recommendation; and photocopies of transcripts to: Ms. Heather Craft Administrative Assistant College of Arts, Education, and Humanities DeSales University 2755 Station Avenue, Center Valley, PA 18034-9568. Electronic submissions should be emailed to Heather.Craft@desales.edu . Review of applications will begin immediately and continue until the position is filled."
     }
   },
   "rows": {
@@ -257,11 +261,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://www.desales.edu/about/employment#full-time-professor-of-practice-in-philosophy": {
+      "school_id": 1136,
+      "posting_url": "https://www.desales.edu/about/employment#full-time-professor-of-practice-in-philosophy",
+      "job_title_in_post": "Full-Time: Professor of Practice in Philosophy",
+      "position_type": "Lecturer",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Practice in Philosophy; historical",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1136,
   "status": "complete",
-  "updated_at": "2026-12-05T00:32:24+00:00",
-  "completed_at": "2026-12-05T00:32:24+00:00",
+  "updated_at": "2026-12-08T00:08:44+00:00",
+  "completed_at": "2026-12-08T00:08:44+00:00",
   "last_error": ""
 }

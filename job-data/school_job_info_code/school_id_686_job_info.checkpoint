@@ -129,6 +129,11 @@
       "title": "Custodial Team Lead",
       "description": "",
       "department": null
+    },
+    "https://fa-ewur-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/3222": {
+      "title": "Student Financial Services Specialist",
+      "description": "",
+      "department": null
     }
   },
   "rows": {
@@ -440,11 +445,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://fa-ewur-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/3222": {
+      "school_id": 686,
+      "posting_url": "https://fa-ewur-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/3222",
+      "job_title_in_post": "Student Financial Services Specialist",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 686,
   "status": "complete",
-  "updated_at": "2026-12-05T00:26:54+00:00",
-  "completed_at": "2026-12-05T00:26:54+00:00",
+  "updated_at": "2026-12-08T00:03:45+00:00",
+  "completed_at": "2026-12-08T00:03:45+00:00",
   "last_error": ""
 }

@@ -832,6 +832,16 @@
       "title": "Network Engineer I - IT Solutions",
       "description": "The Network Engineer is responsible for ensuring the stability and integrity of in-house voice, data, video, and wireless network services. In this role they will implement and support local area network (LAN) and wide area network (WAN) solutions across the university. The Network Engineer will also participate in the installation, monitoring, maintenance, support, and optimization of all network hardware, software, and communication links. As a member of the IT Solutions (ITS) team, the Network Engineer is expected to uphold the division’s mission to “empower an agile, digital university and elevate technology as a strategic institutional asset” and contribute positively to a collaborative, human-centered, innovative, accountable, transparent, and inclusive culture within ITS.",
       "department": null
+    },
+    "https://ewal.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13033": {
+      "title": "Business Systems Analyst I - IT Solutions",
+      "description": "The Business Systems Analyst I assists in the support, maintenance, and improvement of TWU’s enterprise business systems. This entry-level role partners with functional users and IT staff to understand processes, gather requirements, test system updates, and provide day-to-day end-user support. The position is designed for early-career professionals developing skills in systems analysis within a higher education environment.",
+      "department": null
+    },
+    "https://ewal.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13144": {
+      "title": "Manager of Community Relations - Jane Nelson Institute for Women's Leadership",
+      "description": "The Manager of Community Relations for the Jane Nelson Institute for Women’s Leadership (JNIWL) serves as a liaison between the Institute and external stakeholders, including corporate partners, government agencies, and community organizations. The Manager cultivates partnerships that secure resources and programmatic support, represents JNIWL in the community, and works with the JNIWL EDCO and Center directors to keep partnerships aligned with the Institute’s goals. The Manager helps elevate the EDCO and Center directors as recognized voices on women’s leadership by identifying speaking, media, and publication opportunities that extend their expertise to new audiences.",
+      "department": null
     }
   },
   "rows": {
@@ -2815,11 +2825,35 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://ewal.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13033": {
+      "school_id": 1382,
+      "posting_url": "https://ewal.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13033",
+      "job_title_in_post": "Business Systems Analyst I - IT Solutions",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://ewal.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13144": {
+      "school_id": 1382,
+      "posting_url": "https://ewal.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13144",
+      "job_title_in_post": "Manager of Community Relations - Jane Nelson Institute for Women's Leadership",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Institute for Women's Leadership",
+      "area_key_words": "Community Relations",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1382,
   "status": "complete",
-  "updated_at": "2026-12-05T00:34:40+00:00",
-  "completed_at": "2026-12-05T00:34:40+00:00",
+  "updated_at": "2026-12-08T00:10:25+00:00",
+  "completed_at": "2026-12-08T00:10:25+00:00",
   "last_error": ""
 }

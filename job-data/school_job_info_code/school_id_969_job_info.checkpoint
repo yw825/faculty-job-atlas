@@ -31,6 +31,14 @@
     "https://www.paycomonline.net/v4/ats/web.php/portal/0AFB6B93B59D609A2037FAB5547D9B02/jobs/35312": {
       "title": "Academic Advisor",
       "description": "Academic Advisor You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/0AFB6B93B59D609A2037FAB5547D9B02/jobs/35782": {
+      "title": "Executive Director of Registration and Financial Services",
+      "description": "Executive Director of Registration and Financial Services You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/0AFB6B93B59D609A2037FAB5547D9B02/jobs/35775": {
+      "title": "Dean for Dean, School for Business",
+      "description": "Dean for Dean, School for Business You need to enable JavaScript to run this app."
     }
   },
   "rows": {
@@ -129,11 +137,35 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/0AFB6B93B59D609A2037FAB5547D9B02/jobs/35782": {
+      "school_id": 969,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/0AFB6B93B59D609A2037FAB5547D9B02/jobs/35782",
+      "job_title_in_post": "Executive Director of Registration and Financial Services",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Registration and Financial Services",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/0AFB6B93B59D609A2037FAB5547D9B02/jobs/35775": {
+      "school_id": 969,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/0AFB6B93B59D609A2037FAB5547D9B02/jobs/35775",
+      "job_title_in_post": "Dean for Dean, School for Business",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "School for Business",
+      "area_key_words": "School for Business",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 969,
   "status": "complete",
-  "updated_at": "2026-12-05T00:32:41+00:00",
-  "completed_at": "2026-12-05T00:32:41+00:00",
+  "updated_at": "2026-12-08T00:11:29+00:00",
+  "completed_at": "2026-12-08T00:11:29+00:00",
   "last_error": ""
 }

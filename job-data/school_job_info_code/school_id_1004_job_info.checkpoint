@@ -154,6 +154,14 @@
     },
     "https://eodq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3944": {
       "error": "RuntimeError: posting not found (closed)"
+    },
+    "https://eodq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3960": {
+      "title": "Painter",
+      "description": "Category: Skilled Trades JobSchedule: Full time PrimaryLocation: Saratoga Springs, NY, United States Painter Monday - Friday 8am - 3:30pm with Saturday and Sunday off Skidmore College invites applications for the full-time position of Painter. Schedule: Monday-Friday, 8am-3:30pm Minimum Qualifications: Five years’ experience in the field of painting or verifiable previous experience to indicate the ability to perform the work is required. Must have knowledge of paints, their properties, covering ability, application, and surface preparation. Must possess the ability to mix paints. Must be able to repair various types of walls, and possess the knowledge and ability to patch and tape sheet rock and plaster walls to prepare them for painting. A Valid driver’s license with no serious convictions is required. WORKING CONDITIONS: Work inside and outside. Maybe exposed to hazards from use of electrical, electronic, mechanical, and power equipment, toxic chemicals and gases, etc. PHYSICAL REQUIREMENTS: Have the ability to perform repeated bending, squatting, stooping, pushing and pulling, and lifting heavy weights of at least 70 lbs. Perform prolonged standing and walking. Have the ability to climb ladders and scaffolding. Essential Functions: To perform the following daily functions for all dormitories, classrooms, offices, and other areas pertaining to the college using latex, oil base, polyurethane, rubber base paints, stains, and/or varnishes: Paints the exterior and interiors of all college related buildings and equipment; Varnishes doors and woodwork as assigned; Stains doors, trim, furniture, etc. as assigned; Tapes and spackles new wallboard and prepares surfaces for paint; Maintains an inventory of paints, stains, varnishes., brushes, rollers, and drop cloths needed to complete the assigned jobs; Protect and provide upkeep of tools and components needed to complete assigned task. Appropriate work attire is required. Maintains a safe and clean working environment daily. Maintains all Skidmore College owned equipment assigned to employees. Conforms to all federal, state, and local regulatory agencies with regard to codes and guidelines i.e.: EPA, OSHA, and Skidmore College mandated policies. Follow all departmental policies and procedures. Perform other duties as assigned by supervisor. Assist with other maintenance work as assigned. Must Join the International Union of Painters and Allied Trades District Council 9. Required documents needed to apply: On-line application Pay rate: $34.52 per hour Employment at Skidmore College is contingent upon an acceptable post-offer background check result. Equal Employment Opportunity Statement Skidmore College is committed to being an inclusive campus community and, as an Equal Opportunity Employer, does not discriminate in its hiring or employment practices on the basis of race, color, creed, religion, gender, age, national or ethnic origin, physical or mental disability, military or veteran status, marital status, sex, sexual orientation, gender identity or expression, genetic information, predisposition or carrier status, domestic violence victim status, familial status, dating violence, or stalking, or any other category protected by applicable federal, state or local laws. CREATIVE THOUGHT MATTERS. "
+    },
+    "https://eodq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3961": {
+      "title": "HVAC Technician",
+      "description": "Category: Skilled Trades JobSchedule: Full time PrimaryLocation: Saratoga Springs, NY, United States Monday - Friday 8am - 3:30pm with Saturday and Sunday Off Journey man HVAC position The HVAC Technician installs, maintains, inspects, and repairs, heating, ventilation, and air conditioning systems and equipment, troubleshoots current HVAC system issues, and performs preventative maintenance on HVAC systems to increase longevity. HVAC Technician conducts performance tests with specialized tools, diagnoses electrical and mechanical faults for HVAC systems, identifies maintenance risks on equipment, and communicates frequently to management, updating as to progress, concerns, and activities. This is a full-time, 12 months per year position. Schedule: Monday - Friday 8:30am - 3:30pm Qualifications: Must have HVAC experience Required documents needed to apply: On-line application Resume Pay: $42.34 per hour "
     }
   },
   "rows": {
@@ -614,11 +622,35 @@
     },
     "https://eodq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3944": {
       "error": "RuntimeError: posting not found (closed)"
+    },
+    "https://eodq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3960": {
+      "school_id": 1004,
+      "posting_url": "https://eodq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3960",
+      "job_title_in_post": "Painter",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://eodq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3961": {
+      "school_id": 1004,
+      "posting_url": "https://eodq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3961",
+      "job_title_in_post": "HVAC Technician",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1004,
   "status": "complete",
-  "updated_at": "2026-12-05T00:30:49+00:00",
-  "completed_at": "2026-12-05T00:30:49+00:00",
+  "updated_at": "2026-12-08T00:07:00+00:00",
+  "completed_at": "2026-12-08T00:07:00+00:00",
   "last_error": ""
 }

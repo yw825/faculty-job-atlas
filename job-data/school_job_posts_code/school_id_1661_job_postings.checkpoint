@@ -70,9 +70,9 @@
     "https://cwfront.ulb.ac.be/greffe/modules/vac/data/sources/pdf/prod/7085.pdf"
   ],
   "school_id": 1661,
-  "status": "complete",
-  "updated_at": "2026-12-04T23:44:15+00:00",
+  "status": "error",
+  "updated_at": "2026-12-07T23:22:47+00:00",
   "started_at": "2026-09-02T22:21:56+00:00",
   "completed_at": "2026-12-04T23:44:15+00:00",
-  "last_error": ""
+  "last_error": "RuntimeError: FETCH_FAILURE: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://www.ulb.be/fr/vacances-d-emplois-academiques-et-scientifiques/liste-complete-des-vacances-academiques-et-scientifiques\", waiting until \"domcontentloaded\"\n"
 }

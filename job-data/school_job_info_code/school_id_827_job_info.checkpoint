@@ -514,6 +514,21 @@
       "title": "Student Performing Arts (Various Artists)",
       "description": "Posted: 12/03/2026 Location: Minot Department: Fine & Performing Arts Student Performing Arts (Various Artists)",
       "department": "Fine & Performing Arts"
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960331&PostingSeq=1&SiteId=1": {
+      "title": "Access Services Assistant",
+      "description": "Posted: 12/07/2026 Location: Minot Department: Academic Support Center Access Services Assistant",
+      "department": "Academic Support Center"
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960329&PostingSeq=1&SiteId=1": {
+      "title": "Adjunct Faculty - Engineering Instuctor",
+      "description": "Posted: 12/07/2026 Location: Minot Department: Science Adjunct Faculty - Engineering Instuctor",
+      "department": "Science"
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960317&PostingSeq=1&SiteId=1": {
+      "title": "Campus Security Officer",
+      "description": "Posted: 12/07/2026 Location: Minot Department: Security Campus Security Officer",
+      "department": "Security"
     }
   },
   "rows": {
@@ -1751,11 +1766,47 @@
       "deadline_of_application": "",
       "posted_date": "12/03/2026",
       "position_start_date": ""
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960331&PostingSeq=1&SiteId=1": {
+      "school_id": 827,
+      "posting_url": "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960331&PostingSeq=1&SiteId=1",
+      "job_title_in_post": "Access Services Assistant",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Academic Support Center",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/07/2026",
+      "position_start_date": ""
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960329&PostingSeq=1&SiteId=1": {
+      "school_id": 827,
+      "posting_url": "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960329&PostingSeq=1&SiteId=1",
+      "job_title_in_post": "Adjunct Faculty - Engineering Instuctor",
+      "position_type": "Lecturer",
+      "job_term": "Part-time",
+      "department_or_school": "Science",
+      "area_key_words": "Engineering Instuctor",
+      "deadline_of_application": "",
+      "posted_date": "12/07/2026",
+      "position_start_date": ""
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960317&PostingSeq=1&SiteId=1": {
+      "school_id": 827,
+      "posting_url": "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960317&PostingSeq=1&SiteId=1",
+      "job_title_in_post": "Campus Security Officer",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Security",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/07/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 827,
   "status": "complete",
-  "updated_at": "2026-12-05T00:29:28+00:00",
-  "completed_at": "2026-12-05T00:29:28+00:00",
+  "updated_at": "2026-12-08T00:06:02+00:00",
+  "completed_at": "2026-12-08T00:06:02+00:00",
   "last_error": ""
 }

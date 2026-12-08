@@ -31,6 +31,10 @@
     "https://phx.us-west.paycomonline.net/v4/ats/web.php/portal/9458F32E9190B17D00CF93BCC3CDE534/jobs/5213": {
       "title": "Adjunct Faculty",
       "description": "Adjunct Faculty You need to enable JavaScript to run this app."
+    },
+    "https://phx.us-west.paycomonline.net/v4/ats/web.php/portal/9458F32E9190B17D00CF93BCC3CDE534/jobs/61514": {
+      "title": "Head Coach- Women's Soccer",
+      "description": "Head Coach- Women's Soccer You need to enable JavaScript to run this app."
     }
   },
   "rows": {
@@ -117,11 +121,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://phx.us-west.paycomonline.net/v4/ats/web.php/portal/9458F32E9190B17D00CF93BCC3CDE534/jobs/61514": {
+      "school_id": 193,
+      "posting_url": "https://phx.us-west.paycomonline.net/v4/ats/web.php/portal/9458F32E9190B17D00CF93BCC3CDE534/jobs/61514",
+      "job_title_in_post": "Head Coach- Women's Soccer",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 193,
   "status": "complete",
-  "updated_at": "2026-12-05T00:16:08+00:00",
+  "updated_at": "2026-12-07T23:55:20+00:00",
   "last_error": "",
-  "completed_at": "2026-12-05T00:16:08+00:00"
+  "completed_at": "2026-12-07T23:55:20+00:00"
 }

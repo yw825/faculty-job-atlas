@@ -31,8 +31,9 @@
   ],
   "school_id": 307,
   "status": "complete",
-  "updated_at": "2026-12-04T23:15:58+00:00",
+  "updated_at": "2026-12-07T22:53:38+00:00",
   "started_at": "2026-09-08T01:32:47+00:00",
-  "completed_at": "2026-12-04T23:15:58+00:00",
-  "last_error": ""
+  "completed_at": "2026-12-07T22:53:38+00:00",
+  "last_error": "",
+  "last_warning": "2026-12-07T22:53:38+00:00: board returned 0 links vs 28 before; old set kept"
 }

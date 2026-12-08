@@ -969,6 +969,31 @@
       "title": "Student Life Specialist",
       "description": "Posted: 12/04/2026 Location: UWG Recruiting Location Department: Student Involvement Student Life Specialist",
       "department": "Student Involvement"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306692&PostingSeq=1&SiteId=54000": {
+      "title": "Federal Work Study - Office of Education Abroad Student Assistant",
+      "description": "Posted: 12/07/2026 Location: UWG Recruiting Location Department: Office of Education Abroad Federal Work Study - Office of Education Abroad Student Assistant",
+      "department": "Office of Education Abroad"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306595&PostingSeq=1&SiteId=54000": {
+      "title": "PT Pharmacy Tech - 10 month",
+      "description": "Posted: 12/07/2026 Location: UWG Recruiting Location PT Pharmacy Tech - 10 month",
+      "department": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306694&PostingSeq=1&SiteId=54000": {
+      "title": "Student Assistant - International Student & Admission Programs",
+      "description": "Posted: 12/07/2026 Location: UWG Recruiting Location Department: Intern'l Stdnt Admiss & Prgms Student Assistant - International Student & Admission Programs",
+      "department": "Intern'l Stdnt Admiss & Prgms"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306617&PostingSeq=1&SiteId=54000": {
+      "title": "Student Assistant - Resident Assistant: Fall '27 - Spring '28",
+      "description": "Posted: 12/07/2026 Location: UWG Recruiting Location Department: Center Pointe Suites-Debt Serv Student Assistant - Resident Assistant: Fall '27 - Spring '28",
+      "department": "Center Pointe Suites-Debt Serv"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=301125&PostingSeq=1&SiteId=54000": {
+      "title": "Student Assistant - University Recreation West Georgia Outdoors Assistant",
+      "description": "Posted: 07/16/2026 Location: UWG Recruiting Location Department: UREC Administration E&G Student Assistant - University Recreation West Georgia Outdoors Assistant",
+      "department": "UREC Administration E&G"
     }
   },
   "rows": {
@@ -3299,11 +3324,71 @@
       "deadline_of_application": "",
       "posted_date": "12/04/2026",
       "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306692&PostingSeq=1&SiteId=54000": {
+      "school_id": 285,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306692&PostingSeq=1&SiteId=54000",
+      "job_title_in_post": "Federal Work Study - Office of Education Abroad Student Assistant",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Office of Education Abroad",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/07/2026",
+      "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306595&PostingSeq=1&SiteId=54000": {
+      "school_id": 285,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306595&PostingSeq=1&SiteId=54000",
+      "job_title_in_post": "PT Pharmacy Tech - 10 month",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/07/2026",
+      "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306694&PostingSeq=1&SiteId=54000": {
+      "school_id": 285,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306694&PostingSeq=1&SiteId=54000",
+      "job_title_in_post": "Student Assistant - International Student & Admission Programs",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Intern'l Stdnt Admiss & Prgms",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/07/2026",
+      "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306617&PostingSeq=1&SiteId=54000": {
+      "school_id": 285,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306617&PostingSeq=1&SiteId=54000",
+      "job_title_in_post": "Student Assistant - Resident Assistant: Fall '27 - Spring '28",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Center Pointe Suites-Debt Serv",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/07/2026",
+      "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=301125&PostingSeq=1&SiteId=54000": {
+      "school_id": 285,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=301125&PostingSeq=1&SiteId=54000",
+      "job_title_in_post": "Student Assistant - University Recreation West Georgia Outdoors Assistant",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "UREC Administration E&G",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "07/16/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 285,
   "status": "complete",
-  "updated_at": "2026-12-05T00:18:27+00:00",
+  "updated_at": "2026-12-07T23:57:51+00:00",
   "last_error": "",
-  "completed_at": "2026-12-05T00:18:27+00:00"
+  "completed_at": "2026-12-07T23:57:51+00:00"
 }

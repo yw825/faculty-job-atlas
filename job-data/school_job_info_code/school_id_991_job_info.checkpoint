@@ -103,6 +103,18 @@
     "https://mville.exacthire.com/job/213222": {
       "title": "Clinical Assistant Professor: Full Time Faculty, Pre-Licensure Nursing",
       "description": "Clinical Assistant Professor: Full Time Faculty, Pre-Licensure Nursing, Job In Manhattanville University At Purchase, NY"
+    },
+    "https://mville.exacthire.com/job/213164": {
+      "title": "Associate Director of Data Management",
+      "description": "Associate Director of Data Management, Job In Manhattanville University At Purchase, NY"
+    },
+    "https://mville.exacthire.com/job/213038": {
+      "title": "Clinical Coordinator, Family Nurse Practitioner Program",
+      "description": "Clinical Coordinator, Family Nurse Practitioner Program, Job In Manhattanville University At Purchase, NY"
+    },
+    "https://mville.exacthire.com/job/213031": {
+      "title": "Head Coach, Men’s and Women’s Tennis",
+      "description": "Head Coach, Men’s and Women’s Tennis, Job In Manhattanville University At Purchase, NY"
     }
   },
   "rows": {
@@ -417,11 +429,47 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://mville.exacthire.com/job/213164": {
+      "school_id": 991,
+      "posting_url": "https://mville.exacthire.com/job/213164",
+      "job_title_in_post": "Associate Director of Data Management",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Data Management",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://mville.exacthire.com/job/213038": {
+      "school_id": 991,
+      "posting_url": "https://mville.exacthire.com/job/213038",
+      "job_title_in_post": "Clinical Coordinator, Family Nurse Practitioner Program",
+      "position_type": "Lecturer",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://mville.exacthire.com/job/213031": {
+      "school_id": 991,
+      "posting_url": "https://mville.exacthire.com/job/213031",
+      "job_title_in_post": "Head Coach, Men’s and Women’s Tennis",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 991,
   "status": "complete",
-  "updated_at": "2026-12-05T00:33:26+00:00",
-  "completed_at": "2026-12-05T00:33:26+00:00",
+  "updated_at": "2026-12-08T00:10:13+00:00",
+  "completed_at": "2026-12-08T00:10:13+00:00",
   "last_error": ""
 }

@@ -155,6 +155,10 @@
     "https://careers.sutd.edu.sg/job/Singapore-Senior-Research-Assistant-138682/62084844/": {
       "title": "Senior Research Assistant",
       "description": "Senior Research Assistant Job Details | SUTD Skip to main content Home Page Corporate Site Jobs by Category Faculty Jobs Researchers Jobs Admin Jobs Search by Keyword Clear Home Page Corporate Site Jobs by Category Faculty Jobs Researchers Jobs Admin Jobs View profile Employee Login Search by Keyword Show More Options Loading... Department All Employee Category All Clear Select how often (in days) to receive an alert: Create Alert × Select how often (in days) to receive an alert: Apply now » Senior Research Assistant Job Req ID: 2649 Employee Category: Research Department: Aviation Studies Institute The Aviation Studies Institute in the Singapore University of Technology and Design is established jointly with the Civil Aviation Authority of Singapore. We are dedicated to addressing the needs of aviation stakeholders to advance the development of aviation in the Asia-Pacific region. The Aviation Studies Institute is now accepting applications for research assistants in data science - operations research with application to air transportation. The successful candidate will join an active group of Principal Investigators to work on developing and analysing models that evaluate the impact of policy prescriptions in airport systems and air-traffic management (ATM). An ideal candidate will have a degree with expertise in one (or) more of the following areas: Operations Research, with familiarity in optimisation; Computer Science, with a familiarity in design and analysis of algorithms; Data analytics, with familiarity in predictive and econometric models; Simulation and data visualization; Software and Tools Development. Familiarity with programming/scripting is essential (R, Python, or other). With SUTD located next to the one of the best airports in the world and a stimulating aviation ecosystem, there will be plenty of opportunities to work closely with industry experts to tackle the challenges in ATM modernization and efficient airspace operation. Interested candidates should forward their CV to Professor Rakesh Nagi ( rakesh_nagi@sutd.edu.sg ) and Assistant Professor Nuno Ribeiro (nuno_ribeiro@sutd.edu.sg). Review of applications will begin immediately, and the positions will remain open until filled. Apply now » Find similar jobs: Researchers Jobs About Student Development Campus Life Admissions Education Opens in a new tab. Opens in a new tab. Opens in a new tab. Opens in a new tab. Copyright © 2022 Singapore University of Technology and Design (SUTD). All Rights Reserved."
+    },
+    "https://careers.sutd.edu.sg/job/Singapore-Senior-Research-Assistant-138682/62149144/": {
+      "title": "Senior Research Assistant",
+      "description": "Senior Research Assistant Job Details | SUTD Skip to main content Home Page Corporate Site Jobs by Category Faculty Jobs Researchers Jobs Admin Jobs Search by Keyword Clear Home Page Corporate Site Jobs by Category Faculty Jobs Researchers Jobs Admin Jobs View profile Employee Login Search by Keyword Show More Options Loading... Department All Employee Category All Clear Select how often (in days) to receive an alert: Create Alert × Select how often (in days) to receive an alert: Apply now » Senior Research Assistant Job Req ID: 2578 Employee Category: Research Department: EPD Pillar Role Overview We are seeking a Research Assistant / Senior Research Assistant where in the role spans software development, applied AI/machine learning, robot autonomy and systems integration — developing algorithms and deploying them on physical robot platforms in laboratory and real-world settings. Key Responsibilities • Software development — design, develop and maintain robot software in Python and C++ within ROS / ROS 2, including simulation environments, data pipelines and supporting tools. • AI and machine learning — implement, train and evaluate models for perception and decision making; apply deep, reinforcement and imitation learning, and support sim-to-real transfer onto hardware. • Robot autonomy — develop and tune localisation, mapping (SLAM), path and coverage planning, motion control and obstacle avoidance for operation in dynamic environments. • Systems integration — integrate sensors, actuators, embedded controllers and compute units into complete robot systems; bring up, calibrate and troubleshoot hardware. • Testing and deployment — plan and run laboratory experiments and field trials at deployment sites, including commissioning, on-site debugging and analysis of trial data. • Research output — contribute to technical reports, milestone deliverables, demonstrations and publications; maintain documentation and comply with institutional safety and research integrity requirements. Requirements Essential • Bachelor’s degree in Engineering, Computer Science, Electrical / Electronics Engineering, Mechatronics, Robotics or a related discipline. • Strong programming ability in Python and/or C++; working knowledge of ROS / ROS 2 and core robotics concepts. • Familiarity with machine learning fundamentals and a modern deep learning framework (e.g. PyTorch, TensorFlow). • Competence with Linux, Git and standard development tooling; hands-on aptitude with robot hardware and sensors. • Good written and spoken English; willingness to conduct trials at off-campus deployment sites. Desirable • Experience with mobile or service robot autonomy stacks, computer vision, sensor fusion, or simulators such as Gazebo or Isaac Sim. • Exposure to embedded and edge compute platforms (e.g. NVIDIA Jetson), Docker, or full-stack development. • Publications, open-source contributions, or prior research laboratory and field deployment experience. Apply now » Find similar jobs: Researchers Jobs About Student Development Campus Life Admissions Education Opens in a new tab. Opens in a new tab. Opens in a new tab. Opens in a new tab. Copyright © 2022 Singapore University of Technology and Design (SUTD). All Rights Reserved."
     }
   },
   "rows": {
@@ -625,11 +629,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://careers.sutd.edu.sg/job/Singapore-Senior-Research-Assistant-138682/62149144/": {
+      "school_id": 1862,
+      "posting_url": "https://careers.sutd.edu.sg/job/Singapore-Senior-Research-Assistant-138682/62149144/",
+      "job_title_in_post": "Senior Research Assistant",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1862,
   "status": "complete",
-  "updated_at": "2026-12-05T01:25:22+00:00",
-  "completed_at": "2026-12-05T01:25:22+00:00",
+  "updated_at": "2026-12-08T01:08:51+00:00",
+  "completed_at": "2026-12-08T01:08:51+00:00",
   "last_error": ""
 }

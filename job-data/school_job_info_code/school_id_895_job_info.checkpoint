@@ -331,6 +331,10 @@
     "https://www.paycomonline.net/v4/ats/web.php/portal/2881FFE43C19E2921F626A9C2B366153/jobs/244411": {
       "title": "Set-Up Crew/Operations Custodian",
       "description": "Set-Up Crew/Operations Custodian You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/2881FFE43C19E2921F626A9C2B366153/jobs/244930": {
+      "title": "Customer Service Technician",
+      "description": "Customer Service Technician You need to enable JavaScript to run this app."
     }
   },
   "rows": {
@@ -1325,11 +1329,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/2881FFE43C19E2921F626A9C2B366153/jobs/244930": {
+      "school_id": 895,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/2881FFE43C19E2921F626A9C2B366153/jobs/244930",
+      "job_title_in_post": "Customer Service Technician",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 895,
   "status": "complete",
-  "updated_at": "2026-12-05T00:31:47+00:00",
-  "completed_at": "2026-12-05T00:31:47+00:00",
+  "updated_at": "2026-12-08T00:10:34+00:00",
+  "completed_at": "2026-12-08T00:10:34+00:00",
   "last_error": ""
 }

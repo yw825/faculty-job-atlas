@@ -439,6 +439,21 @@
       "title": "Research Fellow (Mental Health Evidence and Policy) - Psychology - 108441 - Grade 7",
       "description": "Join the Institute for Mental Health to support high-profile international mental health research through evidence synthesis, stakeholder engagement and impact activity. Analyse findings, contribute to bids and funding, and help translate research into policy and practice.\n\n\nPosting closes: 2026-12-16",
       "department": null
+    },
+    "https://edzz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/10465": {
+      "title": "Research Fellow (Responsive Materials) - Metallurgy and Materials, Engineering and Physical Sciences - 105420 - Grade 7",
+      "description": "Research group seeking innovative materials scientist to develop compact, robust, high-performance stimuli-responsive actuating materials for micro-scale devices and robots, through materials discovery, characterisation, modelling and system integration.\n\nPosting closes: 2027-01-03",
+      "department": null
+    },
+    "https://edzz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/10466": {
+      "title": "Assistant Professor in Medical Engineering - Mechanical Engineering, Engineering, Engineering and Physical Sciences - 102119 - Grade 8",
+      "description": "Research-active academic sought to join Mechanical Engineering. Expertise in medical engineering, especially orthopaedic/MSK engineering, and/or sensors, microfabrication, cancer engineering, engineering biology or smart materials desirable. Strong computational and experimental skills welcome.\n\nPosting closes: 2027-01-17",
+      "department": null
+    },
+    "https://edzz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/10499": {
+      "title": "Assistant Professor (Grade 8) or Associate Professor (Grade 9) in Sport Business - School of Sport, Exercise and Rehabilitation Sciences, College of Life and Environmental Sciences - 108438",
+      "description": "Join a globally recognised School and contribute to Sport Business through teaching, supervision, research, knowledge exchange, enterprise and partnership development. Applications are welcomed for Assistant Professor (Grade 8) or Associate Professor (Grade 9) appointment.\n\nPosting closes: 2027-01-11",
+      "department": null
     }
   },
   "rows": {
@@ -1484,11 +1499,47 @@
       "deadline_of_application": "2026-12-16",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://edzz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/10465": {
+      "school_id": 1763,
+      "posting_url": "https://edzz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/10465",
+      "job_title_in_post": "Research Fellow (Responsive Materials) - Metallurgy and Materials, Engineering and Physical Sciences - 105420 - Grade 7",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Grade 7",
+      "deadline_of_application": "2027-01-03",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://edzz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/10466": {
+      "school_id": 1763,
+      "posting_url": "https://edzz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/10466",
+      "job_title_in_post": "Assistant Professor in Medical Engineering - Mechanical Engineering, Engineering, Engineering and Physical Sciences - 102119 - Grade 8",
+      "position_type": "Assistant_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Medical Engineering",
+      "deadline_of_application": "2027-01-17",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://edzz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/10499": {
+      "school_id": 1763,
+      "posting_url": "https://edzz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/10499",
+      "job_title_in_post": "Assistant Professor (Grade 8) or Associate Professor (Grade 9) in Sport Business - School of Sport, Exercise and Rehabilitation Sciences, College of Life and Environmental Sciences - 108438",
+      "position_type": "Assistant_Professor; Associate_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "College of Life and Environmental Sciences",
+      "area_key_words": "Sport Business",
+      "deadline_of_application": "2027-01-11",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1763,
   "status": "complete",
-  "updated_at": "2026-12-05T01:28:07+00:00",
-  "completed_at": "2026-12-05T01:28:07+00:00",
+  "updated_at": "2026-12-08T01:12:04+00:00",
+  "completed_at": "2026-12-08T01:12:04+00:00",
   "last_error": ""
 }

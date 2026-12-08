@@ -642,6 +642,11 @@
       "title": "Maintenance Mechanic 2 (Relief Operator)",
       "description": "Posted: 12/03/2026 Location: Ellensburg, WA Department: Boiler House Ops Maintenance Mechanic 2 (Relief Operator)",
       "department": "Boiler House Ops"
+    },
+    "https://cwuhrprdcg.peoplesoft.cwu.edu/psc/careers/EMPLOYEE/CAREERS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=7659&PostingSeq=1&SiteId=1": {
+      "title": "Director of Finance",
+      "description": "Posted: 12/04/2026 Location: Ellensburg, WA Department: Finance & Business Auxiliaries Director of Finance",
+      "department": "Finance & Business Auxiliaries"
     }
   },
   "rows": {
@@ -2183,11 +2188,23 @@
       "deadline_of_application": "",
       "posted_date": "12/03/2026",
       "position_start_date": ""
+    },
+    "https://cwuhrprdcg.peoplesoft.cwu.edu/psc/careers/EMPLOYEE/CAREERS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=7659&PostingSeq=1&SiteId=1": {
+      "school_id": 1512,
+      "posting_url": "https://cwuhrprdcg.peoplesoft.cwu.edu/psc/careers/EMPLOYEE/CAREERS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=7659&PostingSeq=1&SiteId=1",
+      "job_title_in_post": "Director of Finance",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Finance & Business Auxiliaries",
+      "area_key_words": "Finance",
+      "deadline_of_application": "",
+      "posted_date": "12/04/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 1512,
   "status": "complete",
-  "updated_at": "2026-12-05T00:36:37+00:00",
-  "completed_at": "2026-12-05T00:36:37+00:00",
+  "updated_at": "2026-12-08T00:16:00+00:00",
+  "completed_at": "2026-12-08T00:16:00+00:00",
   "last_error": ""
 }

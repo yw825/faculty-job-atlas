@@ -87,6 +87,14 @@
     "https://www.paycomonline.net/v4/ats/web.php/portal/1064DAE0FBE4FE97CBC8BAA9499D8EE7/jobs/359861": {
       "title": "Human Resources Manager",
       "description": "Human Resources Manager You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/1064DAE0FBE4FE97CBC8BAA9499D8EE7/jobs/360425": {
+      "title": "Security Officer",
+      "description": "Security Officer You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/1064DAE0FBE4FE97CBC8BAA9499D8EE7/jobs/360414": {
+      "title": "Assistant Coach, Volleyball",
+      "description": "Assistant Coach, Volleyball You need to enable JavaScript to run this app."
     }
   },
   "rows": {
@@ -353,11 +361,35 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/1064DAE0FBE4FE97CBC8BAA9499D8EE7/jobs/360425": {
+      "school_id": 1342,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/1064DAE0FBE4FE97CBC8BAA9499D8EE7/jobs/360425",
+      "job_title_in_post": "Security Officer",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/1064DAE0FBE4FE97CBC8BAA9499D8EE7/jobs/360414": {
+      "school_id": 1342,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/1064DAE0FBE4FE97CBC8BAA9499D8EE7/jobs/360414",
+      "job_title_in_post": "Assistant Coach, Volleyball",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1342,
   "status": "complete",
-  "updated_at": "2026-12-05T00:34:00+00:00",
-  "completed_at": "2026-12-05T00:34:00+00:00",
+  "updated_at": "2026-12-08T00:09:58+00:00",
+  "completed_at": "2026-12-08T00:09:58+00:00",
   "last_error": ""
 }

@@ -214,6 +214,11 @@
       "title": "Maintenance Technician",
       "description": "Pittsburg State University is accepting applications for a Maintenance Technician. The primary function of the Maintenance Technician is to manage general repairs and other maintenance needs for Housing & Residence Life buildings, equipment and other property and may perform lead worker duties over temporary staff including students. ",
       "department": null
+    },
+    "https://ebyf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/235": {
+      "title": "Maintenance Technician - Environmental",
+      "description": "Pittsburg State University is accepting applications for a Maintenance Technician - Environmental. The primary function of the Maintenance Technician - Environmental is to manage general repairs and other maintenance needs for Housing & Residence Life buildings, equipment and other property and may perform lead worker duties over temporary staff including students. ",
+      "department": null
     }
   },
   "rows": {
@@ -732,11 +737,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://ebyf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/235": {
+      "school_id": 475,
+      "posting_url": "https://ebyf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/235",
+      "job_title_in_post": "Maintenance Technician - Environmental",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 475,
   "status": "complete",
-  "updated_at": "2026-12-05T00:24:06+00:00",
-  "completed_at": "2026-12-05T00:24:06+00:00",
+  "updated_at": "2026-12-08T00:01:10+00:00",
+  "completed_at": "2026-12-08T00:01:10+00:00",
   "last_error": ""
 }

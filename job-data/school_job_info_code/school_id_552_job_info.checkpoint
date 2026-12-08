@@ -27,6 +27,10 @@
     "https://www.paycomonline.net/v4/ats/web.php/portal/7F62F973967E3D294C41E0195794FEAC/jobs/494051": {
       "title": "Head Football Coach",
       "description": "Head Football Coach You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/7F62F973967E3D294C41E0195794FEAC/jobs/497920": {
+      "title": "Provost and Vice President of Academic Affairs",
+      "description": "Provost and Vice President of Academic Affairs You need to enable JavaScript to run this app."
     }
   },
   "rows": {
@@ -113,11 +117,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/7F62F973967E3D294C41E0195794FEAC/jobs/497920": {
+      "school_id": 552,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/7F62F973967E3D294C41E0195794FEAC/jobs/497920",
+      "job_title_in_post": "Provost and Vice President of Academic Affairs",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Academic Affairs",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 552,
   "status": "complete",
-  "updated_at": "2026-12-05T00:25:43+00:00",
-  "completed_at": "2026-12-05T00:25:43+00:00",
+  "updated_at": "2026-12-08T00:03:05+00:00",
+  "completed_at": "2026-12-08T00:03:05+00:00",
   "last_error": ""
 }

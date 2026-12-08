@@ -1189,6 +1189,21 @@
       "title": "PhD Position in Reinforcement Learning and Online Planning for Healthcare Logistics",
       "description": "SDU Metaverse Lab, part of Maersk McKinney Moller Institute, University of Southern Denmark (SDU), invites applications for a 3-year PhD position within serious games and immersive simulation for healthcare and robotics. Funded by the Novo Nordisk Foundation, the positions are available from April 1, 2027, and the specific start date will be agreed upon with the successful candidate. \n\nThe application deadline is January 5, 2027, at 11:59 PM/23:59 (CET/CEST) ",
       "department": null
+    },
+    "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4534": {
+      "title": "Religionsstudier søger en studiementor",
+      "description": "Religionsstudier søger en studiementor fra 15. januar 2027 eller snarest derefter. Alle studerende på uddannelsen kan søge.",
+      "department": null
+    },
+    "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4537": {
+      "title": "Postdoc: Defining the critical formulation components for compounds suited for long acting injectables to treat tuberculosis at SDU in Odense",
+      "description": "",
+      "department": null
+    },
+    "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4541": {
+      "title": "Servicemedarbejder til Campus Kollegiet",
+      "description": "",
+      "department": null
     }
   },
   "rows": {
@@ -4024,11 +4039,47 @@
       "deadline_of_application": "January 5, 2027",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4534": {
+      "school_id": 1892,
+      "posting_url": "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4534",
+      "job_title_in_post": "Religionsstudier søger en studiementor",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4537": {
+      "school_id": 1892,
+      "posting_url": "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4537",
+      "job_title_in_post": "Postdoc: Defining the critical formulation components for compounds suited for long acting injectables to treat tuberculosis at SDU in Odense",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Odense",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4541": {
+      "school_id": 1892,
+      "posting_url": "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4541",
+      "job_title_in_post": "Servicemedarbejder til Campus Kollegiet",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1892,
   "status": "complete",
-  "updated_at": "2026-12-05T00:49:21+00:00",
-  "completed_at": "2026-12-05T00:49:21+00:00",
+  "updated_at": "2026-12-08T00:31:10+00:00",
+  "completed_at": "2026-12-08T00:31:10+00:00",
   "last_error": ""
 }
