@@ -899,6 +899,16 @@
       "title": "Administrative Assistant III",
       "description": "Posted: 12/08/2026 Location: Tyler, TX Department: Marketing and Communications Administrative Assistant III",
       "department": "Marketing and Communications"
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16993&PostingSeq=1&SiteId=12": {
+      "title": "Manager, School of Medicine Faculty Affairs",
+      "description": "Posted: 12/09/2026 Location: Tyler, TX Department: SOM Faculty Affairs Manager, School of Medicine Faculty Affairs",
+      "department": "SOM Faculty Affairs"
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16989&PostingSeq=1&SiteId=12": {
+      "title": "Director of Academic Intervention",
+      "description": "Posted: 12/08/2026 Location: Tyler, TX Department: University Academy Director of Academic Intervention",
+      "department": "University Academy"
     }
   },
   "rows": {
@@ -3050,11 +3060,35 @@
       "deadline_of_application": "",
       "posted_date": "12/08/2026",
       "position_start_date": ""
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16993&PostingSeq=1&SiteId=12": {
+      "school_id": 1437,
+      "posting_url": "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16993&PostingSeq=1&SiteId=12",
+      "job_title_in_post": "Manager, School of Medicine Faculty Affairs",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "SOM Faculty Affairs",
+      "area_key_words": "Medicine Faculty Affairs",
+      "deadline_of_application": "",
+      "posted_date": "12/09/2026",
+      "position_start_date": ""
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16989&PostingSeq=1&SiteId=12": {
+      "school_id": 1437,
+      "posting_url": "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16989&PostingSeq=1&SiteId=12",
+      "job_title_in_post": "Director of Academic Intervention",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "University Academy",
+      "area_key_words": "Academic Intervention",
+      "deadline_of_application": "",
+      "posted_date": "12/08/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 1437,
   "status": "complete",
-  "updated_at": "2026-12-08T22:37:18+00:00",
-  "completed_at": "2026-12-08T22:37:18+00:00",
+  "updated_at": "2026-12-09T20:31:51+00:00",
+  "completed_at": "2026-12-09T20:31:51+00:00",
   "last_error": ""
 }

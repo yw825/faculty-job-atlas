@@ -267,6 +267,10 @@
     "https://apply.interfolio.com/190910": {
       "title": "SMU 26-27 - #6580 Open Rank Professor of Teaching & Learning",
       "description": "Department: Southern Methodist University: Simmons School of Education and Human Development Location: Dallas Posted: Dec 01, 2026 Please complete. Please complete. Please complete."
+    },
+    "https://apply.interfolio.com/198801": {
+      "title": "SMU 26-27 Lecturer/Senior Lecturer Position in the Department of Biological Sciences",
+      "description": "Department: Southern Methodist University: Dedman College of Humanities and Sciences Location: Dedman College of Humanities and Sciences Posted: Dec 09, 2026 Deadline: Jan 17, 2027 SOUTHERN METHODIST UNIVERSITY , Dedman College, Dallas TX. The Department of Biological Sciences seeks a non-tenure track lecturer to assist with courses at various undergraduate levels, including Introductory Biology I (molecules, cells and genetics), the first introductory-level course for majors and non-majors. Additional teaching will be in the area of the candidate's expertise and would include upper-level lab courses. Position begins Fall semester 2027. A competitive salary will be offered. Applicants must have a Ph.D. Preference will be given to individuals with expertise in molecular genetics, genomics, immunology, or developmental biology, and to those with recent research and teaching experience in the Biological Sciences. Because this is a teaching intensive position, applicants must enjoy working with undergraduate students. Candidates should forward a curriculum vitae, a brief statement of teaching philosophy, and three letters of recommendation to https://apply.interfolio.com/198801. To ensure full consideration for the position, the application must be submitted by January 17, 2027, but the committee will continue to accept applications until the position is filled. The committee will notify applicants of its employment decision after the position is filled."
     }
   },
   "rows": {
@@ -1073,11 +1077,23 @@
       "deadline_of_application": "",
       "posted_date": "Dec 01, 2026",
       "position_start_date": ""
+    },
+    "https://apply.interfolio.com/198801": {
+      "school_id": 1380,
+      "posting_url": "https://apply.interfolio.com/198801",
+      "job_title_in_post": "SMU 26-27 Lecturer/Senior Lecturer Position in the Department of Biological Sciences",
+      "position_type": "Lecturer",
+      "job_term": "Full-time",
+      "department_or_school": "Department of Biological Sciences",
+      "area_key_words": "Biological Sciences; developmental biology; molecular genetics",
+      "deadline_of_application": "Jan 17, 2027",
+      "posted_date": "Dec 09, 2026",
+      "position_start_date": ""
     }
   },
   "school_id": 1380,
   "status": "complete",
-  "updated_at": "2026-12-08T22:43:42+00:00",
-  "completed_at": "2026-12-08T22:43:42+00:00",
+  "updated_at": "2026-12-09T20:31:26+00:00",
+  "completed_at": "2026-12-09T20:31:26+00:00",
   "last_error": ""
 }

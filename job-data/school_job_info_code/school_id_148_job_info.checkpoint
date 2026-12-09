@@ -211,6 +211,14 @@
     "https://wd1.myworkdaysite.com/recruiting/scu/scu/job/Santa-Clara-CA/Quarterly-Lecturer---Musical-Director-Vocal-Coach-Rehearsal-Accompanist_R8208": {
       "title": "Quarterly Lecturer - Musical Director/Vocal Coach/Rehearsal Accompanist",
       "description": ""
+    },
+    "https://wd1.myworkdaysite.com/recruiting/scu/scu/job/Santa-Clara-CA/Assistant-Professor-in-Marketing_R8440": {
+      "title": "Assistant Professor in Marketing",
+      "description": ""
+    },
+    "https://wd1.myworkdaysite.com/recruiting/scu/scu/job/Santa-Clara-CA/Assistant-Teaching-Professor-of-Mechanical-Engineering_R8438": {
+      "title": "Assistant Teaching Professor of Mechanical Engineering",
+      "description": ""
     }
   },
   "rows": {
@@ -849,11 +857,35 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://wd1.myworkdaysite.com/recruiting/scu/scu/job/Santa-Clara-CA/Assistant-Professor-in-Marketing_R8440": {
+      "school_id": 148,
+      "posting_url": "https://wd1.myworkdaysite.com/recruiting/scu/scu/job/Santa-Clara-CA/Assistant-Professor-in-Marketing_R8440",
+      "job_title_in_post": "Assistant Professor in Marketing",
+      "position_type": "Assistant_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Marketing",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://wd1.myworkdaysite.com/recruiting/scu/scu/job/Santa-Clara-CA/Assistant-Teaching-Professor-of-Mechanical-Engineering_R8438": {
+      "school_id": 148,
+      "posting_url": "https://wd1.myworkdaysite.com/recruiting/scu/scu/job/Santa-Clara-CA/Assistant-Teaching-Professor-of-Mechanical-Engineering_R8438",
+      "job_title_in_post": "Assistant Teaching Professor of Mechanical Engineering",
+      "position_type": "Lecturer",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Mechanical Engineering",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 148,
   "status": "complete",
-  "updated_at": "2026-12-08T20:25:50+00:00",
-  "completed_at": "2026-12-08T20:25:50+00:00",
+  "updated_at": "2026-12-09T20:11:28+00:00",
+  "completed_at": "2026-12-09T20:11:28+00:00",
   "last_error": ""
 }

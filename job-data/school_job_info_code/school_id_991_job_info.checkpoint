@@ -115,6 +115,18 @@
     "https://mville.exacthire.com/job/213031": {
       "title": "Head Coach, Men’s and Women’s Tennis",
       "description": "Head Coach, Men’s and Women’s Tennis, Job In Manhattanville University At Purchase, NY"
+    },
+    "https://mville.exacthire.com/job/213368": {
+      "title": "Advancement Events Coordinator, Part Time",
+      "description": "Advancement Events Coordinator, Part Time, Job In Manhattanville University At Purchase, NY"
+    },
+    "https://mville.exacthire.com/job/213354": {
+      "title": "Associate Director of Stewardship",
+      "description": "Associate Director of Stewardship, Job In Manhattanville University At Purchase, NY"
+    },
+    "https://mville.exacthire.com/job/213363": {
+      "title": "Executive Director of Advancement Services",
+      "description": "Executive Director of Advancement Services, Job In Manhattanville University At Purchase, NY"
     }
   },
   "rows": {
@@ -465,11 +477,47 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://mville.exacthire.com/job/213368": {
+      "school_id": 991,
+      "posting_url": "https://mville.exacthire.com/job/213368",
+      "job_title_in_post": "Advancement Events Coordinator, Part Time",
+      "position_type": "Lecturer",
+      "job_term": "Part-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://mville.exacthire.com/job/213354": {
+      "school_id": 991,
+      "posting_url": "https://mville.exacthire.com/job/213354",
+      "job_title_in_post": "Associate Director of Stewardship",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Stewardship",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://mville.exacthire.com/job/213363": {
+      "school_id": 991,
+      "posting_url": "https://mville.exacthire.com/job/213363",
+      "job_title_in_post": "Executive Director of Advancement Services",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Advancement Services",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 991,
   "status": "complete",
-  "updated_at": "2026-12-08T22:05:09+00:00",
-  "completed_at": "2026-12-08T22:05:09+00:00",
+  "updated_at": "2026-12-09T20:29:27+00:00",
+  "completed_at": "2026-12-09T20:29:27+00:00",
   "last_error": ""
 }

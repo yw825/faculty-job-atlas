@@ -248,7 +248,7 @@
       "error": "RuntimeError: interfolio position has no name (closed?)"
     },
     "https://apply.interfolio.com/190614": {
-      "error": "RuntimeError: interfolio position api status=None"
+      "error": "RuntimeError: interfolio position has no name (closed?)"
     },
     "https://apply.interfolio.com/196707": {
       "title": "Post Doctoral Fellow",
@@ -329,6 +329,10 @@
     "https://apply.interfolio.com/198365": {
       "title": "Postdoctoral Fellow in Maize Stalk Lodging - Department of Genetics and Biochemistry",
       "description": "Department: Clemson University: College of Science: Genetics & Biochemistry Location: AG BIOTECH/BIOSYSTEMS RESEARCH COMPLEX / BRC (001259) BLDG001259 Posted: Dec 01, 2026 The Sekhon Lab in Clemson University’s Department of Genetics and Biochemistry invites applications for a Postdoctoral Fellow to study why maize stalks break before harvest and how to improve their strength. The position is part of an NSF EPSCoR Focused EPSCoR Collaborations (FEC) project that connects plant genetics at Clemson with engineering at the University of Idaho and artificial intelligence at the University of Nebraska Medical Center, and that draws on substantial natural diversity in maize. The fellow will design and coordinate replicated field trials and greenhouse experiments, collect stalk samples across development, and measure bending strength, stiffness, and stalk anatomy. The fellow will use microscopy and collaborate on metabolomics to study how tissue structure and chemistry contribute to strength. They will help test candidate genes using edited or mutant maize lines and work with computational collaborators to connect genetic data with stalk traits. The fellow will also contribute to manuscripts, presentations, and student training. The fellow will work closely with collaborating scientists in engineering and artificial intelligence at the University of Idaho and the University of Nebraska Medical Center and will have opportunities to mentor students and interns. Funding is anticipated for up to three years, with continuation contingent on satisfactory performance and funding availability. The anticipated start date is January 15, 2027 , though this is flexible for the right candidate. Salary is competitive and commensurate with experience, with full benefits. About Us: Clemson University is a land-grant institution committed to research, education, and public service. The University provides a highly collaborative environment with strong interdisciplinary partnerships and state-of-the-art facilities that support field-based research, functional genomics, and data science. For more information about Clemson, please visit the website http://www.clemson.edu/ . The position will be based in the lab of Dr. Rajan Sekhon (Associate Professor, Clemson University) in the Department of Genetics and Biochemistry. For more information about the PI lab, please visit the website ( https://www.clemson.edu/science/academics/departments/genbio/about/profiles/sekhon ). For more information about the department and its programs, please visit the website https://www.clemson.edu/science/academics/departments/genbio/ . Ph.D. in plant biology, genetics, genomics, crop science, plant biomechanics, or a related field by the time of appointment. Experience designing or carrying out field or greenhouse experiments and collecting quantitative plant phenotypes. Experience with plant laboratory workflows and analysis of biological data. Evidence of effective scientific communication and collaboration. Preferred qualifications: Experience with maize or other cereal crops, stalk biomechanics, microscopy or image analysis, metabolomics, or cell-wall chemistry. Experience with functional genomics, including gene editing or mutant analysis, or with quantitative genetics. Experience with data analysis in R or Python, including machine learning. Review of applications will begin immediately and continue until the position is filled. Submit the following materials through Interfolio at: https://apply.interfolio.com/198365 (1) Cover letter describing relevant experience and research interests (2) Curriculum vitae (CV) (3) Contact information for three references For more information, please contact Dr. Rajan Sekhon (sekhon@clemson.edu), Associate Professor, Department of Genetics and Biochemistry, Clemson University."
+    },
+    "https://apply.interfolio.com/198753": {
+      "title": "Lecturer, Clemson University (211 Fernow Street, 129B Freeman Hall, Clemson, SC 29634)",
+      "description": "Department: Clemson University Location: 211 Fernow Street, 129B Freeman Hall, Clemson, SC 29634 Posted: Dec 08, 2026 Deadline: Dec 16, 2026 Position: Lecturer, Clemson University (211 Fernow Street, 129B Freeman Hall, Clemson, SC 29634) Duties: Teach and advise graduate and undergraduate classes in the Department of Industrial Engineering. Requirements: Ph.D. in Industrial Engineering, Systems Engineering, or closely related field. One semester of teaching experience at university level. Hours: 40 + hrs/week Employer: Clemson University Location: 211 Fernow Street, 129B Freeman Hall, Clemson, SC 29634 Contact: Kristi Fortner, Office Manager for Industrial Engineering Email resume to: kfort@clemson.edu"
     }
   },
   "rows": {
@@ -695,7 +699,7 @@
       "position_start_date": ""
     },
     "https://apply.interfolio.com/190614": {
-      "error": "RuntimeError: interfolio position api status=None"
+      "error": "RuntimeError: interfolio position has no name (closed?)"
     },
     "https://apply.interfolio.com/190012": {
       "school_id": 1280,
@@ -1308,11 +1312,23 @@
       "deadline_of_application": "",
       "posted_date": "Dec 01, 2026",
       "position_start_date": "January 15, 2027"
+    },
+    "https://apply.interfolio.com/198753": {
+      "school_id": 1280,
+      "posting_url": "https://apply.interfolio.com/198753",
+      "job_title_in_post": "Lecturer, Clemson University (211 Fernow Street, 129B Freeman Hall, Clemson, SC 29634)",
+      "position_type": "Lecturer",
+      "job_term": "Full-time",
+      "department_or_school": "Department of Industrial Engineering",
+      "area_key_words": "SC 29634; Department of Industrial Engineering",
+      "deadline_of_application": "Dec 16, 2026",
+      "posted_date": "Dec 08, 2026",
+      "position_start_date": ""
     }
   },
   "school_id": 1280,
   "status": "complete",
-  "updated_at": "2026-12-08T21:56:32+00:00",
-  "completed_at": "2026-12-08T21:56:32+00:00",
+  "updated_at": "2026-12-09T20:32:23+00:00",
+  "completed_at": "2026-12-09T20:32:23+00:00",
   "last_error": ""
 }

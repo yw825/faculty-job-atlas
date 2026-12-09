@@ -147,6 +147,10 @@
     "https://www.paycomonline.net/v4/ats/web.php/portal/3A2948EF284B8722FEE42E01FB156C27/jobs/134974": {
       "title": "Online Adjunct Faculty - Graduate Education, CC Boston",
       "description": "Online Adjunct Faculty - Graduate Education, CC Boston You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/3A2948EF284B8722FEE42E01FB156C27/jobs/135640": {
+      "title": "Online Adjunct Faculty - Genetic Counseling",
+      "description": "Online Adjunct Faculty - Genetic Counseling You need to enable JavaScript to run this app."
     }
   },
   "rows": {
@@ -590,11 +594,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/3A2948EF284B8722FEE42E01FB156C27/jobs/135640": {
+      "school_id": 557,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/3A2948EF284B8722FEE42E01FB156C27/jobs/135640",
+      "job_title_in_post": "Online Adjunct Faculty - Genetic Counseling",
+      "position_type": "Lecturer",
+      "job_term": "Part-time",
+      "department_or_school": "",
+      "area_key_words": "Online Adjunct",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 557,
   "status": "complete",
-  "updated_at": "2026-12-08T20:36:51+00:00",
-  "completed_at": "2026-12-08T20:36:51+00:00",
+  "updated_at": "2026-12-09T20:18:55+00:00",
+  "completed_at": "2026-12-09T20:18:55+00:00",
   "last_error": ""
 }

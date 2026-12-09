@@ -134,6 +134,26 @@
       "title": "LECTURER - Mining and Explosives Engineering #00098798",
       "description": "Posted: 12/01/2026 Location: Rolla Department: Mining & Explosives Engr LECTURER - Mining and Explosives Engineering #00098798",
       "department": "Mining & Explosives Engr"
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/ROLLA/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61976&PostingSeq=1&SiteId=10": {
+      "title": "LECTURER - Engineering Management and Systems Engineering #00098863",
+      "description": "Posted: 12/08/2026 Location: Rolla Department: Engineering Mgt & Sys Engr LECTURER - Engineering Management and Systems Engineering #00098863",
+      "department": "Engineering Mgt & Sys Engr"
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/ROLLA/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61940&PostingSeq=1&SiteId=10": {
+      "title": "LECTURER - Psychological Science #00098861",
+      "description": "Posted: 12/08/2026 Location: Rolla Department: Psychological Science LECTURER - Psychological Science #00098861",
+      "department": "Psychological Science"
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/ROLLA/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61911&PostingSeq=1&SiteId=10": {
+      "title": "POST DOCTORAL FELLOW - Center for Critical Minerals #00098815",
+      "description": "Posted: 12/08/2026 Location: Rolla Department: Center for Critical Materials POST DOCTORAL FELLOW - Center for Critical Minerals #00098815",
+      "department": "Center for Critical Materials"
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/ROLLA/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61934&PostingSeq=1&SiteId=10": {
+      "title": "POST DOCTORAL FELLOW - Physics #00098862",
+      "description": "Posted: 12/08/2026 Location: Rolla Department: Physics POST DOCTORAL FELLOW - Physics #00098862",
+      "department": "Physics"
     }
   },
   "rows": {
@@ -459,11 +479,59 @@
       "deadline_of_application": "",
       "posted_date": "12/01/2026",
       "position_start_date": ""
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/ROLLA/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61976&PostingSeq=1&SiteId=10": {
+      "school_id": 726,
+      "posting_url": "https://erecruit.umsystem.edu/psc/tamext/ROLLA/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61976&PostingSeq=1&SiteId=10",
+      "job_title_in_post": "LECTURER - Engineering Management and Systems Engineering #00098863",
+      "position_type": "Lecturer",
+      "job_term": "Full-time",
+      "department_or_school": "Engineering Mgt & Sys Engr",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/08/2026",
+      "position_start_date": ""
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/ROLLA/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61940&PostingSeq=1&SiteId=10": {
+      "school_id": 726,
+      "posting_url": "https://erecruit.umsystem.edu/psc/tamext/ROLLA/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61940&PostingSeq=1&SiteId=10",
+      "job_title_in_post": "LECTURER - Psychological Science #00098861",
+      "position_type": "Lecturer",
+      "job_term": "Full-time",
+      "department_or_school": "Psychological Science",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/08/2026",
+      "position_start_date": ""
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/ROLLA/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61911&PostingSeq=1&SiteId=10": {
+      "school_id": 726,
+      "posting_url": "https://erecruit.umsystem.edu/psc/tamext/ROLLA/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61911&PostingSeq=1&SiteId=10",
+      "job_title_in_post": "POST DOCTORAL FELLOW - Center for Critical Minerals #00098815",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "Center for Critical Materials",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/08/2026",
+      "position_start_date": ""
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/ROLLA/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61934&PostingSeq=1&SiteId=10": {
+      "school_id": 726,
+      "posting_url": "https://erecruit.umsystem.edu/psc/tamext/ROLLA/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61934&PostingSeq=1&SiteId=10",
+      "job_title_in_post": "POST DOCTORAL FELLOW - Physics #00098862",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "Physics",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/08/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 726,
   "status": "complete",
-  "updated_at": "2026-12-08T20:42:20+00:00",
-  "completed_at": "2026-12-08T20:42:20+00:00",
+  "updated_at": "2026-12-09T20:25:00+00:00",
+  "completed_at": "2026-12-09T20:25:00+00:00",
   "last_error": ""
 }

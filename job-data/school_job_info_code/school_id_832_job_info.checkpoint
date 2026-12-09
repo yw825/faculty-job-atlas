@@ -71,6 +71,10 @@
     "https://www.paycomonline.net/v4/ats/web.php/portal/3971D0B7A1DB06DA25282DE787EC51E9/jobs/274290": {
       "title": "Security Officer",
       "description": "Security Officer You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/3971D0B7A1DB06DA25282DE787EC51E9/jobs/274665": {
+      "title": "Assistant/Associate Professor of Nursing- MedSurg",
+      "description": "Assistant/Associate Professor of Nursing- MedSurg You need to enable JavaScript to run this app."
     }
   },
   "rows": {
@@ -289,11 +293,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/3971D0B7A1DB06DA25282DE787EC51E9/jobs/274665": {
+      "school_id": 832,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/3971D0B7A1DB06DA25282DE787EC51E9/jobs/274665",
+      "job_title_in_post": "Assistant/Associate Professor of Nursing- MedSurg",
+      "position_type": "Assistant_Professor; Associate_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Nursing- MedSurg",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 832,
   "status": "complete",
-  "updated_at": "2026-12-08T20:44:43+00:00",
-  "completed_at": "2026-12-08T20:44:43+00:00",
+  "updated_at": "2026-12-09T20:27:28+00:00",
+  "completed_at": "2026-12-09T20:27:28+00:00",
   "last_error": ""
 }

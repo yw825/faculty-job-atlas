@@ -115,6 +115,10 @@
     "https://www.paycomonline.net/v4/ats/web.php/portal/AE469E23D63EE01425E773C19A546C6B/jobs/601893": {
       "title": "Budget Analyst",
       "description": "Budget Analyst You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/AE469E23D63EE01425E773C19A546C6B/jobs/604978": {
+      "title": "Adjunct Faculty - Physics II",
+      "description": "Adjunct Faculty - Physics II You need to enable JavaScript to run this app."
     }
   },
   "rows": {
@@ -460,11 +464,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/AE469E23D63EE01425E773C19A546C6B/jobs/604978": {
+      "school_id": 561,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/AE469E23D63EE01425E773C19A546C6B/jobs/604978",
+      "job_title_in_post": "Adjunct Faculty - Physics II",
+      "position_type": "Lecturer",
+      "job_term": "Part-time",
+      "department_or_school": "",
+      "area_key_words": "Physics II",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 561,
   "status": "complete",
-  "updated_at": "2026-12-08T20:36:51+00:00",
-  "completed_at": "2026-12-08T20:36:51+00:00",
+  "updated_at": "2026-12-09T20:18:57+00:00",
+  "completed_at": "2026-12-09T20:18:57+00:00",
   "last_error": ""
 }

@@ -394,6 +394,16 @@
       "title": "Student Assistant",
       "description": "Posted: 12/07/2026 Location: CCGA- Main Campus (Brunswick) Department: Library Student Assistant",
       "department": "Library"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306690&PostingSeq=1&SiteId=63000": {
+      "title": "Associate Director of Housing Operations",
+      "description": "Posted: 12/09/2026 Location: CCGA- Main Campus (Brunswick) Department: Residential Life & Housing Associate Director of Housing Operations",
+      "department": "Residential Life & Housing"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306578&PostingSeq=1&SiteId=63000": {
+      "title": "Student Assistant",
+      "description": "Posted: 12/08/2026 Location: CCGA- Main Campus (Brunswick) Department: Admissions Student Assistant",
+      "department": "Admissions"
     }
   },
   "rows": {
@@ -1340,11 +1350,35 @@
       "deadline_of_application": "",
       "posted_date": "12/07/2026",
       "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306690&PostingSeq=1&SiteId=63000": {
+      "school_id": 284,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306690&PostingSeq=1&SiteId=63000",
+      "job_title_in_post": "Associate Director of Housing Operations",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Residential Life & Housing",
+      "area_key_words": "Housing Operations",
+      "deadline_of_application": "",
+      "posted_date": "12/09/2026",
+      "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306578&PostingSeq=1&SiteId=63000": {
+      "school_id": 284,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306578&PostingSeq=1&SiteId=63000",
+      "job_title_in_post": "Student Assistant",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Admissions",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/08/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 284,
   "status": "complete",
-  "updated_at": "2026-12-08T20:33:12+00:00",
-  "completed_at": "2026-12-08T20:33:12+00:00",
+  "updated_at": "2026-12-09T20:16:31+00:00",
+  "completed_at": "2026-12-09T20:16:31+00:00",
   "last_error": ""
 }

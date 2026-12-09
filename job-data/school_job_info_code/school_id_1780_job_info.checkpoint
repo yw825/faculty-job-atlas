@@ -159,6 +159,10 @@
     "https://hr.une.edu.au/ords/concept_ords/WK8127$APP.draw_attachments?P_VACANCY_REF_NO=225354": {
       "title": "Senior Network and Communication Systems Specialist",
       "description": "Senior Network and Communication Systems Specialist. University of New England. Reference 225354. 225354 Senior Network and Communication Systems Specialist Professional - Continuing - Full time - HEO8 Network Infrastructure 03-JAN-2027 11:59:59 pm"
+    },
+    "https://hr.une.edu.au/ords/concept_ords/WK8127$APP.draw_attachments?P_VACANCY_REF_NO=225355": {
+      "title": "Technical Specialist (Research Performance)",
+      "description": "Technical Specialist (Research Performance). University of New England. Reference 225355. 225355 Technical Specialist (Research Performance) Professional - Full time - Fixed Term 5 March 2027 to 6 August 2027 Research Services 08-JAN-2027 11:59:59 pm"
     }
   },
   "rows": {
@@ -635,11 +639,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://hr.une.edu.au/ords/concept_ords/WK8127$APP.draw_attachments?P_VACANCY_REF_NO=225355": {
+      "school_id": 1780,
+      "posting_url": "https://hr.une.edu.au/ords/concept_ords/WK8127$APP.draw_attachments?P_VACANCY_REF_NO=225355",
+      "job_title_in_post": "Technical Specialist (Research Performance)",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1780,
   "status": "complete",
-  "updated_at": "2026-12-09T00:02:39+00:00",
-  "completed_at": "2026-12-09T00:02:39+00:00",
+  "updated_at": "2026-12-09T20:41:45+00:00",
+  "completed_at": "2026-12-09T20:41:45+00:00",
   "last_error": ""
 }

@@ -104,6 +104,16 @@
       "title": "ABAC Chief of Police",
       "description": "Posted: 12/07/2026 Location: Tifton, GA Department: Public Safety ABAC Chief of Police",
       "department": "Public Safety"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306747&PostingSeq=1&SiteId=57000": {
+      "title": "Police Officer",
+      "description": "Posted: 12/08/2026 Location: Tifton, GA Department: Public Safety Police Officer",
+      "department": "Public Safety"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306748&PostingSeq=1&SiteId=57000": {
+      "title": "Technology Help Desk Coordinator - Bainbridge",
+      "description": "Posted: 12/08/2026 Location: Bainbridge, GA Department: IT Technology Help Desk Coordinator - Bainbridge",
+      "department": "IT"
     }
   },
   "rows": {
@@ -358,11 +368,35 @@
       "deadline_of_application": "",
       "posted_date": "12/07/2026",
       "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306747&PostingSeq=1&SiteId=57000": {
+      "school_id": 314,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306747&PostingSeq=1&SiteId=57000",
+      "job_title_in_post": "Police Officer",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Public Safety",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/08/2026",
+      "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306748&PostingSeq=1&SiteId=57000": {
+      "school_id": 314,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306748&PostingSeq=1&SiteId=57000",
+      "job_title_in_post": "Technology Help Desk Coordinator - Bainbridge",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "IT",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/08/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 314,
   "status": "complete",
-  "updated_at": "2026-12-08T20:35:30+00:00",
-  "completed_at": "2026-12-08T20:35:30+00:00",
+  "updated_at": "2026-12-09T20:18:34+00:00",
+  "completed_at": "2026-12-09T20:18:34+00:00",
   "last_error": ""
 }

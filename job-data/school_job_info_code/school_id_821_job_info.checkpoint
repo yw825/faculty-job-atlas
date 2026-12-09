@@ -1208,6 +1208,11 @@
       "title": "Campus Security Officer",
       "description": "Posted: 12/03/2026 Location: Dickinson Department: Campus Security Campus Security Officer",
       "department": "Campus Security"
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960342&PostingSeq=1&SiteId=1": {
+      "title": "Temporary Heat Plant Operator",
+      "description": "Posted: 12/08/2026 Location: Dickinson Department: Physical Plant Temporary Heat Plant Operator",
+      "department": "Physical Plant"
     }
   },
   "rows": {
@@ -2838,11 +2843,23 @@
       "deadline_of_application": "",
       "posted_date": "12/03/2026",
       "position_start_date": ""
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960342&PostingSeq=1&SiteId=1": {
+      "school_id": 821,
+      "posting_url": "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960342&PostingSeq=1&SiteId=1",
+      "job_title_in_post": "Temporary Heat Plant Operator",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Physical Plant",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/08/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 821,
   "status": "complete",
-  "updated_at": "2026-12-08T20:43:14+00:00",
-  "completed_at": "2026-12-08T20:43:14+00:00",
+  "updated_at": "2026-12-09T20:26:09+00:00",
+  "completed_at": "2026-12-09T20:26:09+00:00",
   "last_error": ""
 }

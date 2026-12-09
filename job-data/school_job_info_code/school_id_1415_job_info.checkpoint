@@ -464,6 +464,11 @@
       "title": "Internship Coordinator - Career Service",
       "description": "Posted: 12/08/2026 Location: Odessa, TX Department: Career Services Internship Coordinator - Career Service",
       "department": "Career Services"
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16990&PostingSeq=1&SiteId=10": {
+      "title": "Assistant Coach - Football",
+      "description": "Posted: 12/08/2026 Location: Odessa, TX Department: Athletics Assistant Coach - Football",
+      "department": "Athletics"
     }
   },
   "rows": {
@@ -1580,11 +1585,23 @@
       "deadline_of_application": "",
       "posted_date": "12/08/2026",
       "position_start_date": ""
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16990&PostingSeq=1&SiteId=10": {
+      "school_id": 1415,
+      "posting_url": "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16990&PostingSeq=1&SiteId=10",
+      "job_title_in_post": "Assistant Coach - Football",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Athletics",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/08/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 1415,
   "status": "complete",
-  "updated_at": "2026-12-08T22:33:46+00:00",
-  "completed_at": "2026-12-08T22:33:46+00:00",
+  "updated_at": "2026-12-09T20:31:18+00:00",
+  "completed_at": "2026-12-09T20:31:18+00:00",
   "last_error": ""
 }

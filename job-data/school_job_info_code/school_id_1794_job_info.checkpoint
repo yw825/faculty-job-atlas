@@ -203,6 +203,14 @@
     "https://cdu.t1cloud.com/T1Default/CiAnywhere/Web/CDU/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#associate-professor-professor-of-law": {
       "title": "Associate Professor/Professor of Law",
       "description": "Associate Professor/Professor of Law. Charles Darwin University. Employment type: Continuing."
+    },
+    "https://cdu.t1cloud.com/T1Default/CiAnywhere/Web/CDU/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#lecturer-agriculture-rural-operations": {
+      "title": "Lecturer - Agriculture & Rural Operations",
+      "description": "Lecturer - Agriculture & Rural Operations. Charles Darwin University. Employment type: Continuing."
+    },
+    "https://cdu.t1cloud.com/T1Default/CiAnywhere/Web/CDU/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#technical-officer-rural-operations": {
+      "title": "Technical Officer - Rural Operations",
+      "description": "Technical Officer - Rural Operations. Charles Darwin University. Employment type: Continuing."
     }
   },
   "rows": {
@@ -812,11 +820,35 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://cdu.t1cloud.com/T1Default/CiAnywhere/Web/CDU/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#lecturer-agriculture-rural-operations": {
+      "school_id": 1794,
+      "posting_url": "https://cdu.t1cloud.com/T1Default/CiAnywhere/Web/CDU/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#lecturer-agriculture-rural-operations",
+      "job_title_in_post": "Lecturer - Agriculture & Rural Operations",
+      "position_type": "Assistant_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Agriculture & Rural Operations",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://cdu.t1cloud.com/T1Default/CiAnywhere/Web/CDU/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#technical-officer-rural-operations": {
+      "school_id": 1794,
+      "posting_url": "https://cdu.t1cloud.com/T1Default/CiAnywhere/Web/CDU/Public/Function/$ORG.REC.EXJOBB.ENQ/RECRUIT_EXT?suite=CES#technical-officer-rural-operations",
+      "job_title_in_post": "Technical Officer - Rural Operations",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1794,
   "status": "complete",
-  "updated_at": "2026-12-09T00:08:02+00:00",
-  "completed_at": "2026-12-09T00:08:02+00:00",
+  "updated_at": "2026-12-09T20:42:21+00:00",
+  "completed_at": "2026-12-09T20:42:21+00:00",
   "last_error": ""
 }

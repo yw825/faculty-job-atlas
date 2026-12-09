@@ -355,6 +355,18 @@
     "https://evergladesuniversity.isolvedhire.com/jobs/1917184": {
       "title": "Academic Advisor",
       "description": "Academic Advisor - Boca Raton, FL - Everglades University Jobs Jobs Login Sign Up For Job Alerts! Resources Everglades University Annual Security Report Maintained by isolved People Cloud - © 2026 Refresh Search the FAQ here Go Common Questions"
+    },
+    "https://evergladesuniversity.isolvedhire.com/jobs/1919109": {
+      "title": "Business Instructor - Adjunct",
+      "description": "Business Instructor - Adjunct - Tampa, FL - Everglades University Jobs Jobs Login Sign Up For Job Alerts! Resources Everglades University Annual Security Report Maintained by isolved People Cloud - © 2026 Refresh Search the FAQ here Go Common Questions"
+    },
+    "https://evergladesuniversity.isolvedhire.com/jobs/1919105": {
+      "title": "Construction Management Instructor - Adjunct",
+      "description": "Construction Management Instructor - Adjunct  - Tampa, FL - Everglades University Jobs Jobs Login Sign Up For Job Alerts! Resources Everglades University Annual Security Report Maintained by isolved People Cloud - © 2026 Refresh Search the FAQ here Go Common Questions"
+    },
+    "https://evergladesuniversity.isolvedhire.com/jobs/1919101": {
+      "title": "Sustainability Instructor - Adjunct",
+      "description": "Sustainability Instructor - Adjunct - Tampa, FL - Everglades University Jobs Jobs Login Sign Up For Job Alerts! Resources Everglades University Annual Security Report Maintained by isolved People Cloud - © 2026 Refresh Search the FAQ here Go Common Questions"
     }
   },
   "rows": {
@@ -1425,11 +1437,47 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://evergladesuniversity.isolvedhire.com/jobs/1919109": {
+      "school_id": 219,
+      "posting_url": "https://evergladesuniversity.isolvedhire.com/jobs/1919109",
+      "job_title_in_post": "Business Instructor - Adjunct",
+      "position_type": "Lecturer",
+      "job_term": "Part-time",
+      "department_or_school": "",
+      "area_key_words": "Business",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://evergladesuniversity.isolvedhire.com/jobs/1919105": {
+      "school_id": 219,
+      "posting_url": "https://evergladesuniversity.isolvedhire.com/jobs/1919105",
+      "job_title_in_post": "Construction Management Instructor - Adjunct",
+      "position_type": "Lecturer",
+      "job_term": "Part-time",
+      "department_or_school": "",
+      "area_key_words": "Construction Management",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://evergladesuniversity.isolvedhire.com/jobs/1919101": {
+      "school_id": 219,
+      "posting_url": "https://evergladesuniversity.isolvedhire.com/jobs/1919101",
+      "job_title_in_post": "Sustainability Instructor - Adjunct",
+      "position_type": "Lecturer",
+      "job_term": "Part-time",
+      "department_or_school": "",
+      "area_key_words": "Sustainability",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 219,
   "status": "complete",
-  "updated_at": "2026-12-08T20:27:29+00:00",
+  "updated_at": "2026-12-09T20:12:33+00:00",
   "last_error": "",
-  "completed_at": "2026-12-08T20:27:29+00:00"
+  "completed_at": "2026-12-09T20:12:33+00:00"
 }

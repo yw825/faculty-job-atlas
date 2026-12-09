@@ -147,6 +147,10 @@
     "https://www.paycomonline.net/v4/ats/web.php/portal/F16D49EDEBF447BF71AEBC32D5AF6AB5/jobs/227665": {
       "title": "Instructional Technologist/LMS Specialist",
       "description": "Instructional Technologist/LMS Specialist You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/F16D49EDEBF447BF71AEBC32D5AF6AB5/jobs/228618": {
+      "title": "Assistant  or Associate Professor (tenure track)",
+      "description": "Assistant  or Associate Professor (tenure track) You need to enable JavaScript to run this app."
     }
   },
   "rows": {
@@ -590,11 +594,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/F16D49EDEBF447BF71AEBC32D5AF6AB5/jobs/228618": {
+      "school_id": 1113,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/F16D49EDEBF447BF71AEBC32D5AF6AB5/jobs/228618",
+      "job_title_in_post": "Assistant  or Associate Professor (tenure track)",
+      "position_type": "Associate_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1113,
   "status": "complete",
-  "updated_at": "2026-12-08T22:33:59+00:00",
-  "completed_at": "2026-12-08T22:33:59+00:00",
+  "updated_at": "2026-12-09T20:30:12+00:00",
+  "completed_at": "2026-12-09T20:30:12+00:00",
   "last_error": ""
 }

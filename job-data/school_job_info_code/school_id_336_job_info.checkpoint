@@ -103,6 +103,10 @@
     "https://www.paycomonline.net/v4/ats/web.php/portal/DC20BB66F0C9CF9F562615950604C1D5/jobs/83733": {
       "title": "Part Time Assistant Coach",
       "description": "Part Time Assistant Coach You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/DC20BB66F0C9CF9F562615950604C1D5/jobs/95115": {
+      "title": "Transfer Admissions Counselor and Admissions Ambassador Supervisor",
+      "description": "Transfer Admissions Counselor and Admissions Ambassador Supervisor You need to enable JavaScript to run this app."
     }
   },
   "rows": {
@@ -415,11 +419,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/DC20BB66F0C9CF9F562615950604C1D5/jobs/95115": {
+      "school_id": 336,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/DC20BB66F0C9CF9F562615950604C1D5/jobs/95115",
+      "job_title_in_post": "Transfer Admissions Counselor and Admissions Ambassador Supervisor",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 336,
   "status": "complete",
-  "updated_at": "2026-12-08T20:32:59+00:00",
-  "completed_at": "2026-12-08T20:32:59+00:00",
+  "updated_at": "2026-12-09T20:14:39+00:00",
+  "completed_at": "2026-12-09T20:14:39+00:00",
   "last_error": ""
 }

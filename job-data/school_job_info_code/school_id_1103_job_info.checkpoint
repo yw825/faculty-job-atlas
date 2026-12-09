@@ -469,6 +469,11 @@
       "title": "Chief of Staff, IFAI",
       "description": "",
       "department": null
+    },
+    "https://utulsa-ibvjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/734": {
+      "title": "Vice President for Student Experience",
+      "description": "The Vice President for Student Experience serves as The University of Tulsa's senior student affairs and enrollment officer, providing strategic leadership and oversight of the Division of Student Experience. Reporting directly to the President and serving on the President's Cabinet, the Vice President leads a division of approximately 60 staff across five functional areas: Behavior & Conduct, Student Life, Health & Wellness, Housing & Dining, and Enrollment, each led by a senior director or vice president.\nThe Vice President is responsible for establishing the division's strategic direction and overseeing its personnel, operations, budgets, and performance outcomes while advancing initiatives that enhance student engagement, retention, satisfaction, and overall success. Through organizational development, operational improvement, financial stewardship, and revenue growth strategies, the Vice President works to strengthen institutional effectiveness and long-term sustainability. The po",
+      "department": null
     }
   },
   "rows": {
@@ -1599,11 +1604,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://utulsa-ibvjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/734": {
+      "school_id": 1103,
+      "posting_url": "https://utulsa-ibvjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/734",
+      "job_title_in_post": "Vice President for Student Experience",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Division of Student Experience",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1103,
-  "status": "error",
-  "updated_at": "2026-12-08T23:38:25+00:00",
-  "completed_at": "2026-12-08T00:11:58+00:00",
-  "last_error": "RuntimeError: oracle session capture failed: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://utulsa-ibvjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1\", waiting until \"domcontentloaded\"\n"
+  "status": "complete",
+  "updated_at": "2026-12-09T20:31:13+00:00",
+  "completed_at": "2026-12-09T20:31:13+00:00",
+  "last_error": ""
 }

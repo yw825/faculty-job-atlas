@@ -67,6 +67,10 @@
     "https://www.york.edu/about/employment.php#faculty-position-for-the-department-of-criminal-justice": {
       "title": "Faculty Position for the Department of Criminal Justice",
       "description": "Faculty Position for the Department of Criminal Justice. Anticipated Start Date: August 2027 York University invites applications for a full-time position in the Department of Criminal Justice. Position is full-time with salary commensurating with education and experience. Qualifications: Must be able to teach a variety of lower and upper division courses in criminal justice. A master's degree or higher in Criminal Justice OR Juris Doctorate required. Previous experience working in the criminal justice system preferred. A successful candidate will demonstrate strong communication skills, show an interest in the academic and spiritual development of undergraduate students, demonstrate commitment to the York University mission, and be an active member of the churches of Christ/Stone Campbell heritage. York University is a private Christian institution of higher learning affiliated with the Churches of Christ. Responsibilities: Provide up to 27 hours of classroom instruction per academic year Participate in departmental assessment Serve on campus wide committees as assigned Serve on department/division committees as assigned Maintain office hours Serve as an academic advisor Benefits: Group medical and dental insurance, group life insurance, 403B retirement plan, tuition benefits for employee/spouse/children. To apply for this position, please submit these documents to Dr. Shannon Leinen at provost@york.edu ."
+    },
+    "https://www.york.edu/about/employment.php#academics-staff": {
+      "title": "Academics/Staff",
+      "description": "Academics/Staff. Position: Clayton Museum Graduate Assistant Applicant Contact: Rebekah Ross and Jay Roberts; rross@york.edu, jroberts@york.edu . Employment Timeline: August 2027 - August 2029"
     }
   },
   "rows": {
@@ -271,11 +275,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://www.york.edu/about/employment.php#academics-staff": {
+      "school_id": 845,
+      "posting_url": "https://www.york.edu/about/employment.php#academics-staff",
+      "job_title_in_post": "Academics/Staff",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 845,
   "status": "complete",
-  "updated_at": "2026-12-08T20:41:24+00:00",
-  "completed_at": "2026-12-08T20:41:24+00:00",
+  "updated_at": "2026-12-09T20:25:02+00:00",
+  "completed_at": "2026-12-09T20:25:02+00:00",
   "last_error": ""
 }

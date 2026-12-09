@@ -852,6 +852,16 @@
       "title": "Custodian I - Facilities Management",
       "description": "",
       "department": null
+    },
+    "https://ewal.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13154": {
+      "title": "Coordinator Housing & Dining Administrative Services - University Housing & Dining",
+      "description": "The primary purpose of this position is to manage, maintain and reconcile the dining budget; complete all dining administrative functions including management of meal plans and meal plan exemption process, purchase orders and payments for dining, invoicing, completing dining dollars requests, providing updates for the dining website, in kind dollars tracking, and other dining related business; assists with billing and reconciling of student accounts; collaborates on department-wide events; supports the Housing Administrative Services functions; records, compiles and summarizes data using established format; complies and organizes information to develop reports and data.",
+      "department": null
+    },
+    "https://ewal.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13156": {
+      "title": "Associate Director Center for First-Generation Students - Center for First-Generation Students",
+      "description": "Performs a variety of services designed to enhance students’ knowledge, understanding, and skills essential for academic success, personal development, and the exercise of leadership. This position will be responsible for planning, supervision, budgeting, staffing, program design, and implementation of programs related to mentoring and outreach that create an environment in which the student is offered distinct leadership opportunities and experiences. Responsible for understanding, interpreting, formulating, and evaluating policies and procedures related to the TWU GO Program, G-Force Mentor Program, Mobile GO Center, as well as retention programming. The Associate Director will also be expected to strengthen the collaborative relationships between the university and community partners to enrich student learning and engagement opportunities, which will enhance student success. ",
+      "department": null
     }
   },
   "rows": {
@@ -2883,11 +2893,35 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://ewal.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13154": {
+      "school_id": 1382,
+      "posting_url": "https://ewal.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13154",
+      "job_title_in_post": "Coordinator Housing & Dining Administrative Services - University Housing & Dining",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://ewal.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13156": {
+      "school_id": 1382,
+      "posting_url": "https://ewal.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13156",
+      "job_title_in_post": "Associate Director Center for First-Generation Students - Center for First-Generation Students",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1382,
   "status": "complete",
-  "updated_at": "2026-12-08T23:43:27+00:00",
-  "completed_at": "2026-12-08T23:43:27+00:00",
+  "updated_at": "2026-12-09T20:30:30+00:00",
+  "completed_at": "2026-12-09T20:30:30+00:00",
   "last_error": ""
 }

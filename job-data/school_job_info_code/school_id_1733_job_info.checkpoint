@@ -79,6 +79,18 @@
     "https://www.apply.uc.pt/procedure/g0oddso880wi2hzk": {
       "title": "Initial Researcher: Social Sciences and Humanities and scientific / Social Service, Political Science, International Relations, History, Sociology, Geography, Economy, Education, Law and Public Administration,",
       "description": "Closing Date: 14/12/2026 Applications open: 27/11/2026 Posted Date: 26/11/2026 Reference: IT057-26-41 Positions: 1 Contract: ; competition: international Universidade de Coimbra -- Initial Researcher in Social Sciences and Humanities and scientific (Social Service, Political Science, International Relations, History, Sociology, Geography, Economy, Education, Law and Public Administration,)."
+    },
+    "https://www.apply.uc.pt/procedure/1zjxbf3pi2fdwhe0": {
+      "title": "Principal: Chemical Engineering, Chemistry or Materials Engineering / Biobased Materials",
+      "description": "Closing Date: 22/01/2027 Applications open: 10/12/2026 Posted Date: 09/12/2026 Reference: IT074-26-5 Positions: 1 Contract: ; competition: international Universidade de Coimbra -- Principal in Chemical Engineering, Chemistry or Materials Engineering (Biobased Materials)."
+    },
+    "https://www.apply.uc.pt/procedure/552xbsdvq7js3oy5": {
+      "title": "Coordinator: Health Sciences, Biomedical Sciences / Pharmacology and Therapeutics",
+      "description": "Closing Date: 22/01/2027 Applications open: 10/12/2026 Posted Date: 09/12/2026 Reference: IT074-26-6 Positions: 1 Contract: ; competition: international Universidade de Coimbra -- Coordinator in Health Sciences, Biomedical Sciences (Pharmacology and Therapeutics)."
+    },
+    "https://www.apply.uc.pt/procedure/2o9bz2wiuu09bqfi": {
+      "title": "Initial Researcher: Ciências Sociais e Humanidades / Áreas científicas de Artes, Antropologia, Sociologia, Economia, Ciências Políticas, Ciências da Terra e do Ambiente, e Ciências Sociais Interdisciplinares",
+      "description": "Closing Date: 23/12/2026 Applications open: 10/12/2026 Posted Date: 09/12/2026 Reference: IT057-26-40 Positions: 1 Contract: ; competition: international Universidade de Coimbra -- Initial Researcher in Ciências Sociais e Humanidades (Áreas científicas de Artes, Antropologia, Sociologia, Economia, Ciências Políticas, Ciências da Terra e do Ambiente, e Ciências Sociais Interdisciplinares)."
     }
   },
   "rows": {
@@ -321,11 +333,47 @@
       "deadline_of_application": "14/12/2026",
       "posted_date": "26/11/2026",
       "position_start_date": ""
+    },
+    "https://www.apply.uc.pt/procedure/1zjxbf3pi2fdwhe0": {
+      "school_id": 1733,
+      "posting_url": "https://www.apply.uc.pt/procedure/1zjxbf3pi2fdwhe0",
+      "job_title_in_post": "Principal: Chemical Engineering, Chemistry or Materials Engineering / Biobased Materials",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "22/01/2027",
+      "posted_date": "09/12/2026",
+      "position_start_date": ""
+    },
+    "https://www.apply.uc.pt/procedure/552xbsdvq7js3oy5": {
+      "school_id": 1733,
+      "posting_url": "https://www.apply.uc.pt/procedure/552xbsdvq7js3oy5",
+      "job_title_in_post": "Coordinator: Health Sciences, Biomedical Sciences / Pharmacology and Therapeutics",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "22/01/2027",
+      "posted_date": "09/12/2026",
+      "position_start_date": ""
+    },
+    "https://www.apply.uc.pt/procedure/2o9bz2wiuu09bqfi": {
+      "school_id": 1733,
+      "posting_url": "https://www.apply.uc.pt/procedure/2o9bz2wiuu09bqfi",
+      "job_title_in_post": "Initial Researcher: Ciências Sociais e Humanidades / Áreas científicas de Artes, Antropologia, Sociologia, Economia, Ciências Políticas, Ciências da Terra e do Ambiente, e Ciências Sociais Interdisciplinares",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "23/12/2026",
+      "posted_date": "09/12/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 1733,
   "status": "complete",
-  "updated_at": "2026-12-09T00:48:13+00:00",
-  "completed_at": "2026-12-09T00:48:13+00:00",
+  "updated_at": "2026-12-09T20:54:29+00:00",
+  "completed_at": "2026-12-09T20:54:29+00:00",
   "last_error": ""
 }

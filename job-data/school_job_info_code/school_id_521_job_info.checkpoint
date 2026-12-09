@@ -904,6 +904,11 @@
       "title": "Professor",
       "description": "The Tulane University School of Social Work invites applications for an Endowed Chair position at the rank of Full Professor with tenure. This distinguished appointment recognizes exceptional scholarly achievement and academic leadership and is designed to attract a senior scholar of national or international prominence whose research addresses significant social challenges facing individuals, families, and communities. \n \nThe Endowed Chair carries an expectation of sustained research productivity, strong extramural funding, and significant contribution to the intellectual life of the School and the broader university. The successful candidate will help shape the research mission of the School, mentor junior faculty and doctoral students, and engage with community, policy, and practice partners to amplify the impact of their work. \n\n",
       "department": null
+    },
+    "https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2424": {
+      "title": "Postdoctoral Fellow",
+      "description": "The Department of River-Coastal Science and Engineering at Tulane University is seeking applicants for a Post Doctor appointment. We are specifically seeking outstanding applicants with a background in hydraulics, hydrology, coastal hydrodynamics and numerical modeling of riverine and coastal systems. This position reports to Dr. Ehab Meselhe",
+      "department": null
     }
   },
   "rows": {
@@ -3074,11 +3079,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2424": {
+      "school_id": 521,
+      "posting_url": "https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2424",
+      "job_title_in_post": "Postdoctoral Fellow",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 521,
   "status": "complete",
-  "updated_at": "2026-12-08T20:36:31+00:00",
-  "completed_at": "2026-12-08T20:36:31+00:00",
+  "updated_at": "2026-12-09T20:18:22+00:00",
+  "completed_at": "2026-12-09T20:18:22+00:00",
   "last_error": ""
 }

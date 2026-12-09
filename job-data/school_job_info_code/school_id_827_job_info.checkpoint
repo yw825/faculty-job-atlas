@@ -529,6 +529,21 @@
       "title": "Campus Security Officer",
       "description": "Posted: 12/07/2026 Location: Minot Department: Security Campus Security Officer",
       "department": "Security"
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960334&PostingSeq=1&SiteId=1": {
+      "title": "Academic Advisor",
+      "description": "Posted: 12/08/2026 Location: Minot Department: Academic Support Center Academic Advisor",
+      "department": "Academic Support Center"
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960341&PostingSeq=1&SiteId=1": {
+      "title": "Adjunct Faculty - Special Education",
+      "description": "Posted: 12/08/2026 Location: Minot Department: Education & Inclusive Services Adjunct Faculty - Special Education",
+      "department": "Education & Inclusive Services"
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960340&PostingSeq=1&SiteId=1": {
+      "title": "Graduate Assistant (CIRCLES)",
+      "description": "Posted: 12/08/2026 Location: Minot Department: Education & Inclusive Services Graduate Assistant (CIRCLES)",
+      "department": "Education & Inclusive Services"
     }
   },
   "rows": {
@@ -1802,11 +1817,47 @@
       "deadline_of_application": "",
       "posted_date": "12/07/2026",
       "position_start_date": ""
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960334&PostingSeq=1&SiteId=1": {
+      "school_id": 827,
+      "posting_url": "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960334&PostingSeq=1&SiteId=1",
+      "job_title_in_post": "Academic Advisor",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Academic Support Center",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/08/2026",
+      "position_start_date": ""
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960341&PostingSeq=1&SiteId=1": {
+      "school_id": 827,
+      "posting_url": "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960341&PostingSeq=1&SiteId=1",
+      "job_title_in_post": "Adjunct Faculty - Special Education",
+      "position_type": "Lecturer",
+      "job_term": "Part-time",
+      "department_or_school": "Education & Inclusive Services",
+      "area_key_words": "Special Education",
+      "deadline_of_application": "",
+      "posted_date": "12/08/2026",
+      "position_start_date": ""
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960340&PostingSeq=1&SiteId=1": {
+      "school_id": 827,
+      "posting_url": "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960340&PostingSeq=1&SiteId=1",
+      "job_title_in_post": "Graduate Assistant (CIRCLES)",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Education & Inclusive Services",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/08/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 827,
   "status": "complete",
-  "updated_at": "2026-12-08T20:41:22+00:00",
-  "completed_at": "2026-12-08T20:41:22+00:00",
+  "updated_at": "2026-12-09T20:24:57+00:00",
+  "completed_at": "2026-12-09T20:24:57+00:00",
   "last_error": ""
 }

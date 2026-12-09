@@ -147,6 +147,10 @@
     "https://www.paycomonline.net/v4/ats/web.php/portal/DEB43C3FD051B594AA4F4829C8587DC3/jobs/183651": {
       "title": "Instructor or Assistant Professor of Sport Management",
       "description": "Instructor or Assistant Professor of Sport Management You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/DEB43C3FD051B594AA4F4829C8587DC3/jobs/183873": {
+      "title": "Graduate Assistant for Cheerleading and Dance",
+      "description": "Graduate Assistant for Cheerleading and Dance You need to enable JavaScript to run this app."
     }
   },
   "rows": {
@@ -593,11 +597,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/DEB43C3FD051B594AA4F4829C8587DC3/jobs/183873": {
+      "school_id": 1340,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/DEB43C3FD051B594AA4F4829C8587DC3/jobs/183873",
+      "job_title_in_post": "Graduate Assistant for Cheerleading and Dance",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1340,
   "status": "complete",
-  "updated_at": "2026-12-08T21:59:04+00:00",
-  "completed_at": "2026-12-08T21:59:04+00:00",
+  "updated_at": "2026-12-09T20:32:42+00:00",
+  "completed_at": "2026-12-09T20:32:42+00:00",
   "last_error": ""
 }

@@ -351,6 +351,14 @@
     "https://apply.interfolio.com/198311": {
       "title": "Full-Time Pre-Doctoral Research Fellows Program 2027",
       "description": "Department: Hong Kong University of Science and Technology: School of Business and Management: Department of Finance Location: Hong Kong University of Science and Technology Posted: Dec 01, 2026 Deadline: Feb 28, 2027 The Finance Department at HKUST operates a Pre-doc/RA program for candidates with a strong interest in academic research in financial economics.  Students in science-engineering with good economic sense or in various business areas with strong quantitative skills are welcome to apply.   Admitted candidates from outside Hong Kong come to Hong Kong as full-time research assistants (RA) to assigned supervisor(s) at HKUST.  Outstanding participants will be offered an option to join the Ph.D. program at HKUST or recommended to top Ph.D. programs in finance, economics, and other related subjects worldwide. The normal starting time is in fall each year.  The length of the program is usually about two years, but may vary depending on work progress.  The starting monthly salary is HKD18,000, which will be adjusted upwards with good performance. Basic health insurance is also provided. Upon recommendations by supervisors, participants will be offered opportunities to audit Ph.D. courses and to attend weekly research seminars and local conferences.  Participants are expected to build collaborative relationships with faculty members and fellow research staff in the department. Ideal candidates should exhibit the following features: Keen interest in pursuing research in finance or economics. (Background in economics/finance is a plus but not necessary.) Good quantitative knowledge with solid programming skills in STATA, SAS, Python, R, or MATLAB. Demonstrated understanding of research methodologies. Ability to work independently to solve problems. The program is geared towards preparing participants for a PhD in finance. It is not suitable for those seeking other careers. The application deadline is Feb 28, 2027.  Applications can be submitted via interfolio: https://apply.interfolio.com/198311. The applicants need to submit the following required documents: CV (required) transcripts  (required) research outputs such as a working paper (optional) Candidates who pass the initial screening will be contacted by a faculty member for interview through Zoom or Tencent Meeting.   For those without research outputs to demonstrate research ability, a trial task will be given to complete within a week."
+    },
+    "https://apply.interfolio.com/198761": {
+      "title": "Tenure-track Faculty Positions",
+      "description": "Department: Hong Kong University of Science and Technology: School of Engineering: Department of Industrial Engineering and Decision Analytics Location: HKUST Posted: Dec 09, 2026 The Department of Industrial Engineering and Decision Analytics ( ieda.ust.hk ) invites applications for tenure-track faculty positions at all ranks (Assistant Professor, Associate Professor, or Professor) in the area of Decision Analytics, broadly construed as Operations Research, Data Sciences, Machine Learning, Statistics, and Management Science. We seek applicants with a solid methodological foundation and strong potential for effective teaching and high-impact research in domain-specific areas in the knowledge economy, including but not limited to Demand and Supply Analytics, Fintech, Financial Engineering, Risk Management, and Health Care. We aim to become a world-class interdisciplinary research and educational center in the knowledge economy by providing faculty members with an incredible platform to build and develop their careers. The Department offers a vibrant research environment and attracts talented and passionate post-graduate students. Salary is highly competitive. Fringe benefits include annual leave, medical and dental benefits. Housing benefits will also be provided where applicable. Appointment at Professor rank will be on substantive basis. Appointment at Associate Professor may be with or without substantiation. The initial appointment for an Assistant Professor or Associate Professor (without substantiation) will normally be for a three-year contract, renewable subject to mutual agreement. A gratuity will be payable upon successful completion of the contract. For further information about the School of Engineering and the University, please visit https://seng.hkust.edu.hk and https://hkust.edu.hk respectively. Applicants must have a PhD degree in industrial engineering, operations research, or a closely related discipline. Successful candidates are expected to lead active research programs and to teach related courses at undergraduate and postgraduate levels. Applications including 1) a full curriculum vitae, 2) names of three referees, 3) statements of research and teaching, 4) transcript of graduate work, and 5) copies of two research papers must be submitted via Interfolio which is accessible from the HKUST Recruitment Portal ( https://hkustcareers.hkust.edu.hk/join-us/current-opening/academic-careers ). Interested applicants may click the [Apply Now] button on the position page; or directly to https://apply.interfolio.com/198761 . Only shortlisted applicants will be contacted for interview. Applications will be reviewed on a rolling basis, and candidates are strongly encouraged to submit applications as soon as possible and applications will be considered until the openings are filled. (Information provided by applicants will be used for recruitment and other employment-related purposes.  Applicants should read the Personal Information Collection Statement before submission of application.)"
+    },
+    "https://apply.interfolio.com/198246": {
+      "title": "Post-doctoral Fellow",
+      "description": "Department: Hong Kong University of Science and Technology: School of Engineering: Department of Chemical and Biological Engineering Location: Hong Kong Posted: Dec 09, 2026 A Post-doctoral Fellow position is available at HKUST in the Department of Chemical and Biological Engineering The applicant is expected to have prior experience in the design, synthesis and characterization of conjugated organic polymers for organic electronic applications (or relevant areas), and be able to conduct independent frontier research related to the research group's endeavour to develop flexible, stretchable or biodegradable organic electronic devices.  Experience in device fabrication and/or quantrum-mechanical computation (e.g. DFT or MD) is an additional asset. Applicants should have a PhD degree with proven experience in relevant areas with publication record and strong research motivation.  The successful candidate will work in state-of-the-art facilities with a multi-disciplinary international team at HKUST and should have a strong grasp of English.  The appointee will conduct research in the above areas; collaborate with other researches and mentor graduate students.  (Duration: 1 year, renewable) To apply, please submit your CV to Dr. Cindy Tang via Interfolio.  Review of applications will continue until the position is filled."
     }
   },
   "rows": {
@@ -1407,11 +1415,35 @@
       "deadline_of_application": "Feb 28, 2027",
       "posted_date": "Dec 01, 2026",
       "position_start_date": ""
+    },
+    "https://apply.interfolio.com/198761": {
+      "school_id": 1845,
+      "posting_url": "https://apply.interfolio.com/198761",
+      "job_title_in_post": "Tenure-track Faculty Positions",
+      "position_type": "Assistant_Professor; Associate_Professor; Full_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "Department of Industrial Engineering and Decision Analytics",
+      "area_key_words": "Financial Engineering; Supply Analytics; Risk Management",
+      "deadline_of_application": "",
+      "posted_date": "Dec 09, 2026",
+      "position_start_date": ""
+    },
+    "https://apply.interfolio.com/198246": {
+      "school_id": 1845,
+      "posting_url": "https://apply.interfolio.com/198246",
+      "job_title_in_post": "Post-doctoral Fellow",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "above areas",
+      "deadline_of_application": "",
+      "posted_date": "Dec 09, 2026",
+      "position_start_date": ""
     }
   },
   "school_id": 1845,
   "status": "complete",
-  "updated_at": "2026-12-09T00:31:37+00:00",
-  "completed_at": "2026-12-09T00:31:37+00:00",
+  "updated_at": "2026-12-09T20:50:36+00:00",
+  "completed_at": "2026-12-09T20:50:36+00:00",
   "last_error": ""
 }

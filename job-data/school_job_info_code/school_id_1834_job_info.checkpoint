@@ -1204,6 +1204,26 @@
       "title": "Senior Executive Officer, Academic Registry",
       "description": "This position sits under the Academic Affairs Section and Undergraduate Studies Section Office at our Kowloon Tong campus. The core responsibilities include supporting the management of the existing Student Information System.",
       "department": null
+    },
+    "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270348": {
+      "title": "Senior Lecturer / Lecturer I / Lecturer II, School of Chinese Medicine",
+      "description": "This position sits under the School of Chinese Medicine at our Kowloon Tong campus. The core responsibilities include teaching the major subjects within CM Classic – -Treatise on Exogenous Febrile Diseases, and/or Fundamental Theories of Chinese Medicine, and/or Different Theories of Chinese Medicine, and/or Introduction to Chinese Medicine Philosophy.",
+      "department": null
+    },
+    "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270355": {
+      "title": "Senior Human Resources Manager, School of Continuing Education",
+      "description": "This position sits under the School of Continuing Education. The core responsibilities include leading and developing the Human Resources Section through a period of strategic change at the School.",
+      "department": null
+    },
+    "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270386": {
+      "title": "Project Officer, School of Continuing Education",
+      "description": "This position sits under the School of Continuing Education. The appointee will support the Quality Enhancement Support Scheme (QESS)-funded project, \"Establishment of Cross-Cultural Industry Collaboration & Innovation Office (CI-CIO)\".",
+      "department": null
+    },
+    "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270390": {
+      "title": "Executive Officer, Academic Registry",
+      "description": "This position sits under the Academic Registry at our Kowloon Tong campus. The core responsibilities include providing support to study programme administration, course registration, class timetabling, examination arrangement, student graduation matters, production of diplomas.",
+      "department": null
     }
   },
   "rows": {
@@ -4090,11 +4110,59 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270348": {
+      "school_id": 1834,
+      "posting_url": "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270348",
+      "job_title_in_post": "Senior Lecturer / Lecturer I / Lecturer II, School of Chinese Medicine",
+      "position_type": "Lecturer",
+      "job_term": "Full-time",
+      "department_or_school": "School of Chinese Medicine",
+      "area_key_words": "Chinese Medicine",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270355": {
+      "school_id": 1834,
+      "posting_url": "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270355",
+      "job_title_in_post": "Senior Human Resources Manager, School of Continuing Education",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "School of Continuing Education",
+      "area_key_words": "Continuing Education",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270386": {
+      "school_id": 1834,
+      "posting_url": "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270386",
+      "job_title_in_post": "Project Officer, School of Continuing Education",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "School of Continuing Education",
+      "area_key_words": "Continuing Education",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270390": {
+      "school_id": 1834,
+      "posting_url": "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hkbu/job/26270390",
+      "job_title_in_post": "Executive Officer, Academic Registry",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1834,
   "status": "complete",
-  "updated_at": "2026-12-09T00:32:02+00:00",
-  "completed_at": "2026-12-09T00:32:02+00:00",
+  "updated_at": "2026-12-09T20:50:52+00:00",
+  "completed_at": "2026-12-09T20:50:52+00:00",
   "last_error": ""
 }

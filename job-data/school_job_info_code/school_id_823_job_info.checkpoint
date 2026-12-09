@@ -827,6 +827,26 @@
       "title": "Research Scientist",
       "description": "Posted: 12/08/2026 Location: Fargo Department: Biological Sciences Research Scientist",
       "department": "Biological Sciences"
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960326&PostingSeq=1&SiteId=1": {
+      "title": "Journeyman HVAC Technician Level I",
+      "description": "Posted: 12/09/2026 Location: Fargo Department: Facilities Management Journeyman HVAC Technician Level I",
+      "department": "Facilities Management"
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960321&PostingSeq=1&SiteId=1": {
+      "title": "HVAC Preventive Maintenance Tech",
+      "description": "Posted: 12/08/2026 Location: Fargo Department: Facilities Management HVAC Preventive Maintenance Tech",
+      "department": "Facilities Management"
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960337&PostingSeq=1&SiteId=1": {
+      "title": "Part-time Academic Staff - HDFS (Erickson-Abou Zahr)",
+      "description": "Posted: 12/08/2026 Location: Fargo Department: Human Dev and Family Science Part-time Academic Staff - HDFS (Erickson-Abou Zahr)",
+      "department": "Human Dev and Family Science"
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2959431&PostingSeq=1&SiteId=1": {
+      "title": "Storage Engineer - NDSU IT Division",
+      "description": "Posted: 12/08/2026 Location: Fargo Department: Enterprise Computing & Infrast Storage Engineer - NDSU IT Division",
+      "department": "Enterprise Computing & Infrast"
     }
   },
   "rows": {
@@ -2791,11 +2811,59 @@
       "deadline_of_application": "",
       "posted_date": "12/08/2026",
       "position_start_date": ""
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960326&PostingSeq=1&SiteId=1": {
+      "school_id": 823,
+      "posting_url": "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960326&PostingSeq=1&SiteId=1",
+      "job_title_in_post": "Journeyman HVAC Technician Level I",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Facilities Management",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/09/2026",
+      "position_start_date": ""
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960321&PostingSeq=1&SiteId=1": {
+      "school_id": 823,
+      "posting_url": "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960321&PostingSeq=1&SiteId=1",
+      "job_title_in_post": "HVAC Preventive Maintenance Tech",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Facilities Management",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/08/2026",
+      "position_start_date": ""
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960337&PostingSeq=1&SiteId=1": {
+      "school_id": 823,
+      "posting_url": "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960337&PostingSeq=1&SiteId=1",
+      "job_title_in_post": "Part-time Academic Staff - HDFS (Erickson-Abou Zahr)",
+      "position_type": "Lecturer",
+      "job_term": "Part-time",
+      "department_or_school": "Human Dev and Family Science",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/08/2026",
+      "position_start_date": ""
+    },
+    "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2959431&PostingSeq=1&SiteId=1": {
+      "school_id": 823,
+      "posting_url": "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2959431&PostingSeq=1&SiteId=1",
+      "job_title_in_post": "Storage Engineer - NDSU IT Division",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Enterprise Computing & Infrast",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/08/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 823,
   "status": "complete",
-  "updated_at": "2026-12-08T20:40:51+00:00",
-  "completed_at": "2026-12-08T20:40:51+00:00",
+  "updated_at": "2026-12-09T20:24:28+00:00",
+  "completed_at": "2026-12-09T20:24:28+00:00",
   "last_error": ""
 }

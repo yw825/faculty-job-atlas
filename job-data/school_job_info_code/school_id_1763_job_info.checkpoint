@@ -464,6 +464,21 @@
       "title": "Global Talent Fund Chair",
       "description": "The University of Birmingham is recruiting the world’s top researchers through the UK Government-backed Global Talent Fund – aiming to attract leading academics who can support growth in sectors critical to the UK's future economy, security and health.  \n\nPosting closes: 2027-02-28",
       "department": null
+    },
+    "https://edzz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/10396": {
+      "title": "Research Fellow in Bubble Dynamics and Cavitation (SOUNDCHEM) - School of Mathematics - 108324 - Grade 7",
+      "description": "Three-year Postdoctoral Research Fellow position in acoustic cavitation and bubble dynamics at the University of Birmingham, funded by the EPSRC SOUNDCHEM project. The research focuses on mathematical modelling, numerical simulation and asymptotic analysis of bubble dynamics, rectified diffusion and associated gas transport processes, with applications to sonochemical reactors.\n\nPosting closes: 2027-01-27",
+      "department": null
+    },
+    "https://edzz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/10468": {
+      "title": "Research Fellow - Department of Applied Health Sciences - 108414 - Grade 7",
+      "description": "We are seeking a Research Fellow with expertise in mixed-methods research and psychometrics to support patient-reported outcomes research. The role involves contributing to the development, validation and implementation of PROs across a diverse portfolio of funded projects.\n\nPosting closes: 2027-01-04",
+      "department": null
+    },
+    "https://edzz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/10518": {
+      "title": "Research Fellow - Computer Science - 108283 - Grade 7",
+      "description": "Support research projects in formal verification and applied cryptography, contributing to bid development, protocol design, and analysis of research outcomes. Help secure funding, advance innovation through open-source and commercialisation activities, and communicate complex cryptographic concepts to specialist and non-specialist audiences.\n\nPosting closes: 2027-01-06",
+      "department": null
     }
   },
   "rows": {
@@ -1569,11 +1584,47 @@
       "deadline_of_application": "2027-02-28",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://edzz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/10396": {
+      "school_id": 1763,
+      "posting_url": "https://edzz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/10396",
+      "job_title_in_post": "Research Fellow in Bubble Dynamics and Cavitation (SOUNDCHEM) - School of Mathematics - 108324 - Grade 7",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "School of Mathematics",
+      "area_key_words": "Bubble Dynamics and Cavitation; asymptotic analysis of bubble dynamics; associated gas transport processes",
+      "deadline_of_application": "2027-01-27",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://edzz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/10468": {
+      "school_id": 1763,
+      "posting_url": "https://edzz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/10468",
+      "job_title_in_post": "Research Fellow - Department of Applied Health Sciences - 108414 - Grade 7",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "Department of Applied Health Sciences",
+      "area_key_words": "Department of Applied Health Sciences; mixed-methods research; psychometrics",
+      "deadline_of_application": "2027-01-04",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://edzz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/10518": {
+      "school_id": 1763,
+      "posting_url": "https://edzz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/10518",
+      "job_title_in_post": "Research Fellow - Computer Science - 108283 - Grade 7",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Computer Science",
+      "deadline_of_application": "2027-01-06",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1763,
   "status": "complete",
-  "updated_at": "2026-12-09T00:50:28+00:00",
-  "completed_at": "2026-12-09T00:50:28+00:00",
+  "updated_at": "2026-12-09T20:56:47+00:00",
+  "completed_at": "2026-12-09T20:56:47+00:00",
   "last_error": ""
 }
