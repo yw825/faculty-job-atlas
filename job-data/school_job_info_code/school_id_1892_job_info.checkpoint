@@ -1204,6 +1204,21 @@
       "title": "Servicemedarbejder til Campus Kollegiet",
       "description": "",
       "department": null
+    },
+    "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4535": {
+      "title": "Postdoctoral position in Astrophysics of Dwarf Galaxies and Near-Field Cosmology at SDU in Odense",
+      "description": "",
+      "department": null
+    },
+    "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4542": {
+      "title": "PhD Scholarship for research project Robust Life Transitions",
+      "description": "The Department of Design, Media and Educational Studies (Philosophy Section) invites applications for a 3-year PhD scholarship on the topic of older adults’ ability to cope with life transitions. The position is part of the research project Robust Life Transitions, funded by the Independent Research Fund Denmark, and is available from 01-04-2027, or as soon as possible thereafter. ",
+      "department": null
+    },
+    "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4547": {
+      "title": "Ekstern lektor/undervisningsassistent i faget Sprogbeskrivelse ved Syddansk Universitet (online)",
+      "description": "Institut for Design, Medier og Uddannelsesvidenskab ved Syddansk Universitet søger ekstern lektor eller undervisningsassistent til undervisning i faget Sprogbeskrivelse på Uddannelsen til underviser i dansk som andetsprog for voksne (UDAV). ",
+      "department": null
     }
   },
   "rows": {
@@ -4075,11 +4090,47 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4535": {
+      "school_id": 1892,
+      "posting_url": "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4535",
+      "job_title_in_post": "Postdoctoral position in Astrophysics of Dwarf Galaxies and Near-Field Cosmology at SDU in Odense",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "Astrophysics of Dwarf Galaxies and Near-Field Cosmology at SDU in Odense",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4542": {
+      "school_id": 1892,
+      "posting_url": "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4542",
+      "job_title_in_post": "PhD Scholarship for research project Robust Life Transitions",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Department of Design, Media and Educational Studies",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4547": {
+      "school_id": 1892,
+      "posting_url": "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4547",
+      "job_title_in_post": "Ekstern lektor/undervisningsassistent i faget Sprogbeskrivelse ved Syddansk Universitet (online)",
+      "position_type": "Associate_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1892,
   "status": "complete",
-  "updated_at": "2026-12-08T00:31:10+00:00",
-  "completed_at": "2026-12-08T00:31:10+00:00",
+  "updated_at": "2026-12-09T00:28:55+00:00",
+  "completed_at": "2026-12-09T00:28:55+00:00",
   "last_error": ""
 }

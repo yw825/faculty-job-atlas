@@ -894,6 +894,11 @@
       "title": "Accounts Payable and Travel Specialist I",
       "description": "Posted: 12/03/2026 Location: Tyler, TX Department: Accounting Accounts Payable and Travel Specialist I",
       "department": "Accounting"
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16981&PostingSeq=1&SiteId=12": {
+      "title": "Administrative Assistant III",
+      "description": "Posted: 12/08/2026 Location: Tyler, TX Department: Marketing and Communications Administrative Assistant III",
+      "department": "Marketing and Communications"
     }
   },
   "rows": {
@@ -3033,11 +3038,23 @@
       "deadline_of_application": "",
       "posted_date": "12/03/2026",
       "position_start_date": ""
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16981&PostingSeq=1&SiteId=12": {
+      "school_id": 1437,
+      "posting_url": "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16981&PostingSeq=1&SiteId=12",
+      "job_title_in_post": "Administrative Assistant III",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Marketing and Communications",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/08/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 1437,
   "status": "complete",
-  "updated_at": "2026-12-08T00:11:32+00:00",
-  "completed_at": "2026-12-08T00:11:32+00:00",
+  "updated_at": "2026-12-08T22:37:18+00:00",
+  "completed_at": "2026-12-08T22:37:18+00:00",
   "last_error": ""
 }

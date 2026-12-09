@@ -248,7 +248,7 @@
       "error": "RuntimeError: interfolio position has no name (closed?)"
     },
     "https://apply.interfolio.com/190614": {
-      "error": "RuntimeError: interfolio position has no name (closed?)"
+      "error": "RuntimeError: interfolio position api status=None"
     },
     "https://apply.interfolio.com/196707": {
       "title": "Post Doctoral Fellow",
@@ -695,7 +695,7 @@
       "position_start_date": ""
     },
     "https://apply.interfolio.com/190614": {
-      "error": "RuntimeError: interfolio position has no name (closed?)"
+      "error": "RuntimeError: interfolio position api status=None"
     },
     "https://apply.interfolio.com/190012": {
       "school_id": 1280,
@@ -1312,7 +1312,7 @@
   },
   "school_id": 1280,
   "status": "complete",
-  "updated_at": "2026-12-08T00:11:12+00:00",
-  "completed_at": "2026-12-08T00:11:12+00:00",
+  "updated_at": "2026-12-08T21:56:32+00:00",
+  "completed_at": "2026-12-08T21:56:32+00:00",
   "last_error": ""
 }

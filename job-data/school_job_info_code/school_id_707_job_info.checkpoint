@@ -1024,6 +1024,26 @@
       "title": "Regional Director – MU Extension West Central Region, MO",
       "description": "Posted: 12/04/2026 Location: Missouri West Central Region Department: Ext West Central Region Adm Regional Director – MU Extension West Central Region, MO",
       "department": "Ext West Central Region Adm"
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61858&PostingSeq=1&SiteId=9": {
+      "title": "FELLOW, POST DOCTORAL",
+      "description": "Posted: 12/07/2026 Location: Columbia Department: Educ, School, & Counsel Psych FELLOW, POST DOCTORAL",
+      "department": "Educ, School, & Counsel Psych"
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61948&PostingSeq=1&SiteId=9": {
+      "title": "Field Specialist in 4-H Youth Development – Adair County",
+      "description": "Posted: 12/07/2026 Location: Missouri Northeast Region Department: Ext Northeast Region-Yth Dev Field Specialist in 4-H Youth Development – Adair County",
+      "department": "Ext Northeast Region-Yth Dev"
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61946&PostingSeq=1&SiteId=9": {
+      "title": "Field Specialist in 4-H Youth Development – Wright County",
+      "description": "Posted: 12/07/2026 Location: Missouri Southwest Region Department: Ext Southwest Region-Yth Dev Field Specialist in 4-H Youth Development – Wright County",
+      "department": "Ext Southwest Region-Yth Dev"
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61947&PostingSeq=1&SiteId=9": {
+      "title": "Field Specialist in Human Development – Cass County, MO",
+      "description": "Posted: 12/07/2026 Location: Missouri West Central Region Department: Ext WC Region-HHS Field Specialist in Human Development – Cass County, MO",
+      "department": "Ext WC Region-HHS"
     }
   },
   "rows": {
@@ -3481,11 +3501,59 @@
       "deadline_of_application": "",
       "posted_date": "12/04/2026",
       "position_start_date": ""
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61858&PostingSeq=1&SiteId=9": {
+      "school_id": 707,
+      "posting_url": "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61858&PostingSeq=1&SiteId=9",
+      "job_title_in_post": "FELLOW, POST DOCTORAL",
+      "position_type": "Research_Fellow",
+      "job_term": "Full-time",
+      "department_or_school": "Educ, School, & Counsel Psych",
+      "area_key_words": "POST DOCTORAL",
+      "deadline_of_application": "",
+      "posted_date": "12/07/2026",
+      "position_start_date": ""
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61948&PostingSeq=1&SiteId=9": {
+      "school_id": 707,
+      "posting_url": "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61948&PostingSeq=1&SiteId=9",
+      "job_title_in_post": "Field Specialist in 4-H Youth Development – Adair County",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Ext Northeast Region-Yth Dev",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/07/2026",
+      "position_start_date": ""
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61946&PostingSeq=1&SiteId=9": {
+      "school_id": 707,
+      "posting_url": "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61946&PostingSeq=1&SiteId=9",
+      "job_title_in_post": "Field Specialist in 4-H Youth Development – Wright County",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Ext Southwest Region-Yth Dev",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/07/2026",
+      "position_start_date": ""
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61947&PostingSeq=1&SiteId=9": {
+      "school_id": 707,
+      "posting_url": "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61947&PostingSeq=1&SiteId=9",
+      "job_title_in_post": "Field Specialist in Human Development – Cass County, MO",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Ext WC Region-HHS",
+      "area_key_words": "Human Development",
+      "deadline_of_application": "",
+      "posted_date": "12/07/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 707,
   "status": "complete",
-  "updated_at": "2026-12-08T00:08:08+00:00",
-  "completed_at": "2026-12-08T00:08:08+00:00",
+  "updated_at": "2026-12-08T20:44:03+00:00",
+  "completed_at": "2026-12-08T20:44:03+00:00",
   "last_error": ""
 }

@@ -427,7 +427,6 @@
     "https://apply.interfolio.com/193838",
     "https://apply.interfolio.com/193853",
     "https://apply.interfolio.com/194066",
-    "https://apply.interfolio.com/193960",
     "https://apply.interfolio.com/193973",
     "https://apply.interfolio.com/193975",
     "https://apply.interfolio.com/193979",
@@ -582,6 +581,7 @@
     "https://apply.interfolio.com/197736",
     "https://apply.interfolio.com/197749",
     "https://apply.interfolio.com/197773",
+    "https://apply.interfolio.com/197840",
     "https://apply.interfolio.com/197843",
     "https://apply.interfolio.com/197842",
     "https://apply.interfolio.com/197876",
@@ -610,12 +610,14 @@
     "https://apply.interfolio.com/198397",
     "https://apply.interfolio.com/198461",
     "https://apply.interfolio.com/198519",
-    "https://apply.interfolio.com/198586"
+    "https://apply.interfolio.com/198586",
+    "https://apply.interfolio.com/198624",
+    "https://apply.interfolio.com/198654"
   ],
   "school_id": 965,
   "status": "complete",
-  "updated_at": "2026-12-07T21:49:12+00:00",
+  "updated_at": "2026-12-08T18:45:44+00:00",
   "started_at": "2026-09-09T01:28:44+00:00",
-  "completed_at": "2026-12-07T21:49:12+00:00",
+  "completed_at": "2026-12-08T18:45:44+00:00",
   "last_error": ""
 }

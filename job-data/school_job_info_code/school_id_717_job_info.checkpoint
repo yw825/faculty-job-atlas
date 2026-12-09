@@ -103,6 +103,10 @@
     "https://www.paycomonline.net/v4/ats/web.php/portal/76B960DE16E1EABF6B6D63157F84F11F/jobs/542099": {
       "title": "CRNA Assistant Program Director & Assistant Professor",
       "description": "CRNA Assistant Program Director & Assistant Professor You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/76B960DE16E1EABF6B6D63157F84F11F/jobs/543377": {
+      "title": "Dean of the College of Business & Technology",
+      "description": "Dean of the College of Business & Technology You need to enable JavaScript to run this app."
     }
   },
   "rows": {
@@ -416,11 +420,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/76B960DE16E1EABF6B6D63157F84F11F/jobs/543377": {
+      "school_id": 717,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/76B960DE16E1EABF6B6D63157F84F11F/jobs/543377",
+      "job_title_in_post": "Dean of the College of Business & Technology",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "College of Business & Technology",
+      "area_key_words": "Business & Technology",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 717,
   "status": "complete",
-  "updated_at": "2026-12-08T00:05:43+00:00",
-  "completed_at": "2026-12-08T00:05:43+00:00",
+  "updated_at": "2026-12-08T20:40:12+00:00",
+  "completed_at": "2026-12-08T20:40:12+00:00",
   "last_error": ""
 }

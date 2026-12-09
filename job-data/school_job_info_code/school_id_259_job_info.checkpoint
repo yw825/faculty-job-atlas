@@ -67,6 +67,10 @@
     "https://eckerd.exacthire.com/job/213177": {
       "title": "LDI Testing Coordinator",
       "description": "LDI Testing Coordinator, Job In Eckerd College At St. Petersburg, FL"
+    },
+    "https://eckerd.exacthire.com/job/201705": {
+      "title": "Admission Counselor",
+      "description": "Admission Counselor, Job In Eckerd College At St. Petersburg, FL"
     }
   },
   "rows": {
@@ -273,11 +277,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://eckerd.exacthire.com/job/201705": {
+      "school_id": 259,
+      "posting_url": "https://eckerd.exacthire.com/job/201705",
+      "job_title_in_post": "Admission Counselor",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 259,
   "status": "complete",
-  "updated_at": "2026-12-07T23:56:08+00:00",
-  "completed_at": "2026-12-07T23:56:08+00:00",
+  "updated_at": "2026-12-08T20:30:02+00:00",
+  "completed_at": "2026-12-08T20:30:02+00:00",
   "last_error": ""
 }

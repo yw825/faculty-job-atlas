@@ -51,6 +51,10 @@
     "https://www.paycomonline.net/v4/ats/web.php/portal/1A1F01429B0D77840F84E7C37F0997E7/jobs/459259": {
       "title": "Major Gift Officer",
       "description": "Major Gift Officer You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/1A1F01429B0D77840F84E7C37F0997E7/jobs/463844": {
+      "title": "Assistant Athletic Trainer",
+      "description": "Assistant Athletic Trainer You need to enable JavaScript to run this app."
     }
   },
   "rows": {
@@ -209,11 +213,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/1A1F01429B0D77840F84E7C37F0997E7/jobs/463844": {
+      "school_id": 394,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/1A1F01429B0D77840F84E7C37F0997E7/jobs/463844",
+      "job_title_in_post": "Assistant Athletic Trainer",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 394,
   "status": "complete",
-  "updated_at": "2026-12-08T00:01:37+00:00",
+  "updated_at": "2026-12-08T20:35:59+00:00",
   "last_error": "",
-  "completed_at": "2026-12-08T00:01:37+00:00"
+  "completed_at": "2026-12-08T20:35:59+00:00"
 }

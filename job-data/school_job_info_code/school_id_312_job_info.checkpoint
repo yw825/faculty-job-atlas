@@ -1924,6 +1924,16 @@
       "title": "Temporary - Laboratory Assistant",
       "description": "Posted: 12/07/2026 Location: Statesboro, Georgia Department: Research-COSM-BIOL-Sifuentes-R Temporary - Laboratory Assistant",
       "department": "Research-COSM-BIOL-Sifuentes-R"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=305561&PostingSeq=1&SiteId=39000": {
+      "title": "Student Assistant - COE EAGLE Academy - Peer Mentor (Spring 2027)",
+      "description": "Posted: 12/08/2026 Location: Georgia Southern - Swainsboro Department: COE-EAGLE Academy Student Assistant - COE EAGLE Academy - Peer Mentor (Spring 2027)",
+      "department": "COE-EAGLE Academy"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306666&PostingSeq=1&SiteId=39000": {
+      "title": "Work Study Student - University Libraries - Access Services Assistant (Foy Music Library)",
+      "description": "Posted: 12/08/2026 Location: Statesboro, Georgia Department: CWSP-Campus Match Work Study Student - University Libraries - Access Services Assistant (Foy Music Library)",
+      "department": "CWSP-Campus Match"
     }
   },
   "rows": {
@@ -6532,11 +6542,35 @@
       "deadline_of_application": "",
       "posted_date": "12/07/2026",
       "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=305561&PostingSeq=1&SiteId=39000": {
+      "school_id": 312,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=305561&PostingSeq=1&SiteId=39000",
+      "job_title_in_post": "Student Assistant - COE EAGLE Academy - Peer Mentor (Spring 2027)",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "COE-EAGLE Academy",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/08/2026",
+      "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306666&PostingSeq=1&SiteId=39000": {
+      "school_id": 312,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306666&PostingSeq=1&SiteId=39000",
+      "job_title_in_post": "Work Study Student - University Libraries - Access Services Assistant (Foy Music Library)",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "CWSP-Campus Match",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/08/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 312,
   "status": "complete",
-  "updated_at": "2026-12-07T23:58:36+00:00",
-  "completed_at": "2026-12-07T23:58:36+00:00",
+  "updated_at": "2026-12-08T20:34:36+00:00",
+  "completed_at": "2026-12-08T20:34:36+00:00",
   "last_error": ""
 }

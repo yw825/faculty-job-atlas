@@ -27,6 +27,10 @@
     "https://www.paycomonline.net/v4/ats/web.php/portal/7928559E6D4BF5B8E88B3A475C977E4F/jobs/548073": {
       "title": "Poet in Residence",
       "description": "Poet in Residence You need to enable JavaScript to run this app."
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/7928559E6D4BF5B8E88B3A475C977E4F/jobs/556628": {
+      "title": "Human Resources Specialist",
+      "description": "Human Resources Specialist You need to enable JavaScript to run this app."
     }
   },
   "rows": {
@@ -113,11 +117,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://www.paycomonline.net/v4/ats/web.php/portal/7928559E6D4BF5B8E88B3A475C977E4F/jobs/556628": {
+      "school_id": 1557,
+      "posting_url": "https://www.paycomonline.net/v4/ats/web.php/portal/7928559E6D4BF5B8E88B3A475C977E4F/jobs/556628",
+      "job_title_in_post": "Human Resources Specialist",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1557,
   "status": "complete",
-  "updated_at": "2026-12-08T00:13:26+00:00",
-  "completed_at": "2026-12-08T00:13:26+00:00",
+  "updated_at": "2026-12-08T22:36:05+00:00",
+  "completed_at": "2026-12-08T22:36:05+00:00",
   "last_error": ""
 }

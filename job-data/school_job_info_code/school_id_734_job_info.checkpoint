@@ -134,6 +134,11 @@
       "title": "Assistant Professor of Physics and Astronomy - UMSL",
       "description": "Posted: 11/17/2026 Location: St. Louis Department: Physics and Astronomy Assistant Professor of Physics and Astronomy - UMSL",
       "department": "Physics and Astronomy"
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61912&PostingSeq=1&SiteId=11": {
+      "title": "Dean, School of Engineering",
+      "description": "Posted: 12/08/2026 Location: St. Louis Department: Engineering Admin Office Dean, School of Engineering",
+      "department": "Engineering Admin Office"
     }
   },
   "rows": {
@@ -458,11 +463,23 @@
       "deadline_of_application": "",
       "posted_date": "11/17/2026",
       "position_start_date": ""
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61912&PostingSeq=1&SiteId=11": {
+      "school_id": 734,
+      "posting_url": "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61912&PostingSeq=1&SiteId=11",
+      "job_title_in_post": "Dean, School of Engineering",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Engineering Admin Office",
+      "area_key_words": "Engineering",
+      "deadline_of_application": "",
+      "posted_date": "12/08/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 734,
   "status": "complete",
-  "updated_at": "2026-12-08T00:04:13+00:00",
-  "completed_at": "2026-12-08T00:04:13+00:00",
+  "updated_at": "2026-12-08T20:39:24+00:00",
+  "completed_at": "2026-12-08T20:39:24+00:00",
   "last_error": ""
 }

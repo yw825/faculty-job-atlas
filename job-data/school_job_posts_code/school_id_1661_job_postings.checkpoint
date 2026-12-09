@@ -34,7 +34,6 @@
     "https://cwfront.ulb.ac.be/vacacad/vacancies/download/21120",
     "https://cwfront.ulb.ac.be/vacacad/vacancies/download/21087",
     "https://cwfront.ulb.ac.be/vacacad/vacancies/download/21088",
-    "https://cwfront.ulb.ac.be/vacacad/vacancies/download/21109",
     "https://cwfront.ulb.ac.be/vacacad/vacancies/download/21110",
     "https://cwfront.ulb.ac.be/vacacad/vacancies/download/21111",
     "https://cwfront.ulb.ac.be/vacacad/vacancies/download/21112",
@@ -70,9 +69,9 @@
     "https://cwfront.ulb.ac.be/greffe/modules/vac/data/sources/pdf/prod/7085.pdf"
   ],
   "school_id": 1661,
-  "status": "error",
-  "updated_at": "2026-12-07T23:22:47+00:00",
+  "status": "complete",
+  "updated_at": "2026-12-08T19:48:17+00:00",
   "started_at": "2026-09-02T22:21:56+00:00",
-  "completed_at": "2026-12-04T23:44:15+00:00",
-  "last_error": "RuntimeError: FETCH_FAILURE: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://www.ulb.be/fr/vacances-d-emplois-academiques-et-scientifiques/liste-complete-des-vacances-academiques-et-scientifiques\", waiting until \"domcontentloaded\"\n"
+  "completed_at": "2026-12-08T19:48:17+00:00",
+  "last_error": ""
 }

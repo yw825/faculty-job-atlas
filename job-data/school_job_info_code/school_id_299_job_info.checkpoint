@@ -1039,6 +1039,11 @@
       "title": "Tuition Classification Coordinator",
       "description": "Posted: 12/07/2026 Location: Georgia Gwinnett College Department: Recruitment & Admissions Tuition Classification Coordinator",
       "department": "Recruitment & Admissions"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306554&PostingSeq=1&SiteId=40000": {
+      "title": "History: Assistant Professor - Fall 2027",
+      "description": "Posted: 12/08/2026 Location: Georgia Gwinnett College Department: History History: Assistant Professor - Fall 2027",
+      "department": "History"
     }
   },
   "rows": {
@@ -3537,11 +3542,23 @@
       "deadline_of_application": "",
       "posted_date": "12/07/2026",
       "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306554&PostingSeq=1&SiteId=40000": {
+      "school_id": 299,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306554&PostingSeq=1&SiteId=40000",
+      "job_title_in_post": "History: Assistant Professor - Fall 2027",
+      "position_type": "Assistant_Professor",
+      "job_term": "Full-time",
+      "department_or_school": "History",
+      "area_key_words": "Fall 2027",
+      "deadline_of_application": "",
+      "posted_date": "12/08/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 299,
   "status": "complete",
-  "updated_at": "2026-12-07T23:58:06+00:00",
+  "updated_at": "2026-12-08T20:34:06+00:00",
   "last_error": "",
-  "completed_at": "2026-12-07T23:58:06+00:00"
+  "completed_at": "2026-12-08T20:34:06+00:00"
 }

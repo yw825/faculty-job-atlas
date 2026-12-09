@@ -1,5 +1,6 @@
 {
   "links": [
+    "https://myjobs.adp.com/websteruniversity/cx/job-details?reqId=5001241947000",
     "https://myjobs.adp.com/websteruniversity/cx/job-details?reqId=5001241440700",
     "https://myjobs.adp.com/websteruniversity/cx/job-details?reqId=5001241368000",
     "https://myjobs.adp.com/websteruniversity/cx/job-details?reqId=5001237320206",
@@ -50,9 +51,9 @@
     "https://myjobs.adp.com/websteruniversity/cx/job-details?reqId=5000857329206"
   ],
   "school_id": 736,
-  "status": "error",
-  "updated_at": "2026-12-07T23:12:22+00:00",
+  "status": "complete",
+  "updated_at": "2026-12-08T18:45:12+00:00",
   "started_at": "2026-09-14T18:23:49+00:00",
-  "completed_at": "2026-12-04T22:02:03+00:00",
-  "last_error": "RuntimeError: ADP MyJobs: the page made no job search request"
+  "completed_at": "2026-12-08T18:45:12+00:00",
+  "last_error": ""
 }

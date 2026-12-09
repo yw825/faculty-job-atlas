@@ -532,6 +532,11 @@
       "title": "ASSISTANT CLINICAL PROFESSOR of Pharmacy Practice & Administration / UMKC School of Pharmacy",
       "description": "Posted: 12/03/2026 Location: Kansas City Department: Pharmacy - General ASSISTANT CLINICAL PROFESSOR of Pharmacy Practice & Administration / UMKC School of Pharmacy",
       "department": "Pharmacy - General"
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61966&PostingSeq=1&SiteId=8": {
+      "title": "Adjunct Instructor, UMKC School of Pharmacy (Continuous Posting)",
+      "description": "Posted: 12/08/2026 Location: UMKC Hospt Hill Campus Department: Pharmacy Practice & Admin Adjunct Instructor, UMKC School of Pharmacy (Continuous Posting)",
+      "department": "Pharmacy Practice & Admin"
     }
   },
   "rows": {
@@ -1799,11 +1804,23 @@
       "deadline_of_application": "",
       "posted_date": "12/03/2026",
       "position_start_date": ""
+    },
+    "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61966&PostingSeq=1&SiteId=8": {
+      "school_id": 718,
+      "posting_url": "https://erecruit.umsystem.edu/psc/tamext/COLUM/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=61966&PostingSeq=1&SiteId=8",
+      "job_title_in_post": "Adjunct Instructor, UMKC School of Pharmacy (Continuous Posting)",
+      "position_type": "Lecturer",
+      "job_term": "Part-time",
+      "department_or_school": "Pharmacy Practice & Admin",
+      "area_key_words": "Pharmacy",
+      "deadline_of_application": "",
+      "posted_date": "12/08/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 718,
   "status": "complete",
-  "updated_at": "2026-12-08T00:07:19+00:00",
-  "completed_at": "2026-12-08T00:07:19+00:00",
+  "updated_at": "2026-12-08T20:41:59+00:00",
+  "completed_at": "2026-12-08T20:41:59+00:00",
   "last_error": ""
 }

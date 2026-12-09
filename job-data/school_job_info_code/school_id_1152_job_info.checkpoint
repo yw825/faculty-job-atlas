@@ -115,6 +115,10 @@
     "https://www.mercyhurst.edu/human-resources/jobs#adjunct-instuctors": {
       "title": "Adjunct Instuctors",
       "description": "Adjunct Instuctors. Adjunct Instructors' responsibilities include teaching in a wide variety of areas, including economics, sociology, psychology, and business management. Learn more about this opportunity via the Adjunct Instructors position summary. Learn More"
+    },
+    "https://www.mercyhurst.edu/human-resources/jobs#vice-president-for-finance-ceo": {
+      "title": "Vice President for Finance/CEO",
+      "description": "Vice President for Finance/CEO. The Vice President for Finance/CEO serves as a key member of the president’s leadership team and reports directly to the president; develops and monitors both the operating and capital budgets of the university, as well as overseeing the university’s facilities, bookstore, mailroom, and copy center; and works closely with the president and the leadership team, assisting in the development and implementation of strategic initiatives. Financial responsibilities include developing and monitoring the annual operating and capital budgets, completing cash investment, debt and insurance management, timely monthly and periodic financial reporting and analysis; and financial forecasting; preparing annual financial statements, tax returns, and compliance reports; and reviewing contracts. Leadership responsibilities include serving as a liaison to the Audit committee and the Budget & Finance committee of the university’s Board of Trustees; supervises the finance team, including the assistant vice president of finance and the controller; provides financial analysis and planning for strategic initiatives; collaborates with the leadership team to evaluate growth opportunities and operational efficiencies; promotes transparency through open interaction with the university community including faculty, staff, and students; oversees facilities, maintenance, and capital projects; and oversees third-party operations in the mailroom and copy center. Learn more about this opportunity via the Vice President for Finance/CEO position summary. Learn More"
     }
   },
   "rows": {
@@ -465,11 +469,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://www.mercyhurst.edu/human-resources/jobs#vice-president-for-finance-ceo": {
+      "school_id": 1152,
+      "posting_url": "https://www.mercyhurst.edu/human-resources/jobs#vice-president-for-finance-ceo",
+      "job_title_in_post": "Vice President for Finance/CEO",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1152,
   "status": "complete",
-  "updated_at": "2026-12-08T00:09:04+00:00",
-  "completed_at": "2026-12-08T00:09:04+00:00",
+  "updated_at": "2026-12-08T20:43:54+00:00",
+  "completed_at": "2026-12-08T20:43:54+00:00",
   "last_error": ""
 }

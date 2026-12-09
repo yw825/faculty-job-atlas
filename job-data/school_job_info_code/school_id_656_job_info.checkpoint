@@ -115,6 +115,14 @@
     "https://learnbaker.isolvedhire.com/jobs/1917940": {
       "title": "Sports Information Coordinator",
       "description": "Sports Information Coordinator  - Owosso, MI - Baker College Jobs Jobs Login Sign Up For Job Alerts! Maintained by isolved People Cloud - © 2026 Refresh Search the FAQ here Go Common Questions"
+    },
+    "https://learnbaker.isolvedhire.com/jobs/1918439": {
+      "title": "Clinical Coordinator - HIT/HIM",
+      "description": "Clinical Coordinator - HIT/HIM  - MI - Baker College Jobs Jobs Login Sign Up For Job Alerts! Maintained by isolved People Cloud - © 2026 Refresh Search the FAQ here Go Common Questions"
+    },
+    "https://learnbaker.isolvedhire.com/jobs/1918198": {
+      "title": "Facilities Supervisor",
+      "description": "Facilities Supervisor  - Muskegon, MI - Baker College Jobs Jobs Login Sign Up For Job Alerts! Maintained by isolved People Cloud - © 2026 Refresh Search the FAQ here Go Common Questions"
     }
   },
   "rows": {
@@ -462,11 +470,35 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://learnbaker.isolvedhire.com/jobs/1918439": {
+      "school_id": 656,
+      "posting_url": "https://learnbaker.isolvedhire.com/jobs/1918439",
+      "job_title_in_post": "Clinical Coordinator - HIT/HIM",
+      "position_type": "Lecturer",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
+    },
+    "https://learnbaker.isolvedhire.com/jobs/1918198": {
+      "school_id": 656,
+      "posting_url": "https://learnbaker.isolvedhire.com/jobs/1918198",
+      "job_title_in_post": "Facilities Supervisor",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 656,
   "status": "complete",
-  "updated_at": "2026-12-08T00:03:39+00:00",
-  "completed_at": "2026-12-08T00:03:39+00:00",
+  "updated_at": "2026-12-08T20:38:01+00:00",
+  "completed_at": "2026-12-08T20:38:01+00:00",
   "last_error": ""
 }

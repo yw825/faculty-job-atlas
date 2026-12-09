@@ -389,6 +389,11 @@
       "title": "IT Client Services & Operations Manager",
       "description": "Posted: 12/03/2026 Location: Columbus State University Department: UITS-Instructional Technology IT Client Services & Operations Manager",
       "department": "UITS-Instructional Technology"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306705&PostingSeq=1&SiteId=30000": {
+      "title": "Part-Time Collaborative Pianist",
+      "description": "Posted: 12/08/2026 Location: Columbus State University Department: School Of Music Lab Fees Part-Time Collaborative Pianist",
+      "department": "School Of Music Lab Fees"
     }
   },
   "rows": {
@@ -1327,11 +1332,23 @@
       "deadline_of_application": "",
       "posted_date": "12/03/2026",
       "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306705&PostingSeq=1&SiteId=30000": {
+      "school_id": 288,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306705&PostingSeq=1&SiteId=30000",
+      "job_title_in_post": "Part-Time Collaborative Pianist",
+      "position_type": "Lecturer",
+      "job_term": "Part-time",
+      "department_or_school": "School Of Music Lab Fees",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/08/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 288,
   "status": "complete",
-  "updated_at": "2026-12-07T23:57:40+00:00",
-  "completed_at": "2026-12-07T23:57:40+00:00",
+  "updated_at": "2026-12-08T20:32:52+00:00",
+  "completed_at": "2026-12-08T20:32:52+00:00",
   "last_error": ""
 }

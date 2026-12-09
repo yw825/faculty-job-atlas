@@ -203,6 +203,10 @@
     "https://www.lr.edu/work-at-lr/teaching-assistant-professor-nursing": {
       "title": "teaching assistant professor nursing",
       "description": "Just a moment... www.lr.edu Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Verification successful. Waiting for www.lr.edu to respond Enable JavaScript and cookies to continue Ray ID: a63d7d3a8e7f498f Performance and Security by Cloudflare Privacy"
+    },
+    "https://www.lr.edu/work-at-lr/assistant-coach-mens-soccer": {
+      "title": "assistant coach mens soccer",
+      "description": "Just a moment... www.lr.edu Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Verification successful. Waiting for www.lr.edu to respond Enable JavaScript and cookies to continue Ray ID: a66e9592094dfbed Performance and Security by Cloudflare Privacy"
     }
   },
   "rows": {
@@ -817,11 +821,23 @@
       "deadline_of_application": "",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://www.lr.edu/work-at-lr/assistant-coach-mens-soccer": {
+      "school_id": 795,
+      "posting_url": "https://www.lr.edu/work-at-lr/assistant-coach-mens-soccer",
+      "job_title_in_post": "assistant coach mens soccer",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 795,
   "status": "complete",
-  "updated_at": "2026-12-08T00:05:00+00:00",
-  "completed_at": "2026-12-08T00:05:00+00:00",
+  "updated_at": "2026-12-08T20:40:20+00:00",
+  "completed_at": "2026-12-08T20:40:20+00:00",
   "last_error": ""
 }

@@ -459,6 +459,11 @@
       "title": "Academic Coach - Teacher Certification Pathways (TCP)",
       "description": "Posted: 12/02/2026 Location: Odessa, TX Department: VP Academic Affairs Academic Coach - Teacher Certification Pathways (TCP)",
       "department": "VP Academic Affairs"
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16980&PostingSeq=1&SiteId=10": {
+      "title": "Internship Coordinator - Career Service",
+      "description": "Posted: 12/08/2026 Location: Odessa, TX Department: Career Services Internship Coordinator - Career Service",
+      "department": "Career Services"
     }
   },
   "rows": {
@@ -1563,11 +1568,23 @@
       "deadline_of_application": "",
       "posted_date": "12/02/2026",
       "position_start_date": ""
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16980&PostingSeq=1&SiteId=10": {
+      "school_id": 1415,
+      "posting_url": "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16980&PostingSeq=1&SiteId=10",
+      "job_title_in_post": "Internship Coordinator - Career Service",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "Career Services",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/08/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 1415,
   "status": "complete",
-  "updated_at": "2026-12-08T00:10:58+00:00",
-  "completed_at": "2026-12-08T00:10:58+00:00",
+  "updated_at": "2026-12-08T22:33:46+00:00",
+  "completed_at": "2026-12-08T22:33:46+00:00",
   "last_error": ""
 }

@@ -994,6 +994,11 @@
       "title": "Student Assistant - University Recreation West Georgia Outdoors Assistant",
       "description": "Posted: 07/16/2026 Location: UWG Recruiting Location Department: UREC Administration E&G Student Assistant - University Recreation West Georgia Outdoors Assistant",
       "department": "UREC Administration E&G"
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306606&PostingSeq=1&SiteId=54000": {
+      "title": "HVAC Systems Control Technician - SR",
+      "description": "Posted: 12/08/2026 Location: UWG Recruiting Location Department: FDS - Building Maintenance HVAC Systems Control Technician - SR",
+      "department": "FDS - Building Maintenance"
     }
   },
   "rows": {
@@ -3384,11 +3389,23 @@
       "deadline_of_application": "",
       "posted_date": "07/16/2026",
       "position_start_date": ""
+    },
+    "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306606&PostingSeq=1&SiteId=54000": {
+      "school_id": 285,
+      "posting_url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=306606&PostingSeq=1&SiteId=54000",
+      "job_title_in_post": "HVAC Systems Control Technician - SR",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "FDS - Building Maintenance",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/08/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 285,
   "status": "complete",
-  "updated_at": "2026-12-07T23:57:51+00:00",
+  "updated_at": "2026-12-08T20:31:58+00:00",
   "last_error": "",
-  "completed_at": "2026-12-07T23:57:51+00:00"
+  "completed_at": "2026-12-08T20:31:58+00:00"
 }

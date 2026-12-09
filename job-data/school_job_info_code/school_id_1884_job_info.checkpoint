@@ -95,6 +95,10 @@
     "https://my.corehr.com/pls/tudrecruit/erq_jobspec_version_4.jobspec?p_id=046663": {
       "title": "Technician (Electrical & Electronic Engineering) (Permanent Wholetime) (Reference 419a/2026)",
       "description": "Closing Date: 18/12/2026 Close Date : 18-Dec-2026 Job Title : Technician Contact Person : John Byrne Job ID : 046663 18-Dec-2026"
+    },
+    "https://my.corehr.com/pls/tudrecruit/erq_jobspec_version_4.jobspec?p_id=046523": {
+      "title": "Research Assistant for Access2CS (Specified Purpose Wholetime for 12 months) (Reference: 595/2026)",
+      "description": "Closing Date: 23/12/2026 Close Date : 23-Dec-2026 Job Title : Contact Person : Marisa Llorens Salvador Job ID : 046523 Research Assistant for Access2CS (Specified Purpose Wholetime for 12 months) (Reference: 595/2026) 23-Dec-2026"
     }
   },
   "rows": {
@@ -383,11 +387,23 @@
       "deadline_of_application": "18/12/2026",
       "posted_date": "",
       "position_start_date": ""
+    },
+    "https://my.corehr.com/pls/tudrecruit/erq_jobspec_version_4.jobspec?p_id=046523": {
+      "school_id": 1884,
+      "posting_url": "https://my.corehr.com/pls/tudrecruit/erq_jobspec_version_4.jobspec?p_id=046523",
+      "job_title_in_post": "Research Assistant for Access2CS (Specified Purpose Wholetime for 12 months) (Reference: 595/2026)",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "",
+      "area_key_words": "",
+      "deadline_of_application": "23/12/2026",
+      "posted_date": "",
+      "position_start_date": ""
     }
   },
   "school_id": 1884,
   "status": "complete",
-  "updated_at": "2026-12-08T00:35:26+00:00",
-  "completed_at": "2026-12-08T00:35:26+00:00",
+  "updated_at": "2026-12-09T00:35:19+00:00",
+  "completed_at": "2026-12-09T00:35:19+00:00",
   "last_error": ""
 }

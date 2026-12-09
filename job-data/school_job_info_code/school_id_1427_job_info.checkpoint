@@ -687,6 +687,11 @@
       "title": "Football Support Staff (Multiple Positions)",
       "description": "Posted: 12/04/2026 Location: San Antonio, TX Department: FOOTBALL Football Support Staff (Multiple Positions)",
       "department": "FOOTBALL"
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16976&PostingSeq=1&SiteId=21": {
+      "title": "Warehouse Worker - Surplus Property",
+      "description": "Posted: 12/08/2026 Location: San Antonio, TX Department: SURPLUS PROPERTY Warehouse Worker - Surplus Property",
+      "department": "SURPLUS PROPERTY"
     }
   },
   "rows": {
@@ -2341,11 +2346,23 @@
       "deadline_of_application": "",
       "posted_date": "12/04/2026",
       "position_start_date": ""
+    },
+    "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16976&PostingSeq=1&SiteId=21": {
+      "school_id": 1427,
+      "posting_url": "https://zahr-prd-candidate-ada.utshare.utsystem.edu/psc/ZAHRPRDADA/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=16976&PostingSeq=1&SiteId=21",
+      "job_title_in_post": "Warehouse Worker - Surplus Property",
+      "position_type": "Unclassified",
+      "job_term": "Full-time",
+      "department_or_school": "SURPLUS PROPERTY",
+      "area_key_words": "",
+      "deadline_of_application": "",
+      "posted_date": "12/08/2026",
+      "position_start_date": ""
     }
   },
   "school_id": 1427,
   "status": "complete",
-  "updated_at": "2026-12-08T00:14:54+00:00",
-  "completed_at": "2026-12-08T00:14:54+00:00",
+  "updated_at": "2026-12-08T22:47:22+00:00",
+  "completed_at": "2026-12-08T22:47:22+00:00",
   "last_error": ""
 }
